@@ -1,0 +1,72 @@
+{
+  "id": "project-15",
+  "slug": "tevino-men-luxury-fashion",
+  "title": "Tevino Men - Luxury Fashion",
+  "description": "A premium menswear brand based in New Delhi, featuring a high-end web presence that reflects the exclusivity and sophistication of its luxury clothing lines.",
+  "category": "Website",
+  "tags": [
+    "Website",
+    "Ecommerce"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 15,
+  "thumbnail": "/designs/Tevino/Tevino%20dribble%20shot%20%231.webp",
+  "coverImage": "/designs/Tevino/Tevino%20dribble%20shot%20%231.webp",
+  "images": [
+    "/designs/Tevino/Tevino%20dribble%20shot%20%231.webp",
+    "/designs/Tevino/Tevino%20dribble%20shot%20%232.webp",
+    "/designs/Tevino/Tevino%20dribble%20shot.webp"
+  ],
+  "role": "UI/UX Designer & Web Developer",
+  "client": "Tevino Men",
+  "year": "2023",
+  "challenge_title": "A luxury fashion e-commerce experience for high-end menswear based in New Delhi.",
+  "challenge": "The design required a minimal, sophisticated layout featuring massive typography and fluid hover transitions to reflect the exclusivity of the clothing lines. Designed to optimize high-ticket checkouts.",
+  "technologies": [
+    "Website",
+    "Ecommerce"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Tevino Men - Luxury Fashion",
+      "content": "A premium menswear brand based in New Delhi, featuring a high-end web presence that reflects the exclusivity and sophistication of its luxury clothing lines."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "A luxury fashion e-commerce experience for high-end menswear based in New Delhi.",
+      "content": "The design required a minimal, sophisticated layout featuring massive typography and fluid hover transitions to reflect the exclusivity of the clothing lines. Designed to optimize high-ticket checkouts."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/Tevino/Tevino%20dribble%20shot%20%231.webp",
+          "alt": "Tevino Men - Luxury Fashion Screen 1"
+        },
+        {
+          "src": "/designs/Tevino/Tevino%20dribble%20shot%20%232.webp",
+          "alt": "Tevino Men - Luxury Fashion Screen 2"
+        },
+        {
+          "src": "/designs/Tevino/Tevino%20dribble%20shot.webp",
+          "alt": "Tevino Men - Luxury Fashion Screen 3"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Tevino Men - Luxury Fashion | Jay Singh Chauhan",
+    "description": "A premium menswear brand based in New Delhi, featuring a high-end web presence that reflects the exclusivity and sophistication of its luxury clothing lines."
+  }
+}

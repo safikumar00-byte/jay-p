@@ -1,0 +1,28 @@
+{
+  "breadcrumbLabel": "Projects",
+  "title": "Projects",
+  "subtitle": "Selected work & case studies",
+  "detailSection": {
+    "title": "Project Showcase",
+    "subtitle": "Case Study",
+    "badgeLabel": "Selected Case Study",
+    "visitLiveLabel": "Visit Live",
+    "viewLiveButtonLabel": "View Live Project",
+    "previousLabel": "Previous Project",
+    "nextLabel": "Next Project",
+    "defaultChallengeTitle": "Challenge & Execution"
+  },
+  "featuredOrder": [
+    "Aurora - Modern Fashion E-commerce",
+    "Focus Flow",
+    "Better DevDocs",
+    "Monolith Web Design",
+    "ALMN Web design",
+    "Mevasa - Web design",
+    "Greater Construction - Website",
+    "Think File - Custom RAG App",
+    "Toastdoshi - Bakery webshop",
+    "Sales Mobility - App Development",
+    "Hydra Hosting - Web design"
+  ]
+}

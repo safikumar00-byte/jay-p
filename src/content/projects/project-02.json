@@ -1,0 +1,74 @@
+{
+  "id": "project-02",
+  "slug": "focus-flow",
+  "title": "Focus Flow",
+  "description": "A calm, local-first daily life operating system combining on-device AI scheduling, offline voice input, focus analytics, and mindful routines.",
+  "category": "Desktop App",
+  "tags": [
+    "Desktop App",
+    "AI",
+    "Productivity"
+  ],
+  "tag": null,
+  "featured": true,
+  "order": 2,
+  "thumbnail": "/designs/focusflow/Dribbble%20shot%20-%201.png",
+  "coverImage": "/designs/focusflow/Dribbble%20shot%20-%201.png",
+  "images": [
+    "/designs/focusflow/Dribbble%20shot%20-%201.png",
+    "/designs/focusflow/Dribbble%20shot%20-%202.png",
+    "/designs/focusflow/Dribbble%20shot%20-%203.png"
+  ],
+  "role": "Full Stack Engineer & Designer",
+  "client": "Personal Project",
+  "year": "2026",
+  "challenge_title": "Building a distraction-free productivity system that keeps intelligent workflows private and calm.",
+  "challenge": "Focus Flow brings together local AI task operations, offline Whisper speech recognition, focus timers, real-time analytics, routines, and wellness tools inside a soothing desktop experience. The core challenge was making powerful planning features feel effortless while keeping data and voice input on the user's device.",
+  "technologies": [
+    "Desktop App",
+    "AI",
+    "Productivity"
+  ],
+  "links": {
+    "live": null,
+    "github": "https://github.com/jaysinghchauhanexe/focasflow"
+  },
+  "link": "https://github.com/jaysinghchauhanexe/focasflow",
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Focus Flow",
+      "content": "A calm, local-first daily life operating system combining on-device AI scheduling, offline voice input, focus analytics, and mindful routines."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Building a distraction-free productivity system that keeps intelligent workflows private and calm.",
+      "content": "Focus Flow brings together local AI task operations, offline Whisper speech recognition, focus timers, real-time analytics, routines, and wellness tools inside a soothing desktop experience. The core challenge was making powerful planning features feel effortless while keeping data and voice input on the user's device."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/focusflow/Dribbble%20shot%20-%201.png",
+          "alt": "Focus Flow Screen 1"
+        },
+        {
+          "src": "/designs/focusflow/Dribbble%20shot%20-%202.png",
+          "alt": "Focus Flow Screen 2"
+        },
+        {
+          "src": "/designs/focusflow/Dribbble%20shot%20-%203.png",
+          "alt": "Focus Flow Screen 3"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Focus Flow | Jay Singh Chauhan",
+    "description": "A calm, local-first daily life operating system combining on-device AI scheduling, offline voice input, focus analytics, and mindful routines."
+  }
+}

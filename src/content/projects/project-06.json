@@ -1,0 +1,82 @@
+{
+  "id": "project-06",
+  "slug": "mevasa-modern-baby-products",
+  "title": "Mevasa - Modern Baby Products",
+  "description": "An exquisitely animated and modern e-commerce platform for baby products, using playful motion and a soft aesthetic to appeal to young parents.",
+  "category": "Website",
+  "tags": [
+    "Website",
+    "Ecommerce"
+  ],
+  "tag": null,
+  "featured": true,
+  "order": 6,
+  "thumbnail": "/designs/mevasa/Product%20page%20%231.webp",
+  "coverImage": "/designs/mevasa/Product%20page%20%231.webp",
+  "images": [
+    "/designs/mevasa/Product%20page%20%231.webp",
+    "/designs/mevasa/Mevasa%20hero.webp",
+    "/designs/mevasa/Mevasa%20Design.webp",
+    "/designs/mevasa/Mevasa%20-%20Homepage.webp",
+    "/designs/mevasa/Product%20Page.webp"
+  ],
+  "role": "Frontend Engineer",
+  "client": "Mevasa Kids",
+  "year": "2024",
+  "challenge_title": "An animated e-commerce shop for premium baby products.",
+  "challenge": "The design uses playful micro-interactions and soft pastel tones. The challenge was ensuring smooth animations did not affect the checkout performance, using optimized CSS layout techniques and lazy loading.",
+  "technologies": [
+    "Website",
+    "Ecommerce"
+  ],
+  "links": {
+    "live": "https://mevasa.in",
+    "github": null
+  },
+  "link": "https://mevasa.in",
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Mevasa - Modern Baby Products",
+      "content": "An exquisitely animated and modern e-commerce platform for baby products, using playful motion and a soft aesthetic to appeal to young parents."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "An animated e-commerce shop for premium baby products.",
+      "content": "The design uses playful micro-interactions and soft pastel tones. The challenge was ensuring smooth animations did not affect the checkout performance, using optimized CSS layout techniques and lazy loading."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/mevasa/Product%20page%20%231.webp",
+          "alt": "Mevasa - Modern Baby Products Screen 1"
+        },
+        {
+          "src": "/designs/mevasa/Mevasa%20hero.webp",
+          "alt": "Mevasa - Modern Baby Products Screen 2"
+        },
+        {
+          "src": "/designs/mevasa/Mevasa%20Design.webp",
+          "alt": "Mevasa - Modern Baby Products Screen 3"
+        },
+        {
+          "src": "/designs/mevasa/Mevasa%20-%20Homepage.webp",
+          "alt": "Mevasa - Modern Baby Products Screen 4"
+        },
+        {
+          "src": "/designs/mevasa/Product%20Page.webp",
+          "alt": "Mevasa - Modern Baby Products Screen 5"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Mevasa - Modern Baby Products | Jay Singh Chauhan",
+    "description": "An exquisitely animated and modern e-commerce platform for baby products, using playful motion and a soft aesthetic to appeal to young parents."
+  }
+}

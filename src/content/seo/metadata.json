@@ -1,0 +1,46 @@
+{
+  "site": {
+    "title": "Jay Singh Chauhan — Software Engineer & Full Stack Developer",
+    "description": "Portfolio of Jay Singh Chauhan (Jay Singh) — Full-Stack Software Engineer and UI/UX Designer crafting beautiful websites and softwares that actually converts.",
+    "applicationName": "Jay Singh Chauhan Portfolio",
+    "authors": [{ "name": "Jay Singh Chauhan", "url": "https://jaysinghchauhan.com/" }],
+    "creator": "Jay Singh Chauhan",
+    "publisher": "Jay Singh Chauhan",
+    "manifest": "/manifest.webmanifest",
+    "icons": {
+      "icon": "/favicon.ico",
+      "shortcut": "/favicon.ico",
+      "apple": "/me.webp"
+    }
+  },
+  "routes": {
+    "home": {
+      "title": "Jay Singh Chauhan — Software Engineer & Full Stack Developer",
+      "description": "Portfolio of Jay Singh Chauhan (Jay Singh) — Full-Stack Software Engineer and UI/UX Designer crafting beautiful websites and softwares that actually converts."
+    },
+    "about": {
+      "title": "About Jay Singh Chauhan — Software Engineer & Full-Stack Developer | Jay Singh Chauhan",
+      "description": "Learn about Jay Singh Chauhan (Jay Singh), a full-stack software engineer and UI/UX designer with 5+ years of experience shipping production web applications, design systems, and WebGL interfaces."
+    },
+    "projects": {
+      "title": "Selected Projects & Case Studies — Jay Singh Chauhan | Software Engineer | Jay Singh Chauhan",
+      "description": "Explore production web applications, SaaS platforms, design systems, and WebGL experiments engineered by Jay Singh Chauhan (Jay Singh), full-stack software engineer."
+    },
+    "resume": {
+      "title": "Resume & Work History — Jay Singh Chauhan | Full-Stack Software Engineer | Jay Singh Chauhan",
+      "description": "Comprehensive professional background, CV, and technical skills of Jay Singh Chauhan (Jay Singh) — 5+ years experience building web applications, React, Next.js, Node.js, and design systems."
+    },
+    "workWithMe": {
+      "title": "Work with Jay Singh Chauhan — Web Design & Full-Stack Development | Jay Singh Chauhan",
+      "description": "Work with Jay Singh Chauhan (Jay Singh), full-stack engineer and UI/UX designer. Web design that captures attention and drives conversions."
+    },
+    "notes": {
+      "title": "Technical Notes, Write-ups & Guides — Jay Singh Chauhan",
+      "description": "Thoughts, stories, and practical lessons on software engineering, design craft, freelancing ethics, and UX research by Jay Singh Chauhan."
+    },
+    "startProject": {
+      "title": "Start a Project | Jay Singh Chauhan",
+      "description": "Tell Jay Singh Chauhan about your project, timeline, and design or engineering goals."
+    }
+  }
+}

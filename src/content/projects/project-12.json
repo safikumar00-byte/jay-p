@@ -1,0 +1,65 @@
+{
+  "id": "project-12",
+  "slug": "talent-velocity-hr-solutions",
+  "title": "Talent Velocity - HR Solutions",
+  "description": "A robust recruitment and human resources platform built for the Indian market, connecting top talent with industry-leading organizations.",
+  "category": "Website",
+  "tags": [
+    "Website"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 12,
+  "thumbnail": "/designs/Talent%20Velocity/Talent%20.webp",
+  "coverImage": "/designs/Talent%20Velocity/Talent%20.webp",
+  "images": [
+    "/designs/Talent%20Velocity/Talent%20.webp",
+    "/designs/Talent%20Velocity/Talent%20Velocity%20-%20hero.webp"
+  ],
+  "role": "Developer",
+  "client": "Talent Velocity",
+  "year": "2024",
+  "challenge_title": "Talent Velocity needed a robust, fast recruiting platform tailored for the Indian recruitment market.",
+  "challenge": "The primary challenge was handling large volumes of resume processing and candidate matchmaking while ensuring seamless real-time notifications for both recruiters and job seekers. The final product connects top talent with industry-leading organizations through optimized search pipelines.",
+  "technologies": [
+    "Website"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Talent Velocity - HR Solutions",
+      "content": "A robust recruitment and human resources platform built for the Indian market, connecting top talent with industry-leading organizations."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Talent Velocity needed a robust, fast recruiting platform tailored for the Indian recruitment market.",
+      "content": "The primary challenge was handling large volumes of resume processing and candidate matchmaking while ensuring seamless real-time notifications for both recruiters and job seekers. The final product connects top talent with industry-leading organizations through optimized search pipelines."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/Talent%20Velocity/Talent%20.webp",
+          "alt": "Talent Velocity - HR Solutions Screen 1"
+        },
+        {
+          "src": "/designs/Talent%20Velocity/Talent%20Velocity%20-%20hero.webp",
+          "alt": "Talent Velocity - HR Solutions Screen 2"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Talent Velocity - HR Solutions | Jay Singh Chauhan",
+    "description": "A robust recruitment and human resources platform built for the Indian market, connecting top talent with industry-leading organizations."
+  }
+}

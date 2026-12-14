@@ -1,0 +1,65 @@
+{
+  "id": "project-18",
+  "slug": "train-station-web-design-concept",
+  "title": "Train station web design concept",
+  "description": "A concept I instantly wanted to create after seeing the astonishing architecture and atmosphere of Changi Airport in Singapore.",
+  "category": "Website",
+  "tags": [
+    "Website"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 18,
+  "thumbnail": "/designs/train-station/train-station-shot.webp",
+  "coverImage": "/designs/train-station/train-station-shot.webp",
+  "images": [
+    "/designs/train-station/train-station-shot.webp",
+    "/designs/train-station/epic-train-station.webp"
+  ],
+  "role": "UI Designer",
+  "client": "Concept Design",
+  "year": "2023",
+  "challenge_title": "A concept inspired by the striking modern architecture of Singapore's Changi Airport.",
+  "challenge": "The design explores vertical layouts, dynamic train route animations, and high-contrast color schemes to create an premium, immersive dashboard for travelers.",
+  "technologies": [
+    "Website"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Train station web design concept",
+      "content": "A concept I instantly wanted to create after seeing the astonishing architecture and atmosphere of Changi Airport in Singapore."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "A concept inspired by the striking modern architecture of Singapore's Changi Airport.",
+      "content": "The design explores vertical layouts, dynamic train route animations, and high-contrast color schemes to create an premium, immersive dashboard for travelers."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/train-station/train-station-shot.webp",
+          "alt": "Train station web design concept Screen 1"
+        },
+        {
+          "src": "/designs/train-station/epic-train-station.webp",
+          "alt": "Train station web design concept Screen 2"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Train station web design concept | Jay Singh Chauhan",
+    "description": "A concept I instantly wanted to create after seeing the astonishing architecture and atmosphere of Changi Airport in Singapore."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "breadcrumbLabel": "Resume",
+  "title": "Resume",
+  "subtitle": "/ Background & CV",
+  "downloadPdfLabel": "Download PDF",
+  "printableHtmlPath": "/jay_singh_chauhan_resume.html",
+  "name": "Jay Singh Chauhan",
+  "roleTitle": "Full Stack Developer & UI UX Designer",
+  "location": "New Delhi, India",
+  "contact": {
+    "linkedin": {
+      "label": "linkedin.com/in/jaysinghchauhanexe",
+      "href": "https://www.linkedin.com/in/jaysinghchauhanexe/"
+    },
+    "github": {
+      "label": "github.com/jaysinghchauhanexe",
+      "href": "https://github.com/jaysinghchauhanexe"
+    },
+    "website": {
+      "label": "jaysinghchauhan.com",
+      "href": "https://jaysinghchauhan.com/"
+    },
+    "email": {
+      "label": "work@jaysinghchauhan.com",
+      "href": "mailto:work@jaysinghchauhan.com"
+    }
+  },
+  "sectionHeadings": {
+    "summary": "Summary",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education"
+  },
+  "summary": "Freelance full-stack software engineer and UI/UX designer with 5+ years of experience and 120+ completed projects. Skilled across front-end and back-end development, with a strong focus on responsive design, intuitive UI/UX, and translating design intent into production-ready interfaces. Adept at delivering high-quality, user-centered products independently.",
+  "projects": [
+    {
+      "title": "Better Reports — Gen AI Business Reporting & Analytics Platform (SaaS)",
+      "bullets": [
+        "Developed a full-stack sales analytics platform managing 100,000+ invoices yearly, with advanced comparison reports and multi-filter analytics across products, customers, suppliers, invoice types, and date ranges",
+        "Built the complete frontend + backend architecture with a strong focus on modern UI/UX, performance optimization, scalable data handling, and efficient state management using Zustand, alongside AI-powered insights and real-time data visualizations"
+      ]
+    },
+    {
+      "title": "Think File — Gen AI Retrieval-Augmented Generation (RAG) Application",
+      "bullets": [
+        "Developed a modern file and document management platform with secure storage, fast access, and productivity-focused workflows",
+        "Built the complete frontend + backend with scalable architecture, responsive UI/UX, authentication, and optimized real-time file management"
+      ]
+    }
+  ],
+  "allProjectsNotePrefix": "View all projects — ",
+  "allProjectsLinkLabel": "jaysinghchauhan.com/projects",
+  "allProjectsHref": "/projects"
+}

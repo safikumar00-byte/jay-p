@@ -1,0 +1,104 @@
+{
+  "sectionTitle": "Let's Connect",
+  "goatAvatar": {
+    "defaultAvatar": "https://api.dicebear.com/10.x/voxel-art/svg?seed=man",
+    "ownerImage": "/footer-me.webp",
+    "goatImage": "/Goat.webp",
+    "title": "Click to mix!",
+    "ariaLabel": "Mix into the GOAT"
+  },
+  "askMe": {
+    "heading": "Ask me your question",
+    "backgroundImage": "/ask-me-bg.webp",
+    "inputPlaceholder": "Type your query or use your lovely voice",
+    "emailPlaceholder": "Enter your email address (e.g. name@domain.com)...",
+    "maxImageSizeMb": 5,
+    "presetChips": [
+      "What are the easter eggs?",
+      "What tech stack do you specialize in?",
+      "Tell me about your top projects",
+      "Are you available for freelance or hiring?",
+      "How can I get in touch with you?"
+    ],
+    "proceedHintPrefix": "Press",
+    "proceedHintKey": "Enter ↵",
+    "proceedHintSuffix": "to proceed",
+    "bookCallLabel": "or you can book a call with me",
+    "faqResponses": {
+      "easterEggs": "Try clicking the Bone icon in the header to summon the Dog Cursor, clicking the avatar fusion in the footer to trigger the GOAT mix chime, dragging the 3D visitor pass lanyards, browsing Previous Portfolios v1-v3, or hovering the PixelShader portraits.",
+      "techStack": "Jay specializes in Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Python, Figma, Framer Motion, and Three.js / WebGL experiences.",
+      "projects": "Top highlighted projects include Aurora (Modern Fashion E-commerce), Focus Flow (local-first AI productivity OS), Better DevDocs, Monolith Web Design, ALMN, and Mevasa — all showcased on /projects.",
+      "availability": "Yes — Jay is open to freelance product engagements, UI/UX design systems, and full-stack Next.js engineering. You can start a brief on /start-project or book a 15-min call below.",
+      "contact": "You can reach Jay at work@jaysinghchauhan.com, complete the project intake on /start-project, or book a 15-minute intro call directly below.",
+      "imageFallback": "Image attached locally! Note: live AI image analysis requires the original external AI service (unavailable in this frontend reconstruction). You can still email your screenshot directly to work@jaysinghchauhan.com or book a call below.",
+      "defaultFallback": "Live external AI chat is unavailable in this frontend reconstruction, so I’m answering from verified portfolio details: explore case studies on /projects, read guides on /notes, start a brief on /start-project, or email work@jaysinghchauhan.com."
+    }
+  },
+  "columns": [
+    {
+      "heading": "Are you an HR?",
+      "links": [
+        {
+          "label": "Linked in",
+          "href": "https://www.linkedin.com/in/jaysinghchauhanexe",
+          "external": true
+        },
+        {
+          "label": "Email",
+          "href": "mailto:work@jaysinghchauhan.com",
+          "external": false
+        },
+        {
+          "label": "Resume",
+          "href": "/resume",
+          "external": false
+        }
+      ]
+    },
+    {
+      "heading": "Fellow developer?",
+      "links": [
+        {
+          "label": "Github",
+          "href": "https://github.com/jaysinghchauhanexe",
+          "external": true
+        },
+        {
+          "label": "Dribbble",
+          "href": "https://dribbble.com/jaysinghchauhanexe",
+          "external": true
+        },
+        {
+          "label": "Linked in",
+          "href": "https://www.linkedin.com/in/jaysinghchauhanexe",
+          "external": true
+        }
+      ]
+    },
+    {
+      "heading": "Want to connect?",
+      "links": [
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/jaychauhan.exe",
+          "external": true
+        },
+        {
+          "label": "Twitter (X)",
+          "href": "https://x.com/jaychauhanexe1",
+          "external": true
+        },
+        {
+          "label": "Discord",
+          "href": "https://discord.com/users/851376020132200459",
+          "external": true
+        }
+      ]
+    }
+  ],
+  "bottomBar": {
+    "ownerLabel": "Jay Singh Chauhan",
+    "statusPrefix": "Currently Building",
+    "statusBlurredText": "Nice Try!"
+  }
+}

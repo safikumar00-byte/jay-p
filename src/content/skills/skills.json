@@ -1,0 +1,120 @@
+{
+  "homeTable": {
+    "title": "Skills",
+    "subtitle": "What I know & build with",
+    "headers": ["#", "SKILLS", "DETAILS"],
+    "items": [
+      {
+        "id": "skill-1",
+        "number": "01",
+        "title": "Expertise",
+        "segments": [
+          { "text": "Research, design, and build", "highlight": true },
+          { "text": " and constantly question how things can be made better.", "highlight": false }
+        ]
+      },
+      {
+        "id": "skill-2",
+        "number": "02",
+        "title": "Technology",
+        "segments": [
+          { "text": "Comfortable with ", "highlight": false },
+          { "text": "most tech stacks", "highlight": true },
+          { "text": ", currently ", "highlight": false },
+          { "text": "working with python, rust.", "highlight": true }
+        ]
+      },
+      {
+        "id": "skill-3",
+        "number": "03",
+        "title": "Design Engineer",
+        "segments": [
+          { "text": "Loved designing websites", "highlight": true },
+          { "text": " for clients and hence got ", "highlight": false },
+          { "text": "familiar with UI UX.", "highlight": true }
+        ]
+      },
+      {
+        "id": "skill-4",
+        "number": "04",
+        "title": "Graphic Design",
+        "segments": [
+          { "text": "Working as a intern", "highlight": true },
+          { "text": " at small startup made me acquire this skill as well.", "highlight": false }
+        ]
+      }
+    ]
+  },
+  "techStackCategories": [
+    {
+      "title": "FRONT END",
+      "items": [
+        "REACT JS",
+        "NEXT JS",
+        "TAILWIND CSS",
+        "SHADCN UI",
+        "FRAMER MOTION",
+        "REDUX",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "title": "BACK END",
+      "items": [
+        "NODE JS",
+        "EXPRESS",
+        "MONGODB",
+        "POSTGRESQL",
+        "SUPABASE",
+        "FIREBASE",
+        "MYSQL"
+      ]
+    },
+    {
+      "title": "LANGUAGE",
+      "items": ["JAVASCRIPT", "TYPESCRIPT", "PYTHON", "C++", "PHP"]
+    },
+    {
+      "title": "TOOLS",
+      "items": [
+        "GIT",
+        "GITHUB",
+        "CURSOR",
+        "DOCKER",
+        "CLAUDE",
+        "GEMINI",
+        "WORDPRESS",
+        "ELEMENTOR",
+        "SHOPIFY",
+        "WIX"
+      ]
+    },
+    {
+      "title": "DEPLOYMENT",
+      "items": ["VERCEL", "AWS", "GOOGLE CLOUD", "NETLIFY"]
+    },
+    {
+      "title": "DESIGN",
+      "items": ["FIGMA"]
+    }
+  ],
+  "resumeSkillGroups": [
+    {
+      "category": "Languages/Frameworks",
+      "items": "JavaScript, Node JS, TypeScript, HTML, CSS, Next JS, React JS, REST API"
+    },
+    {
+      "category": "Design & Product",
+      "items": "Figma, UI/UX Design, Responsive Design, Design Systems"
+    },
+    {
+      "category": "Cloud/Database",
+      "items": "Vercel, GCP, AWS, Firebase, PostgreSQL, MongoDB"
+    },
+    {
+      "category": "Platforms & Tools",
+      "items": "WordPress, Shopify, Zustand, Agentic AI"
+    }
+  ]
+}

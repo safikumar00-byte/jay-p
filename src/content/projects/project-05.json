@@ -1,0 +1,83 @@
+{
+  "id": "project-05",
+  "slug": "almn-web-design",
+  "title": "ALMN Web design",
+  "description": "ALMN is a premium design agency landing page concept exploring advanced typography, glassmorphism, and minimal layouts.",
+  "category": "Website",
+  "tags": [
+    "Website",
+    "Design"
+  ],
+  "tag": "Figma",
+  "featured": true,
+  "order": 5,
+  "thumbnail": "/designs/ALMN/ALMN-hero-mockup.webp",
+  "coverImage": "/designs/ALMN/ALMN-hero-mockup.webp",
+  "images": [
+    "/designs/ALMN/ALMN-hero-mockup.webp",
+    "/designs/ALMN/services.webp",
+    "/designs/ALMN/ALMN-4.webp",
+    "/designs/ALMN/stats%20section.webp",
+    "/designs/ALMN/ALMN-hero-mobile.webp"
+  ],
+  "role": "Designer",
+  "client": "ALMN Agency",
+  "year": "2023",
+  "challenge_title": "A premium agency landing page featuring glassmorphism, precise layouts, and minimal structure.",
+  "challenge": "The challenge was displaying high-resolution screenshots without cluttering the screen, using clean grids and structured page flows.",
+  "technologies": [
+    "Figma",
+    "Website",
+    "Design"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "ALMN Web design",
+      "content": "ALMN is a premium design agency landing page concept exploring advanced typography, glassmorphism, and minimal layouts."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "A premium agency landing page featuring glassmorphism, precise layouts, and minimal structure.",
+      "content": "The challenge was displaying high-resolution screenshots without cluttering the screen, using clean grids and structured page flows."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/ALMN/ALMN-hero-mockup.webp",
+          "alt": "ALMN Web design Screen 1"
+        },
+        {
+          "src": "/designs/ALMN/services.webp",
+          "alt": "ALMN Web design Screen 2"
+        },
+        {
+          "src": "/designs/ALMN/ALMN-4.webp",
+          "alt": "ALMN Web design Screen 3"
+        },
+        {
+          "src": "/designs/ALMN/stats%20section.webp",
+          "alt": "ALMN Web design Screen 4"
+        },
+        {
+          "src": "/designs/ALMN/ALMN-hero-mobile.webp",
+          "alt": "ALMN Web design Screen 5"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "ALMN Web design | Jay Singh Chauhan",
+    "description": "ALMN is a premium design agency landing page concept exploring advanced typography, glassmorphism, and minimal layouts."
+  }
+}

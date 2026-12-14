@@ -1,0 +1,48 @@
+{
+  "reviews": [
+    {
+      "id": "rev-1",
+      "code": "#RV-001",
+      "name": "JORDI BOUMAN",
+      "role": "FOUNDER, FORMULASIMRIGS.COM",
+      "avatar": "/Client/images/jordi.webp",
+      "quote": "\"Jay was an absolute pleasure to work with. Highly skilled, prompt, and delivered top-notch results beyond our expectations.\"",
+      "rating": 5,
+      "sector": "Simulator Rigs",
+      "location": "Amsterdam, Netherlands"
+    },
+    {
+      "id": "rev-2",
+      "code": "#RV-002",
+      "name": "QUINTIN GIBBES",
+      "role": "FOUNDER, SMART TECH",
+      "avatar": "/Client/images/quintin.webp",
+      "quote": "\"Exceptional engineering quality and speed. Jay transformed our web platform with incredible detail and high performance.\"",
+      "rating": 5,
+      "sector": "Smart Home Services",
+      "location": "Willemstad, Curacao"
+    },
+    {
+      "id": "rev-3",
+      "code": "#RV-003",
+      "name": "LOVISH GULATI",
+      "role": "FOUNDER, DIVI AWESOME",
+      "avatar": "/Client/images/lovish.webp",
+      "quote": "\"Brilliant developer! Jay executed our complex product features seamlessly with fantastic communication throughout.\"",
+      "rating": 5,
+      "sector": "Digital Products",
+      "location": "Lucknow, India"
+    },
+    {
+      "id": "rev-4",
+      "code": "#RV-004",
+      "name": "ECLIENTCARE",
+      "role": "MANAGER, DIGITAL AGENCY",
+      "avatar": "/Client/images/eclientcare-avatar.svg",
+      "quote": "\"Jay was professional, proactive and helped me figure out the layout, designs etc. Thank You\"",
+      "rating": 5,
+      "sector": "Web Agency",
+      "location": "United States"
+    }
+  ]
+}

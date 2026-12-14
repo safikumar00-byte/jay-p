@@ -1,0 +1,60 @@
+{
+  "id": "project-16",
+  "slug": "reflecto-lighting-and-ray-study",
+  "title": "Reflecto - Lighting & Ray Study",
+  "description": "An experimental Figma project exploring advanced lighting effects, ray tracing, and realistic reflections in digital interface design.",
+  "category": "Website",
+  "tags": [
+    "Website"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 16,
+  "thumbnail": "/designs/reflecto/Reflecto%20dribble%20shot%20%231.webp",
+  "coverImage": "/designs/reflecto/Reflecto%20dribble%20shot%20%231.webp",
+  "images": [
+    "/designs/reflecto/Reflecto%20dribble%20shot%20%231.webp"
+  ],
+  "role": "UI Designer",
+  "client": "Figma Community Project",
+  "year": "2024",
+  "challenge_title": "An experimental layout investigating advanced lighting, ray tracing, and reflections inside flat digital user interfaces.",
+  "challenge": "The project pushed Figma's limits in vector rendering and shadow stacking to create lifelike 3D-esque elements without using actual 3D software.",
+  "technologies": [
+    "Website"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Reflecto - Lighting & Ray Study",
+      "content": "An experimental Figma project exploring advanced lighting effects, ray tracing, and realistic reflections in digital interface design."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "An experimental layout investigating advanced lighting, ray tracing, and reflections inside flat digital user interfaces.",
+      "content": "The project pushed Figma's limits in vector rendering and shadow stacking to create lifelike 3D-esque elements without using actual 3D software."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/reflecto/Reflecto%20dribble%20shot%20%231.webp",
+          "alt": "Reflecto - Lighting & Ray Study Screen 1"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Reflecto - Lighting & Ray Study | Jay Singh Chauhan",
+    "description": "An experimental Figma project exploring advanced lighting effects, ray tracing, and realistic reflections in digital interface design."
+  }
+}

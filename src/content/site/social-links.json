@@ -1,0 +1,44 @@
+{
+  "fiverr": {
+    "id": "fiverr",
+    "name": "Fiverr",
+    "url": "https://www.fiverr.com/jaychauhan123",
+    "handle": "@jaychauhan123"
+  },
+  "linkedin": {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/in/jaysinghchauhanexe",
+    "handle": "@jaysinghchauhanexe"
+  },
+  "instagram": {
+    "id": "instagram",
+    "name": "Instagram",
+    "url": "https://www.instagram.com/jaychauhan.exe",
+    "handle": "@jaychauhan.exe"
+  },
+  "dribbble": {
+    "id": "dribbble",
+    "name": "Dribbble",
+    "url": "https://dribbble.com/jaysinghchauhanexe",
+    "handle": "@jaysinghchauhanexe"
+  },
+  "discord": {
+    "id": "discord",
+    "name": "Discord",
+    "url": "https://discord.com/users/851376020132200459",
+    "handle": "jaychauhan"
+  },
+  "twitter": {
+    "id": "twitter",
+    "name": "Twitter (X)",
+    "url": "https://x.com/jaychauhanexe1",
+    "handle": "@jaychauhanexe1"
+  },
+  "github": {
+    "id": "github",
+    "name": "GitHub",
+    "url": "https://github.com/jaysinghchauhanexe",
+    "handle": "@jaysinghchauhanexe"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "4",
+  "slug": "ux-research-how-i-do-it",
+  "title": "UX Research — How I Actually Do It (Without Corporate Fluff)",
+  "excerpt": "A practical, field-tested guide to user research: skipping 40-page slide decks, observing the say-do gap, rapid usability tests, and turning messy user feedback into clean interface decisions.",
+  "date": "Sep 10, 2026",
+  "readTime": "5 min read",
+  "tags": [
+    "UX Research",
+    "Product Design",
+    "User Testing",
+    "Methodology"
+  ],
+  "thumbnail": "/notes/ux-research.webp",
+  "author": {
+    "name": "Jay Singh Chauhan",
+    "role": "Full-Stack Developer & Designer",
+    "avatar": "/footer-me.webp"
+  },
+  "sections": [
+    {
+      "type": "callout",
+      "title": "The Pragmatic Approach",
+      "content": "UX research is frequently overcomplicated with academic jargon, endless personas, and bloated slide decks that nobody reads. True user research is simple: observe real humans attempting to accomplish a real task, identify where they hesitate or get frustrated, and eliminate the friction."
+    },
+    {
+      "type": "heading",
+      "content": "1. The \"Shadow & Observe\" Method"
+    },
+    {
+      "type": "paragraph",
+      "content": "Instead of asking users “What features do you wish you had?”, I ask them to share their screen and complete their routine workflow while thinking aloud. People are notoriously bad at predicting what they want, but their cursor never lies when they get lost."
+    },
+    {
+      "type": "heading",
+      "content": "2. Spotting the \"Say-Do Gap\""
+    },
+    {
+      "type": "paragraph",
+      "content": "In surveys, users frequently claim: *“I want 20 custom filtering options and deep configuration settings.”* But when you track actual production telemetry, 92% of users stick to the smart default view. Research must separate aspirational feedback from actual behavioral patterns."
+    },
+    {
+      "type": "heading",
+      "content": "3. Rapid 48-Hour Clickable Prototypes"
+    },
+    {
+      "type": "paragraph",
+      "content": "Testing static Figma mockups only tests visual layout. Testing a quick clickable React/Next.js prototype with real keyboard input, realistic latency, and live validation tests the *actual muscle memory* of the product. Testing early with 5 target users reveals 80% of usability bottlenecks."
+    },
+    {
+      "type": "heading",
+      "content": "4. Non-Leading Interview Techniques"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Avoid leading questions: Instead of asking \"Did you find the checkout easy?\", ask \"Walk me through how you finalized the purchase.\"",
+        "Embrace awkward silences: When a user hesitates, resist the urge to help immediately. The 5 seconds of struggle will tell you exactly what visual cue is missing.",
+        "Dig into the \"Why\": When a user expresses frustration with a button, ask \"What were you expecting to happen when you clicked that?\"",
+        "Group observations by friction severity: Critical blockers (cannot finish task), Cognitive friction (slowed down), and Aesthetic feedback (cosmetic opinions)."
+      ]
+    },
+    {
+      "type": "quote",
+      "content": "Good UX research does not validate your preconceived ideas; it humbles your assumptions and shows you the product through fresh, unjaded eyes."
+    },
+    {
+      "type": "heading",
+      "content": "5. From Raw Notes to Code Action Items"
+    },
+    {
+      "type": "paragraph",
+      "content": "The outcome of a research sprint should never be a static PDF report that gathers dust in Google Drive. It should be a crisp list of actionable UI tweaks: simplifying form fields, adding autofocus states, rewriting confusing microcopy, or rethinking information architecture."
+    }
+  ],
+  "seo": {
+    "title": "UX Research — How I Actually Do It (Without Corporate Fluff) | Jay Singh Chauhan",
+    "description": "A practical, field-tested guide to user research: skipping 40-page slide decks, observing the say-do gap, rapid usability tests, and turning messy user feedback into clean interface decisions."
+  }
+}

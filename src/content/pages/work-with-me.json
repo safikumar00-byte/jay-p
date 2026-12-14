@@ -1,0 +1,211 @@
+{
+  "hero": {
+    "bannerImage": "/work-with-me-hero.png",
+    "bannerAlt": "Pixel Art Cloud Landscape Banner",
+    "line1": "Web design that captures",
+    "selectableWord1": "attention",
+    "middleWord": "and drives",
+    "selectableWord2": "conversions",
+    "description": "From the first impression to the final click, I create beautiful, intuitive websites that build trust, engage your audience, and help your business grow.",
+    "primaryCta": {
+      "label": "Work with me",
+      "href": "/start-project",
+      "avatar": "/footer-me.webp",
+      "avatarAlt": "Jay"
+    },
+    "secondaryCta": {
+      "label": "Explore my work",
+      "href": "#selected-projects"
+    },
+    "ratingPrefix": "5+ rating from",
+    "clientAvatars": [
+      { "src": "/Client/images/jordi.webp", "alt": "Jordi Bouman" },
+      { "src": "/Client/images/quintin.webp", "alt": "Quintin Gibbes" },
+      { "src": "/Client/images/lovish.webp", "alt": "Lovish Gulati" }
+    ],
+    "ratingSuffix": "35+ Trusted clients worldwide",
+    "stats": [
+      { "value": "5+", "label": "Years Experience" },
+      { "value": "28+", "label": "Projects Delivered" },
+      { "value": "100+", "label": "Design Components" },
+      { "value": "8+", "label": "Countries clients" }
+    ]
+  },
+  "selectedProjects": {
+    "title": "Selected Projects",
+    "ctaLabel": "View all projects",
+    "ctaHref": "/projects",
+    "count": 6
+  },
+  "approach": {
+    "title": "Approach",
+    "subtitle": "How I work & build",
+    "researchTopics": [
+      {
+        "id": "audience",
+        "quote": "Uncover user intent and pain points to design intuitive flows that convert."
+      },
+      {
+        "id": "business",
+        "quote": "Align website structure with business goals, conversion KPIs, and brand trust."
+      },
+      {
+        "id": "competitors",
+        "quote": "Analyze market competitors to spot UX gaps and standout positioning opportunities."
+      }
+    ],
+    "steps": [
+      {
+        "id": "approach-1",
+        "number": "01.",
+        "highlight": "Research",
+        "description": "the problem, audience, and business goals."
+      },
+      {
+        "id": "approach-2",
+        "number": "02.",
+        "highlight": "Structure",
+        "description": "ideas, workflows, and project requirements."
+      },
+      {
+        "id": "approach-3",
+        "number": "03.",
+        "highlight": "Design",
+        "description": "intuitive interfaces with clarity and purpose."
+      },
+      {
+        "id": "approach-4",
+        "number": "04.",
+        "highlight": "Develop",
+        "description": "with the right tools and scalable technologies."
+      },
+      {
+        "id": "approach-5",
+        "number": "05.",
+        "highlight": "Polish",
+        "description": "every detail for a seamless experience."
+      },
+      {
+        "id": "approach-6",
+        "number": "06.",
+        "highlight": "Stay curious",
+        "description": "and explore better ways to solve problems."
+      }
+    ]
+  },
+  "mosaic": {
+    "journeyWords": [
+      { "text": "What", "isBold": false },
+      { "text": "started", "isBold": false },
+      { "text": "as", "isBold": false },
+      { "text": "a", "isBold": false },
+      { "text": "curiosity", "isBold": true },
+      { "text": "for", "isBold": true },
+      { "text": "design", "isBold": true },
+      { "text": "and", "isBold": true },
+      { "text": "code", "isBold": true },
+      { "text": "quickly", "isBold": false },
+      { "text": "grew", "isBold": false },
+      { "text": "into", "isBold": false },
+      { "text": "a", "isBold": false },
+      { "text": "passion", "isBold": true },
+      { "text": "for", "isBold": true },
+      { "text": "building", "isBold": true },
+      { "text": "impactful", "isBold": true },
+      { "text": "products", "isBold": true },
+      { "text": "for", "isBold": true },
+      { "text": "real", "isBold": true },
+      { "text": "businesses", "isBold": true },
+      { "text": "worldwide.", "isBold": true },
+      { "text": "Over", "isBold": false },
+      { "text": "the", "isBold": false },
+      { "text": "years,", "isBold": false },
+      { "text": "I've", "isBold": false },
+      { "text": "helped", "isBold": false },
+      { "text": "ambitious", "isBold": false },
+      { "text": "teams", "isBold": false },
+      { "text": "and", "isBold": false },
+      { "text": "founders", "isBold": false },
+      { "text": "transform", "isBold": false },
+      { "text": "their", "isBold": false },
+      { "text": "visions", "isBold": false },
+      { "text": "into", "isBold": false },
+      { "text": "high-converting,", "isBold": true },
+      { "text": "thoughtfully", "isBold": true },
+      { "text": "crafted", "isBold": true },
+      { "text": "experiences", "isBold": true },
+      { "text": "that", "isBold": false },
+      { "text": "people", "isBold": true },
+      { "text": "genuinely", "isBold": true },
+      { "text": "rely", "isBold": true },
+      { "text": "on", "isBold": true },
+      { "text": "every", "isBold": true },
+      { "text": "day.", "isBold": true }
+    ],
+    "rows": [
+      [
+        { "title": "Focus Flow", "src": "/designs/focusflow/Dribbble shot - 1.png" },
+        { "title": "Greater Construction", "src": "/designs/Greater Construction/mockup.webp" },
+        { "title": "Monolith", "src": "/designs/Monolith/Dribbble shot %231.webp" },
+        { "title": "ALMN", "src": "/designs/ALMN/ALMN-hero-mockup.webp" },
+        { "title": "Better DevDocs", "src": "/designs/Better DevDocs/Home.webp" }
+      ],
+      [
+        { "title": "Hosting Solutions", "src": "/designs/hosting/Green Hosting - Hero.webp" },
+        { "title": "Think File", "src": "/designs/think file/think-file.webp" },
+        { "title": "Talent Velocity", "src": "/designs/Talent Velocity/Talent Velocity - hero.webp" },
+        { "title": "Sales Mobility", "src": "/designs/Sales Mobility/mockup-1.webp" },
+        { "title": "Floragao", "src": "/designs/Floragao/floragao-hero.webp" }
+      ],
+      [
+        { "title": "Toastloshi Artisan Bakery", "src": "/designs/toastloshi/toastloshi - hero.webp" },
+        { "title": "Mevasa Baby Products", "src": "/designs/mevasa/Product page %231.webp" },
+        { "title": "Reflecto Light Study", "src": "/designs/reflecto/Reflecto dribble shot %231.webp" },
+        { "title": "Tevino Luxury Fashion", "src": "/designs/Tevino/Tevino dribble shot %231.webp" },
+        { "title": "Focas AI Scheduler", "src": "/designs/focas/Focas.webp" }
+      ]
+    ]
+  },
+  "pricing": {
+    "title": "What you get",
+    "subtitle": "Services I offer",
+    "startingLabel": "STARTING AT JUST",
+    "startingPrice": "$350",
+    "customCtaPrefix": "Custom requirement? Let’s",
+    "customCtaLinkLabel": "connect",
+    "customCtaLinkHref": "/start-project",
+    "customCtaSuffix": "and figure out together!",
+    "services": [
+      {
+        "id": "ui-ux",
+        "title": "UI/UX Design",
+        "description": "Brand-aligned interfaces crafted with clarity, detail, and purpose."
+      },
+      {
+        "id": "design-research",
+        "title": "Design Research",
+        "description": "Audience and competitor insights that shape stronger user flows."
+      },
+      {
+        "id": "mobile-responsive",
+        "title": "Mobile Responsive",
+        "description": "Fluid layouts that work beautifully across every screen."
+      },
+      {
+        "id": "performance-seo",
+        "title": "Performance & SEO",
+        "description": "Fast, semantic websites built for visibility and engagement."
+      },
+      {
+        "id": "design-system",
+        "title": "Design System",
+        "description": "Scalable components, tokens, and patterns for consistent design."
+      },
+      {
+        "id": "microinteractions",
+        "title": "Microinteractions",
+        "description": "Thoughtful animations and interactions that make products feel alive."
+      }
+    ]
+  }
+}

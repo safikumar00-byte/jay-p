@@ -1,0 +1,79 @@
+{
+  "id": "project-01",
+  "slug": "aurora-modern-fashion-e-commerce",
+  "title": "Aurora - Modern Fashion E-commerce",
+  "description": "A modern women's fashion storefront designed around confident browsing, editorial product storytelling, and a refined shopping experience.",
+  "category": "Website",
+  "tags": [
+    "Website",
+    "Ecommerce",
+    "Fashion"
+  ],
+  "tag": null,
+  "featured": true,
+  "order": 1,
+  "thumbnail": "/designs/Aurora/Dribbble%20shot%20HD%20-%201.png",
+  "coverImage": "/designs/Aurora/Dribbble%20shot%20HD%20-%201.png",
+  "images": [
+    "/designs/Aurora/Dribbble%20shot%20HD%20-%201.png",
+    "/designs/Aurora/Dribbble%20shot%20HD%20-%202.png",
+    "/designs/Aurora/hero.png",
+    "/designs/Aurora/fullpage.png"
+  ],
+  "role": "UI/UX Designer & Developer",
+  "client": "Aurora Fashion",
+  "year": "2026",
+  "challenge_title": "Creating a premium fashion storefront that feels editorial, effortless, and easy to shop.",
+  "challenge": "Aurora needed a modern women's fashion experience that balances visual storytelling with clear product discovery. The design focuses on confident typography, curated collections, responsive browsing, and a polished path from inspiration to checkout.",
+  "technologies": [
+    "Website",
+    "Ecommerce",
+    "Fashion"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Aurora - Modern Fashion E-commerce",
+      "content": "A modern women's fashion storefront designed around confident browsing, editorial product storytelling, and a refined shopping experience."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Creating a premium fashion storefront that feels editorial, effortless, and easy to shop.",
+      "content": "Aurora needed a modern women's fashion experience that balances visual storytelling with clear product discovery. The design focuses on confident typography, curated collections, responsive browsing, and a polished path from inspiration to checkout."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/Aurora/Dribbble%20shot%20HD%20-%201.png",
+          "alt": "Aurora - Modern Fashion E-commerce Screen 1"
+        },
+        {
+          "src": "/designs/Aurora/Dribbble%20shot%20HD%20-%202.png",
+          "alt": "Aurora - Modern Fashion E-commerce Screen 2"
+        },
+        {
+          "src": "/designs/Aurora/hero.png",
+          "alt": "Aurora - Modern Fashion E-commerce Screen 3"
+        },
+        {
+          "src": "/designs/Aurora/fullpage.png",
+          "alt": "Aurora - Modern Fashion E-commerce Screen 4"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Aurora - Modern Fashion E-commerce | Jay Singh Chauhan",
+    "description": "A modern women's fashion storefront designed around confident browsing, editorial product storytelling, and a refined shopping experience."
+  }
+}

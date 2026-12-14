@@ -1,0 +1,92 @@
+{
+  "id": "1",
+  "slug": "how-not-to-get-your-fiverr-account-dead",
+  "title": "How Not to Get Your Fiverr Account Dead",
+  "excerpt": "The story of how walking away from a crypto scammer tanked my Level 2 Fiverr profile to Level 0 overnight, why the algorithm punished me, and why ethics will always beat marketplace stars.",
+  "date": "Sep 24, 2026",
+  "readTime": "6 min read",
+  "tags": [
+    "Freelancing",
+    "Client Stories",
+    "Ethics",
+    "Lessons"
+  ],
+  "thumbnail": "/notes/fiverr-crypto.webp",
+  "author": {
+    "name": "Jay Singh Chauhan",
+    "role": "Full-Stack Developer & Designer",
+    "avatar": "/footer-me.webp"
+  },
+  "sections": [
+    {
+      "type": "callout",
+      "title": "The Reality Check",
+      "content": "Freelancing platforms give you distribution, but they do not protect your spine. When you choose integrity over revenue on algorithmic platforms, you will often take a hit. Here is the unfiltered story of how saying \"no\" to a scam wiped out my Level 2 status, and why I would do it again in a heartbeat."
+    },
+    {
+      "type": "heading",
+      "content": "1. The Setup: The Crypto \"Token Launcher\" Client"
+    },
+    {
+      "type": "paragraph",
+      "content": "Back when my Fiverr profile was thriving at `Level 2` with consistent 5-star ratings and recurring orders, an active buyer approached me for high-volume graphic and web assets. On paper, it seemed like standard Web3 promo graphics. But within a couple of weeks, the real mechanism became blatantly clear."
+    },
+    {
+      "type": "paragraph",
+      "content": "He was running an industrial-scale pump-and-dump scheme: launching fake hype tokens, running deceptive Telegram channels to lure retail investors with manufactured proof, and pulling liquidity the moment money pooled in. Once the wallet was drained, he would discard the project and move onto the next token under a new pseudonym."
+    },
+    {
+      "type": "heading",
+      "content": "2. Drawing the Line and the Retaliation"
+    },
+    {
+      "type": "paragraph",
+      "content": "Designing landing pages and social banners for legitimate projects is one thing; acting as an accessory to draining people’s savings is another. I refused to continue working on any further launches and told him directly that I was stepping away."
+    },
+    {
+      "type": "paragraph",
+      "content": "The response was swift retaliation. He immediately disputed and cancelled the active orders, opened support tickets claiming dissatisfaction, and left malicious feedback. On Fiverr, order cancellation ratios and dispute rates are heavily weighted by the automated `Success Score` algorithm."
+    },
+    {
+      "type": "quote",
+      "content": "Freelance algorithms are blind to morality. When a malicious buyer initiates cancellations, the platform sees a delivery failure, not an ethical refusal."
+    },
+    {
+      "type": "heading",
+      "content": "3. The Algorithmic Freefall: Level 2 to Level 0"
+    },
+    {
+      "type": "paragraph",
+      "content": "In the span of 48 hours, my profile plummeted from `Level 2 Top Performer` straight down to `Level 0`. Impressions dropped off a cliff from thousands a day to virtually zero. Contacting platform support yielded the classic templated response: *“The Success Score is calculated automatically by machine learning models and cannot be manually modified by support agents.”*"
+    },
+    {
+      "type": "paragraph",
+      "content": "Once an account enters that automated shadow realm, organic search ranking evaporates. Reviving it organically becomes nearly impossible because you need order volume to rebuild the score, but the platform stops showing your gigs to anyone."
+    },
+    {
+      "type": "heading",
+      "content": "4. Rules to Protect Yourself on Freelance Platforms"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Vague Project Scope Red Flags: If a client is evasive about the real business model, team identity, or where funds are directed, decline before accepting an order milestone.",
+        "Never Keep All Your Eggs in One Algorithmic Basket: Relying 100% on any single marketplace means their algorithm owns your livelihood. Diversify into direct client pipelines, referrals, and independent contracts.",
+        "Set Clear Terms in Writing: Document all deliverables meticulously within platform chat logs. It might not sway automated scores, but it prevents direct financial clawbacks.",
+        "Know When to Walk Away: A 5-star rating on a platform is temporary. Knowing you didn’t help scam unsuspecting people lasts forever."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "5. Zero Regrets"
+    },
+    {
+      "type": "paragraph",
+      "content": "While losing a high-ranking freelance profile stung initially, it was the best thing that could have happened. It forced me off the marketplace hamster wheel and accelerated my transition to building direct client relationships, shipping bespoke software, and taking full ownership of my craft without worrying about a volatile 5-star metric."
+    }
+  ],
+  "seo": {
+    "title": "How Not to Get Your Fiverr Account Dead | Jay Singh Chauhan",
+    "description": "The story of how walking away from a crypto scammer tanked my Level 2 Fiverr profile to Level 0 overnight, why the algorithm punished me, and why ethics will always beat marketplace stars."
+  }
+}

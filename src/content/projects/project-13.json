@@ -1,0 +1,82 @@
+{
+  "id": "project-13",
+  "slug": "floraflo-flower-and-bokeh-shop",
+  "title": "Floraflo - Flower & Bokeh Shop",
+  "description": "A beautiful online marketplace for flowers and bespoke bouquets, featuring a vibrant design that highlights the artistry of floral arrangements.",
+  "category": "Website",
+  "tags": [
+    "Website",
+    "Ecommerce"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 13,
+  "thumbnail": "/designs/Floragao/floragao-hero.webp",
+  "coverImage": "/designs/Floragao/floragao-hero.webp",
+  "images": [
+    "/designs/Floragao/floragao-hero.webp",
+    "/designs/Floragao/floragao-homepage.webp",
+    "/designs/Floragao/categories.webp",
+    "/designs/Floragao/features.webp",
+    "/designs/Floragao/shop.webp"
+  ],
+  "role": "UI/UX Designer & Developer",
+  "client": "Floraflo Shop",
+  "year": "2023",
+  "challenge_title": "An online marketplace for custom floral bouquets.",
+  "challenge": "The objective was to build a visually engaging storefront that captures the artistry and delicate colors of fresh arrangements, combined with an interactive flower builder where users can select and combine blooms. The challenge was maintaining high-fidelity visuals while keeping load times under 1 second.",
+  "technologies": [
+    "Website",
+    "Ecommerce"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Floraflo - Flower & Bokeh Shop",
+      "content": "A beautiful online marketplace for flowers and bespoke bouquets, featuring a vibrant design that highlights the artistry of floral arrangements."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "An online marketplace for custom floral bouquets.",
+      "content": "The objective was to build a visually engaging storefront that captures the artistry and delicate colors of fresh arrangements, combined with an interactive flower builder where users can select and combine blooms. The challenge was maintaining high-fidelity visuals while keeping load times under 1 second."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/Floragao/floragao-hero.webp",
+          "alt": "Floraflo - Flower & Bokeh Shop Screen 1"
+        },
+        {
+          "src": "/designs/Floragao/floragao-homepage.webp",
+          "alt": "Floraflo - Flower & Bokeh Shop Screen 2"
+        },
+        {
+          "src": "/designs/Floragao/categories.webp",
+          "alt": "Floraflo - Flower & Bokeh Shop Screen 3"
+        },
+        {
+          "src": "/designs/Floragao/features.webp",
+          "alt": "Floraflo - Flower & Bokeh Shop Screen 4"
+        },
+        {
+          "src": "/designs/Floragao/shop.webp",
+          "alt": "Floraflo - Flower & Bokeh Shop Screen 5"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Floraflo - Flower & Bokeh Shop | Jay Singh Chauhan",
+    "description": "A beautiful online marketplace for flowers and bespoke bouquets, featuring a vibrant design that highlights the artistry of floral arrangements."
+  }
+}

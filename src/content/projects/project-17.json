@@ -1,0 +1,74 @@
+{
+  "id": "project-17",
+  "slug": "focas-ai-scheduling-assistant",
+  "title": "Focas - AI Scheduling Assistant",
+  "description": "A daily habit-tracking and scheduling application powered by AI to help users optimize their productivity and maintain a balanced lifestyle.",
+  "category": "Web App",
+  "tags": [
+    "Web App",
+    "AI",
+    "Productivity"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 17,
+  "thumbnail": "/designs/focas/Focas.webp",
+  "coverImage": "/designs/focas/Focas.webp",
+  "images": [
+    "/designs/focas/Focas.webp",
+    "/designs/focas/2.webp",
+    "/designs/focas/3.webp"
+  ],
+  "role": "Frontend Engineer",
+  "client": "Personal Project",
+  "year": "2025",
+  "challenge_title": "AI-powered scheduling assistant designed to streamline calendar management and meeting coordination.",
+  "challenge": "The technical challenge involved integrating with Google Calendar and Outlook APIs to provide real-time availability updates, and developing an intuitive chat interface for scheduling that felt natural and efficient.",
+  "technologies": [
+    "Web App",
+    "AI",
+    "Productivity"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Focas - AI Scheduling Assistant",
+      "content": "A daily habit-tracking and scheduling application powered by AI to help users optimize their productivity and maintain a balanced lifestyle."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "AI-powered scheduling assistant designed to streamline calendar management and meeting coordination.",
+      "content": "The technical challenge involved integrating with Google Calendar and Outlook APIs to provide real-time availability updates, and developing an intuitive chat interface for scheduling that felt natural and efficient."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/focas/Focas.webp",
+          "alt": "Focas - AI Scheduling Assistant Screen 1"
+        },
+        {
+          "src": "/designs/focas/2.webp",
+          "alt": "Focas - AI Scheduling Assistant Screen 2"
+        },
+        {
+          "src": "/designs/focas/3.webp",
+          "alt": "Focas - AI Scheduling Assistant Screen 3"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Focas - AI Scheduling Assistant | Jay Singh Chauhan",
+    "description": "A daily habit-tracking and scheduling application powered by AI to help users optimize their productivity and maintain a balanced lifestyle."
+  }
+}

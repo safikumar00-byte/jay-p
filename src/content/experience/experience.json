@@ -1,0 +1,107 @@
+{
+  "sectionTitle": "Experience",
+  "sectionSubtitle": "Where I have worked",
+  "timeline": [
+    {
+      "id": "exp-1",
+      "startDate": "Present",
+      "endDate": "Feb 2025",
+      "title": "Freelance",
+      "subtitle": "Software Engineer",
+      "description": "Building full-stack web applications and digital products across frontend, backend, UI, and product development.",
+      "videoSrc": "/Experience/present.webm",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase",
+        "Vercel",
+        "Figma",
+        "Redis"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "startDate": "Feb 2025",
+      "endDate": "Nov 2024",
+      "title": "Insights Mafia",
+      "subtitle": "UI UX Designer",
+      "description": "Designing user interfaces and digital experiences, from research and wireframes to polished, production-ready designs.",
+      "videoSrc": "/Experience/insights mafia.webm",
+      "technologies": [
+        "Figma",
+        "Wix",
+        "Shopify",
+        "AWS",
+        "Firebase",
+        "Framer"
+      ]
+    },
+    {
+      "id": "exp-3",
+      "startDate": "Nov 2024",
+      "endDate": "Jul 2023",
+      "title": "Freelance",
+      "subtitle": "UI Designer and Developer",
+      "description": "Designing and developing websites and web applications with a focus on clean UI, usability, and responsive experiences.",
+      "videoSrc": "/Experience/ui developer.webm",
+      "technologies": [
+        "Figma",
+        "React",
+        "Redux",
+        "Node.js",
+        "Express",
+        "Next.js",
+        "Git",
+        "GitHub",
+        "Python"
+      ]
+    },
+    {
+      "id": "exp-4",
+      "startDate": "Jul 2023",
+      "endDate": "Feb 2021",
+      "title": "Fiverr",
+      "subtitle": "WordPress Developer",
+      "description": "Building and customizing WordPress websites, from responsive layouts and UI implementation to performance and functionality.",
+      "videoSrc": "/Experience/wordpress.webm",
+      "technologies": [
+        "WordPress",
+        "Elementor / Divi",
+        "HTML5",
+        "CSS3",
+        "PHP",
+        "MySQL",
+        "C++"
+      ]
+    }
+  ],
+  "resumeHistory": [
+    {
+      "company": "Freelance Software Developer — Fiverr",
+      "period": "Jan 2020 – Present",
+      "role": "Full Stack Developer & UI UX Designer",
+      "bullets": [
+        "Worked with 60+ clients internationally, managing diverse projects and solving complex technical challenges end-to-end",
+        "Reached Level 2 Seller status on Fiverr through consistent delivery and client satisfaction"
+      ],
+      "subRoles": [
+        { "title": "WordPress Developer", "period": "Jan 2020 – Mar 2023" },
+        { "title": "React JS Developer", "period": "Mar 2023 – Present" },
+        { "title": "UI/UX Designer", "period": "Nov 2024 – Present" }
+      ],
+      "tech": "JavaScript, Node JS, React JS, Next JS, WordPress, Figma, Git, Vercel, AWS, Firebase, PostgreSQL"
+    },
+    {
+      "company": "Insights Mafia",
+      "period": "Nov 2024 – Mar 2025",
+      "role": "UI/UX Designer",
+      "bullets": [
+        "Collaborated with 5+ agency clients to redesign existing websites and create modern web experiences, improving usability, responsiveness, and user engagement",
+        "Managed multiple concurrent client projects while improving communication, workflow efficiency, and on-time delivery across teams"
+      ],
+      "tech": "Figma, Adobe Photoshop, Adobe XD, Wix, Framer, HTML, CSS, JavaScript"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "project-08",
+  "slug": "think-file-ai-document-intelligence",
+  "title": "Think File - AI Document Intelligence",
+  "description": "An intelligent RAG (Retrieval-Augmented Generation) application that scans various document types, allowing users to interact with their data and ask complex questions using AI.",
+  "category": "Web App",
+  "tags": [
+    "Web App",
+    "Agentic AI"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 8,
+  "thumbnail": "/designs/think%20file/think-file.webp",
+  "coverImage": "/designs/think%20file/think-file.webp",
+  "images": [
+    "/designs/think%20file/think-file.webp",
+    "/designs/think%20file/think-file-dashboard.webp",
+    "/designs/think%20file/think-file-chat.webp",
+    "/designs/think%20file/think-file-signup.webp"
+  ],
+  "role": "AI Engineer & Designer",
+  "client": "Personal Project",
+  "year": "2024",
+  "challenge_title": "An intelligent RAG (Retrieval-Augmented Generation) application scanning various document types and facilitating interactions with data via chat.",
+  "challenge": "The technical challenge was handling large document parsing pipelines, clean text extraction, and optimizing vector database query retrieval speeds.",
+  "technologies": [
+    "Web App",
+    "Agentic AI"
+  ],
+  "links": {
+    "live": "https://think-file.vercel.app",
+    "github": null
+  },
+  "link": "https://think-file.vercel.app",
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Think File - AI Document Intelligence",
+      "content": "An intelligent RAG (Retrieval-Augmented Generation) application that scans various document types, allowing users to interact with their data and ask complex questions using AI."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "An intelligent RAG (Retrieval-Augmented Generation) application scanning various document types and facilitating interactions with data via chat.",
+      "content": "The technical challenge was handling large document parsing pipelines, clean text extraction, and optimizing vector database query retrieval speeds."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/think%20file/think-file.webp",
+          "alt": "Think File - AI Document Intelligence Screen 1"
+        },
+        {
+          "src": "/designs/think%20file/think-file-dashboard.webp",
+          "alt": "Think File - AI Document Intelligence Screen 2"
+        },
+        {
+          "src": "/designs/think%20file/think-file-chat.webp",
+          "alt": "Think File - AI Document Intelligence Screen 3"
+        },
+        {
+          "src": "/designs/think%20file/think-file-signup.webp",
+          "alt": "Think File - AI Document Intelligence Screen 4"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Think File - AI Document Intelligence | Jay Singh Chauhan",
+    "description": "An intelligent RAG (Retrieval-Augmented Generation) application that scans various document types, allowing users to interact with their data and ask complex questions using AI."
+  }
+}

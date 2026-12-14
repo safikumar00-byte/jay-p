@@ -1,0 +1,173 @@
+{
+  "hero": {
+    "bannerImage": "/about-me-banner.webp",
+    "bannerAlt": "Jay Singh Chauhan Workspace Banner — Software Engineer & Designer",
+    "breadcrumbLabel": "About",
+    "title": "About Me",
+    "subtitle": "What I genuinely do",
+    "fallbackAge": "22.86546724",
+    "paragraphs": [
+      "I know this page doesn't make sense since I have everything on the Homepage, right? But I still added it since I didn't understand where should I place these information. I didn't wanna add them to homepage, that would have made it too long I believe. So, here I am! Dumping that information on this beloved page.",
+      "Over the past 5+ years, I have engineered custom digital products, interactive canvases, and web experiences across freelance, startup, and client environments. My workflow spans every layer of product creation — from early architectural strategy and wireframing in Figma, to high-performance frontend implementation, custom features, and scalable backend infrastructure."
+    ]
+  },
+  "statistics": [
+    { "value": "5+", "label": "Years Experience" },
+    { "value": "25+", "label": "Production Projects Shipped" },
+    { "value": "100+", "label": "Design System Components" },
+    { "value": "15+", "label": "Technologies Mastered" }
+  ],
+  "approach": {
+    "title": "Approach",
+    "subtitle": "How I think & build",
+    "headers": ["#", "PRINCIPLE", "EXECUTION"],
+    "items": [
+      {
+        "id": "appr-1",
+        "number": "01",
+        "title": "Research First",
+        "segments": [
+          { "text": "I start with research to understand the ", "highlight": false },
+          { "text": "problem, target audience, context, and existing solutions", "highlight": true },
+          { "text": ". I want to know why and for whom I’m building before deciding how it should look or work.", "highlight": false }
+        ]
+      },
+      {
+        "id": "appr-2",
+        "number": "02",
+        "title": "Think, Sketch & Structure",
+        "segments": [
+          { "text": "I sketch ", "highlight": false },
+          { "text": "ideas, flows, processes, and discussions", "highlight": true },
+          { "text": " to turn research into something tangible. This helps me map what needs to be built, identify dependencies, and make sure nothing important gets skipped.", "highlight": false }
+        ]
+      },
+      {
+        "id": "appr-3",
+        "number": "03",
+        "title": "Design With Intent",
+        "segments": [
+          { "text": "I design based on what I’ve learned, focusing on ", "highlight": false },
+          { "text": "usability, hierarchy, interaction, and visual direction", "highlight": true },
+          { "text": ". Then I go back to research and refine the design until the direction feels right.", "highlight": false }
+        ]
+      },
+      {
+        "id": "appr-4",
+        "number": "04",
+        "title": "Build, Question & Improvise",
+        "segments": [
+          { "text": "I develop using technologies I’m comfortable with while staying ", "highlight": false },
+          { "text": "as close as possible to the finalized design", "highlight": true },
+          { "text": ". During development, I continuously question unnecessary complexity and improvise when I find a better solution.", "highlight": false }
+        ]
+      },
+      {
+        "id": "appr-5",
+        "number": "05",
+        "title": "Polish Without Compromise",
+        "segments": [
+          { "text": "I make sure the final product feels ", "highlight": false },
+          { "text": "as close as possible to what I designed", "highlight": true },
+          { "text": "—down to spacing, hierarchy, motion, typography, and visual details. ", "highlight": false },
+          { "text": "Nothing is random", "highlight": true },
+          { "text": ". Every detail is an intentional decision shaped by studying and refining great products over the years.", "highlight": false }
+        ]
+      },
+      {
+        "id": "appr-6",
+        "number": "06",
+        "title": "Use Technology, Don’t Chase It",
+        "segments": [
+          { "text": "I don’t chase tools or trends. I use AI and other technologies when they ", "highlight": false },
+          { "text": "genuinely add value", "highlight": true },
+          { "text": ", but judgment, product decisions, and final quality always ", "highlight": false },
+          { "text": "remain my responsibility", "highlight": true },
+          { "text": ".", "highlight": false }
+        ]
+      }
+    ]
+  },
+  "techStack": {
+    "title": "Tech Stack",
+    "subtitle": "Technologies & Tools"
+  },
+  "personalProjects": {
+    "title": "Personal Projects",
+    "subtitle": "Open source & featured tools",
+    "headers": ["#", "PROJECT", "DETAILS & LINK"],
+    "items": [
+      {
+        "id": "proj-1",
+        "number": "01",
+        "title": "Better DevDocs",
+        "summary": "Interactive developer documentation platform built for",
+        "highlight": "seamless technical search, study, and roadmap",
+        "linkLabel": "bdd.jaysinghchauhan.com",
+        "href": "https://bdd.jaysinghchauhan.com/"
+      },
+      {
+        "id": "proj-2",
+        "number": "02",
+        "title": "YouTube Feed Manager",
+        "summary": "A clean, distraction-free YouTube feed controller and dashboard built for",
+        "highlight": "curated video consumption and focus",
+        "linkLabel": "GitHub Repository",
+        "href": "https://github.com/jaysinghchauhanexe/youtube-feed-manager"
+      }
+    ]
+  },
+  "capabilities": {
+    "title": "My Capabilities",
+    "subtitle": "& Specializations",
+    "headers": ["#", "CAPABILITY", "DESCRIPTION"],
+    "items": [
+      {
+        "id": "craft-1",
+        "number": "01",
+        "title": "Full-Stack Architecture",
+        "segments": [
+          { "text": "Designing ", "highlight": false },
+          { "text": "robust, scalable web applications", "highlight": true },
+          { "text": " with React, Next.js, Node.js, and TypeScript. Engineering ", "highlight": false },
+          { "text": "clean data pipelines and API structures", "highlight": true },
+          { "text": ".", "highlight": false }
+        ]
+      },
+      {
+        "id": "craft-2",
+        "number": "02",
+        "title": "UI/UX & Design Systems",
+        "segments": [
+          { "text": "Crafting ", "highlight": false },
+          { "text": "intuitive user interfaces", "highlight": true },
+          { "text": ", custom typography hierarchy, micro-animations, and ", "highlight": false },
+          { "text": "reusable component libraries", "highlight": true },
+          { "text": " with obsessive attention to detail.", "highlight": false }
+        ]
+      },
+      {
+        "id": "craft-3",
+        "number": "03",
+        "title": "Shaders & Interactive Canvas",
+        "segments": [
+          { "text": "Bringing digital interfaces to life with ", "highlight": false },
+          { "text": "interactive WebGL shaders", "highlight": true },
+          { "text": ", dither matrices, dot-matrix visualizers, and ", "highlight": false },
+          { "text": "hardware-accelerated animations", "highlight": true },
+          { "text": ".", "highlight": false }
+        ]
+      },
+      {
+        "id": "craft-4",
+        "number": "04",
+        "title": "End-to-End Product Ownership",
+        "segments": [
+          { "text": "Bridging strategy, design, and development to turn concepts into ", "highlight": false },
+          { "text": "shipped, high-performing digital products", "highlight": true },
+          { "text": " optimized for user delight.", "highlight": false }
+        ]
+      }
+    ]
+  }
+}

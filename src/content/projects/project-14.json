@@ -1,0 +1,80 @@
+{
+  "id": "project-14",
+  "slug": "manager-enterprise-project-collaboration",
+  "title": "Manager - Enterprise Project Collaboration",
+  "description": "A sophisticated project management tool focused on team collaboration, task tracking, and resource allocation, featuring real-time updates and an intuitive dashboard.",
+  "category": "Web App",
+  "tags": [
+    "Web App"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 14,
+  "thumbnail": "/designs/Manager/manager.webp",
+  "coverImage": "/designs/Manager/manager.webp",
+  "images": [
+    "/designs/Manager/manager.webp",
+    "/designs/Manager/manager-dashboard.webp",
+    "/designs/Manager/manager-project.webp",
+    "/designs/Manager/manager-task-edit.webp",
+    "/designs/Manager/manager-login.webp"
+  ],
+  "role": "Frontend Engineer",
+  "client": "Manager Corp",
+  "year": "2024",
+  "challenge_title": "A collaborative workspace designed for large teams to manage tasks and track project metrics.",
+  "challenge": "The key challenge was syncing project boards in real time without lag, and building complex dashboard analytics showing sprint velocity and burn-down charts. Leveraged Next.js and WebSockets for seamless performance.",
+  "technologies": [
+    "Web App"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Manager - Enterprise Project Collaboration",
+      "content": "A sophisticated project management tool focused on team collaboration, task tracking, and resource allocation, featuring real-time updates and an intuitive dashboard."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "A collaborative workspace designed for large teams to manage tasks and track project metrics.",
+      "content": "The key challenge was syncing project boards in real time without lag, and building complex dashboard analytics showing sprint velocity and burn-down charts. Leveraged Next.js and WebSockets for seamless performance."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/Manager/manager.webp",
+          "alt": "Manager - Enterprise Project Collaboration Screen 1"
+        },
+        {
+          "src": "/designs/Manager/manager-dashboard.webp",
+          "alt": "Manager - Enterprise Project Collaboration Screen 2"
+        },
+        {
+          "src": "/designs/Manager/manager-project.webp",
+          "alt": "Manager - Enterprise Project Collaboration Screen 3"
+        },
+        {
+          "src": "/designs/Manager/manager-task-edit.webp",
+          "alt": "Manager - Enterprise Project Collaboration Screen 4"
+        },
+        {
+          "src": "/designs/Manager/manager-login.webp",
+          "alt": "Manager - Enterprise Project Collaboration Screen 5"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Manager - Enterprise Project Collaboration | Jay Singh Chauhan",
+    "description": "A sophisticated project management tool focused on team collaboration, task tracking, and resource allocation, featuring real-time updates and an intuitive dashboard."
+  }
+}

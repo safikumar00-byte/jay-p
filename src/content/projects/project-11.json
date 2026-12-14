@@ -1,0 +1,77 @@
+{
+  "id": "project-11",
+  "slug": "hosting-solutions-server-infrastructure",
+  "title": "Hosting Solutions - Server Infrastructure",
+  "description": "Comprehensive landing and service pages for a professional hosting provider, designed to communicate reliability and high-performance infrastructure.",
+  "category": "Website",
+  "tags": [
+    "Website",
+    "Web App"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 11,
+  "thumbnail": "/designs/hosting/Green%20Hosting%20-%20Hero.webp",
+  "coverImage": "/designs/hosting/Green%20Hosting%20-%20Hero.webp",
+  "images": [
+    "/designs/hosting/Green%20Hosting%20-%20Hero.webp",
+    "/designs/hosting/Green%20Hosting%20-%20Homepage.webp",
+    "/designs/hosting/features.webp",
+    "/designs/hosting/services.webp"
+  ],
+  "role": "Full Stack Engineer",
+  "client": "Hosting Solutions",
+  "year": "2024",
+  "challenge_title": "Designed a professional, conversion-optimized landing page for a web hosting provider.",
+  "challenge": "Emphasized low latency, clear plan comparisons, and highly visible SLA statistics. The main challenge was designing complex infrastructure diagrams and interactive pricing calculators that remain accessible and responsive.",
+  "technologies": [
+    "Website",
+    "Web App"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Hosting Solutions - Server Infrastructure",
+      "content": "Comprehensive landing and service pages for a professional hosting provider, designed to communicate reliability and high-performance infrastructure."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Designed a professional, conversion-optimized landing page for a web hosting provider.",
+      "content": "Emphasized low latency, clear plan comparisons, and highly visible SLA statistics. The main challenge was designing complex infrastructure diagrams and interactive pricing calculators that remain accessible and responsive."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/hosting/Green%20Hosting%20-%20Hero.webp",
+          "alt": "Hosting Solutions - Server Infrastructure Screen 1"
+        },
+        {
+          "src": "/designs/hosting/Green%20Hosting%20-%20Homepage.webp",
+          "alt": "Hosting Solutions - Server Infrastructure Screen 2"
+        },
+        {
+          "src": "/designs/hosting/features.webp",
+          "alt": "Hosting Solutions - Server Infrastructure Screen 3"
+        },
+        {
+          "src": "/designs/hosting/services.webp",
+          "alt": "Hosting Solutions - Server Infrastructure Screen 4"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Hosting Solutions - Server Infrastructure | Jay Singh Chauhan",
+    "description": "Comprehensive landing and service pages for a professional hosting provider, designed to communicate reliability and high-performance infrastructure."
+  }
+}

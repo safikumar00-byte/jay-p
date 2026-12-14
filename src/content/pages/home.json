@@ -1,0 +1,496 @@
+{
+  "hero": {
+    "portrait": "/me.webp",
+    "portraitAlt": "Jay Singh Chauhan — Full-Stack Software Engineer & UI/UX Designer",
+    "title": "Jay Singh Chauhan",
+    "subtitle": "Software Engineer",
+    "bio": "A full stack software engineer and designer with experience across research, strategy, engineering and product design, focused on delivering well-designed digital products.",
+    "introBullets": [
+      {
+        "id": "bullet-1",
+        "prefix": "",
+        "underlinedText": "Level 2 seller on",
+        "underlinedHrefKey": "fiverr",
+        "trailingLinkText": "fiverr",
+        "trailingLinkHrefKey": "fiverr",
+        "trailingLinkHoverColor": "#1DBF73",
+        "badges": [
+          { "socialKey": "fiverr", "title": "Fiverr Profile", "bg": "#1DBF73" }
+        ]
+      },
+      {
+        "id": "bullet-2",
+        "prefix": "Making web pages ",
+        "underlinedText": "since 8th grade",
+        "underlinedHrefKey": null,
+        "badges": []
+      },
+      {
+        "id": "bullet-3",
+        "prefix": "Bachelor’s of ",
+        "underlinedText": "computer applications",
+        "underlinedHrefKey": "linkedin",
+        "badges": []
+      },
+      {
+        "id": "bullet-4",
+        "prefix": "",
+        "underlinedText": "60+ projects",
+        "underlinedHrefKey": "github",
+        "suffix": " (mostly pre-AI)",
+        "badges": [
+          { "socialKey": "github", "title": "GitHub Profile", "bg": "#0F172A" }
+        ]
+      },
+      {
+        "id": "bullet-5",
+        "prefix": "Viral shots on ",
+        "highlightLinkText": "dribbble",
+        "highlightLinkHrefKey": "dribbble",
+        "highlightLinkHoverColor": "#EA4C89",
+        "middleText": " with ",
+        "underlinedText": "20k+ views",
+        "underlinedHrefKey": "dribbble",
+        "badges": [
+          { "socialKey": "dribbble", "title": "Dribbble Profile", "bg": "#EA4C89" }
+        ]
+      },
+      {
+        "id": "bullet-6",
+        "prefix": "",
+        "underlinedText": "Trying best to build",
+        "underlinedHrefKey": "linkedin",
+        "badges": [
+          { "socialKey": "linkedin", "title": "LinkedIn Profile", "bg": "#0A66C2" },
+          { "socialKey": "instagram", "title": "Instagram Profile", "gradient": "from-[#f09433] via-[#e6683c] to-[#bc1888]" }
+        ]
+      }
+    ]
+  },
+  "featuredProjects": {
+    "title": "Featured Projects",
+    "subtitle": "Selected work",
+    "ctaLabel": "View all projects",
+    "ctaHref": "/projects",
+    "count": 2
+  },
+  "businesses": {
+    "title": "Businesses",
+    "subtitle": "I have worked with",
+    "logos": [
+      { "name": "Fiverr", "src": "/Client/logos/fiverr.webp" },
+      { "name": "St. Peters Pharmacy", "src": "/Client/logos/image 9.webp" },
+      { "name": "Mevasa", "src": "/Client/logos/image 11.webp" },
+      { "name": "Kangaroo Fight Gear", "src": "/Client/logos/image 12.webp" },
+      { "name": "Smart Tech", "src": "/Client/logos/image 13.webp" },
+      { "name": "Partner 18", "src": "/Client/logos/image 18.webp" },
+      { "name": "Partner 20", "src": "/Client/logos/image 20.webp" }
+    ],
+    "ratingCard": {
+      "rating": "5.0",
+      "ratingScale": "/5",
+      "note": "not kidding even :)",
+      "summary": "55+ 5 star reviews from my clients on 86+ projects",
+      "clientsHeading": "My Clients",
+      "avatars": [
+        { "src": "/Client/images/jordi.webp", "alt": "Jordi Bouman" },
+        { "src": "/Client/images/quintin.webp", "alt": "Quintin Gibbes" },
+        { "src": "/Client/images/lovish.webp", "alt": "Lovish Gulati" }
+      ],
+      "extraCountLabel": "+33",
+      "clientsSubtitle": "Trusted clients worldwide",
+      "ctaLabel": "Start a project",
+      "ctaHref": "#ask-me"
+    }
+  },
+  "snapshots": {
+    "title": "Snapshots",
+    "subtitle": "Some random clicks",
+    "photos": [
+      {
+        "src": "/Jay Pics/mee.webp",
+        "caption": "Just me!",
+        "emoji": "😃",
+        "rot": "-rotate-[5deg]",
+        "offset": "translate-y-4 md:translate-y-6",
+        "badge": {
+          "text": ["Good", "Memories", "Good", "Times"],
+          "bgColor": "bg-[#cce5b1]",
+          "textColor": "text-[#2e4d1a]"
+        }
+      },
+      {
+        "src": "/Jay Pics/dont even ask.webp",
+        "caption": "Don't even ask",
+        "emoji": "🤫",
+        "rot": "-rotate-[2deg]",
+        "offset": "-translate-y-4 md:-translate-y-5"
+      },
+      {
+        "src": "/Jay Pics/pool day.webp",
+        "caption": "Pool day",
+        "emoji": "🏊‍♂️",
+        "rot": "rotate-[6deg]",
+        "offset": "translate-y-6 md:translate-y-8"
+      },
+      {
+        "src": "/Jay Pics/good food.webp",
+        "caption": "Food so Good !!",
+        "emoji": "🍝",
+        "rot": "rotate-[4deg]",
+        "offset": "-translate-y-2 md:-translate-y-3",
+        "badge": {
+          "text": ["Tasty", "Bites"],
+          "bgColor": "bg-[#bce6e6]",
+          "textColor": "text-[#0a484d]"
+        }
+      },
+      {
+        "src": "/Jay Pics/tea and bun maska.webp",
+        "caption": "Casual day",
+        "emoji": "☕",
+        "rot": "-rotate-[4deg]",
+        "offset": "translate-y-3 md:translate-y-5"
+      },
+      {
+        "src": "/Jay Pics/ux study.webp",
+        "caption": "UX Study",
+        "emoji": "🎨",
+        "rot": "rotate-[3deg]",
+        "offset": "-translate-y-5 md:-translate-y-6",
+        "badge": {
+          "text": ["Late", "Night", "Work"],
+          "bgColor": "bg-[#ffe5b4]",
+          "textColor": "text-[#6b3c00]"
+        }
+      },
+      {
+        "src": "/Jay Pics/anime.webp",
+        "caption": "Anime mode",
+        "emoji": "⚔️",
+        "rot": "-rotate-[5deg]",
+        "offset": "translate-y-5 md:translate-y-7"
+      },
+      {
+        "src": "/Jay Pics/noodles.webp",
+        "caption": "Noodles time",
+        "emoji": "🍜",
+        "rot": "rotate-[4deg]",
+        "offset": "-translate-y-3 md:-translate-y-4"
+      },
+      {
+        "src": "/Jay Pics/prayering.webp",
+        "caption": "Peace & prayers",
+        "emoji": "🙏",
+        "rot": "rotate-[2deg]",
+        "offset": "-translate-y-4 md:-translate-y-5",
+        "badge": {
+          "text": ["Peaceful", "Vibes"],
+          "bgColor": "bg-[#e3d8f5]",
+          "textColor": "text-[#462168]"
+        }
+      },
+      {
+        "src": "/Jay Pics/water.webp",
+        "caption": "Water view",
+        "emoji": "🌊",
+        "rot": "-rotate-[5deg]",
+        "offset": "translate-y-5 md:translate-y-7"
+      },
+      {
+        "src": "/Jay Pics/jay engraved.webp",
+        "caption": "Jay engraved",
+        "emoji": "✍️",
+        "rot": "rotate-[3deg]",
+        "offset": "-translate-y-3 md:-translate-y-4"
+      },
+      {
+        "src": "/Jay Pics/deer.webp",
+        "caption": "Nature & Deer",
+        "emoji": "🦌",
+        "rot": "-rotate-[4deg]",
+        "offset": "translate-y-3 md:translate-y-5"
+      }
+    ]
+  },
+  "previousPortfolios": {
+    "title": "Previous Portfolios",
+    "subtitle": "Versions over the years",
+    "versions": [
+      {
+        "id": "v1",
+        "version": "v 1.0",
+        "title": "Version 1.0",
+        "description": "First ever portfolio I designed and developed for myself.",
+        "url": "https://my-portfolio-three-phi-bktqkls5kv.vercel.app/",
+        "displayUrl": "my-portfolio-three-phi-bktqkls5kv.vercel.app",
+        "year": "2024",
+        "stats": {
+          "totalVisitors": "35",
+          "avgSessionTime": "20s",
+          "mostVisitedPage": "/projects",
+          "contactClicked": "8"
+        }
+      },
+      {
+        "id": "v2",
+        "version": "v 2.0",
+        "title": "Version 2.0",
+        "description": "Second iteration focusing on minimalism and warm design",
+        "url": "https://dev-portfolio-rose-kappa.vercel.app/",
+        "displayUrl": "dev-portfolio-rose-kappa.vercel.app",
+        "year": "2025",
+        "stats": {
+          "totalVisitors": "1.2k",
+          "avgSessionTime": "45s",
+          "mostVisitedPage": "/work",
+          "contactClicked": "42"
+        }
+      },
+      {
+        "id": "v3",
+        "version": "v 3.0",
+        "title": "Version 3.0",
+        "description": "Third iteration with interactive UI, and polished design.",
+        "url": "https://jaysinghchauhan.com",
+        "displayUrl": "jaysinghchauhan.com",
+        "year": "2026",
+        "stats": {
+          "totalVisitors": "3.8k",
+          "avgSessionTime": "1m 15s",
+          "mostVisitedPage": "/home",
+          "contactClicked": "120"
+        }
+      }
+    ]
+  },
+  "visitorPass": {
+    "title": "Visitor Pass",
+    "subtitle": "Give it a try",
+    "drawerTitle": "Claim Your Visitor Pass",
+    "submitLabel": "Claim visitor pass",
+    "submittingLabel": "Print...",
+    "successTitle": "Pass Minted!",
+    "successDescription": "Your custom ID badge is now live on your local 3D lanyard preview.",
+    "interactionHint": "Grab, swing, or scroll to interact with visitor passes ✨",
+    "defaultPasses": [
+      {
+        "id": "pass-01",
+        "badgeNumber": "#PASS-108",
+        "firstName": "Rohan",
+        "lastName": "Sharma",
+        "role": "Visitor",
+        "country": "India",
+        "countryCode": "IN",
+        "comment": "Amazing portfolio website dude!",
+        "frontImage": "/id-cards/card-front-1.webp",
+        "backImage": "/id-cards/card-front-1.webp",
+        "createdAt": 1734000000000
+      },
+      {
+        "id": "pass-02",
+        "badgeNumber": "#PASS-240",
+        "firstName": "Sarah",
+        "lastName": "Jenkins",
+        "role": "Visitor",
+        "country": "United States",
+        "countryCode": "US",
+        "comment": "Love from New York! Unreal craft ✨",
+        "frontImage": "/id-cards/card-front-2.webp",
+        "backImage": "/id-cards/card-front-2.webp",
+        "createdAt": 1733900000000
+      },
+      {
+        "id": "pass-03",
+        "badgeNumber": "#PASS-772",
+        "firstName": "Aditya",
+        "lastName": "Verma",
+        "role": "Developer",
+        "country": "India",
+        "countryCode": "IN",
+        "comment": "Attention to physics, typography & micro-interactions is unreal!",
+        "frontImage": "/id-cards/card-front-3.webp",
+        "backImage": "/id-cards/card-front-3.webp",
+        "createdAt": 1733800000000
+      }
+    ]
+  },
+  "playlist": {
+    "title": "Playlist",
+    "subtitle": "Songs I listen to",
+    "listPrefix": "Recently listened",
+    "tracks": [
+      {
+        "id": "lf-1",
+        "title": "Live Your Life",
+        "artist": "T.I. featuring Rihanna",
+        "album": "Paper Trail",
+        "albumArt": "/playlist/600x600bb.jpg",
+        "youtubeId": "koVHN6eO4Xg",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-2",
+        "title": "Willing To Die",
+        "artist": "Gin Wigmore",
+        "album": "Blood to Bone",
+        "albumArt": "/playlist/600x600bb(1).jpg",
+        "youtubeId": "j75o571o0x8",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-3",
+        "title": "Moves Like Jagger",
+        "artist": "Maroon 5 featuring Christina Aguilera",
+        "album": "Hands All Over",
+        "albumArt": "/playlist/600x600bb(2).jpg",
+        "youtubeId": "iEPTlhBwUTO",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-4",
+        "title": "Umbrella",
+        "artist": "Rihanna featuring Jay-Z",
+        "album": "Good Girl Gone Bad",
+        "albumArt": "/playlist/600x600bb(3).jpg",
+        "youtubeId": "CvBfHwUxHIk",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-5",
+        "title": "APT.",
+        "artist": "ROSÉ & Bruno Mars",
+        "album": "rosie",
+        "albumArt": "/playlist/600x600bb(4).jpg",
+        "youtubeId": "ekr2nIex040",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-6",
+        "title": "Manchild",
+        "artist": "Sabrina Carpenter",
+        "album": "Short n' Sweet",
+        "albumArt": "/playlist/600x600bb(5).jpg",
+        "youtubeId": "Qd3wP3V4ZgE",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-8",
+        "title": "Birds of a Feather",
+        "artist": "Billie Eilish",
+        "album": "Hit Me Hard and Soft",
+        "albumArt": "/playlist/600x600bb(6).jpg",
+        "youtubeId": "d5gf9dXbPi0",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-9",
+        "title": "Houdini",
+        "artist": "Dua Lipa",
+        "album": "Radical Optimism",
+        "albumArt": "/playlist/600x600bb(7).jpg",
+        "youtubeId": "suAR1PYFNYA",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-10",
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter",
+        "album": "Short n' Sweet",
+        "albumArt": "/playlist/600x600bb(8).jpg",
+        "youtubeId": "eVli-tstM5E",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-11",
+        "title": "Die With A Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "album": "Die With A Smile",
+        "albumArt": "/playlist/600x600bb(9).jpg",
+        "youtubeId": "kPa7bsKwL-c",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-12",
+        "title": "As It Was",
+        "artist": "Harry Styles",
+        "album": "Harry's House",
+        "albumArt": "/playlist/600x600bb(10).jpg",
+        "youtubeId": "H5v3kku4y6Q",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-13",
+        "title": "Stay",
+        "artist": "The Kid LAROI & Justin Bieber",
+        "album": "F*CK LOVE 3",
+        "albumArt": "/playlist/600x600bb(11).jpg",
+        "youtubeId": "kTJczUoc56U",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-14",
+        "title": "Starboy",
+        "artist": "The Weeknd featuring Daft Punk",
+        "album": "Starboy",
+        "albumArt": "/playlist/600x600bb(12).jpg",
+        "youtubeId": "34Na4j8AVgA",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-15",
+        "title": "Levitating",
+        "artist": "Dua Lipa",
+        "album": "Future Nostalgia",
+        "albumArt": "/playlist/600x600bb(13).jpg",
+        "youtubeId": "TUVcZfQe-Kw",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-16",
+        "title": "Flowers",
+        "artist": "Miley Cyrus",
+        "album": "Endless Summer Vacation",
+        "albumArt": "/playlist/600x600bb(14).jpg",
+        "youtubeId": "G7KNmW9a75Y",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-17",
+        "title": "Cruel Summer",
+        "artist": "Taylor Swift",
+        "album": "Lover",
+        "albumArt": "/playlist/600x600bb(15).jpg",
+        "youtubeId": "ic8j13U_FS8",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-18",
+        "title": "Save Your Tears",
+        "artist": "The Weeknd",
+        "album": "After Hours",
+        "albumArt": "/playlist/600x600bb(16).jpg",
+        "youtubeId": "XXYlFuWEuKI",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-19",
+        "title": "Sunflower",
+        "artist": "Post Malone & Swae Lee",
+        "album": "Spider-Man: Into the Spider-Verse",
+        "albumArt": "/playlist/600x600bb(17).jpg",
+        "youtubeId": "ApXoWvfEYVU",
+        "durationMs": 30000
+      },
+      {
+        "id": "lf-20",
+        "title": "Good 4 U",
+        "artist": "Olivia Rodrigo",
+        "album": "SOUR",
+        "albumArt": "/playlist/600x600bb(18).jpg",
+        "youtubeId": "gNi_6U5Pm_U",
+        "durationMs": 30000
+      }
+    ]
+  }
+}

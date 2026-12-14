@@ -1,0 +1,70 @@
+{
+  "id": "project-10",
+  "slug": "sales-mobility-field-sales-management",
+  "title": "Sales Mobility - Field Sales Management",
+  "description": "A comprehensive application designed for sales representatives to streamline order processing, manage inventory, and optimize field operations through an organized digital ecosystem.",
+  "category": "App",
+  "tags": [
+    "App"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 10,
+  "thumbnail": "/designs/Sales%20Mobility/mockup-1.webp",
+  "coverImage": "/designs/Sales%20Mobility/mockup-1.webp",
+  "images": [
+    "/designs/Sales%20Mobility/mockup-1.webp",
+    "/designs/Sales%20Mobility/Slide%204_3%20-%202.webp",
+    "/designs/Sales%20Mobility/Slide%204_3%20-%203.webp"
+  ],
+  "role": "React Native Developer",
+  "client": "Enterprise Sales Client",
+  "year": "2024",
+  "challenge_title": "Field sales representatives required a lightweight app to manage orders, inventory, and field reports.",
+  "challenge": "The main challenge was enabling offline-first functionality for remote areas, paired with thermal printer integrations for on-the-spot receipt printing during customer visits.",
+  "technologies": [
+    "App"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Sales Mobility - Field Sales Management",
+      "content": "A comprehensive application designed for sales representatives to streamline order processing, manage inventory, and optimize field operations through an organized digital ecosystem."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Field sales representatives required a lightweight app to manage orders, inventory, and field reports.",
+      "content": "The main challenge was enabling offline-first functionality for remote areas, paired with thermal printer integrations for on-the-spot receipt printing during customer visits."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/Sales%20Mobility/mockup-1.webp",
+          "alt": "Sales Mobility - Field Sales Management Screen 1"
+        },
+        {
+          "src": "/designs/Sales%20Mobility/Slide%204_3%20-%202.webp",
+          "alt": "Sales Mobility - Field Sales Management Screen 2"
+        },
+        {
+          "src": "/designs/Sales%20Mobility/Slide%204_3%20-%203.webp",
+          "alt": "Sales Mobility - Field Sales Management Screen 3"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Sales Mobility - Field Sales Management | Jay Singh Chauhan",
+    "description": "A comprehensive application designed for sales representatives to streamline order processing, manage inventory, and optimize field operations through an organized digital ecosystem."
+  }
+}

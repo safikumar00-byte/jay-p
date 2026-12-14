@@ -1,0 +1,82 @@
+{
+  "id": "project-09",
+  "slug": "toastloshi-artisan-bakery",
+  "title": "Toastloshi - Artisan Bakery",
+  "description": "A sensory digital experience for a luxury bakery, focusing on premium food photography and an elegant layout that captures the essence of artisanal baking.",
+  "category": "Website",
+  "tags": [
+    "Website",
+    "Ecommerce"
+  ],
+  "tag": null,
+  "featured": false,
+  "order": 9,
+  "thumbnail": "/designs/toastloshi/toastloshi%20-%20hero.webp",
+  "coverImage": "/designs/toastloshi/toastloshi%20-%20hero.webp",
+  "images": [
+    "/designs/toastloshi/toastloshi%20-%20hero.webp",
+    "/designs/toastloshi/toastloshi%20-%20homepage.webp",
+    "/designs/toastloshi/about%20us.webp",
+    "/designs/toastloshi/envolope.webp",
+    "/designs/toastloshi/gallery.webp"
+  ],
+  "role": "Web Designer",
+  "client": "Toastloshi Bakery",
+  "year": "2023",
+  "challenge_title": "Created a digital experience that reflects the warmth of artisanal baking.",
+  "challenge": "The layout uses warm earth tones and rich animations. The main design challenge was making product photography look tactile and appetizing on all screens while ensuring an incredibly quick purchase flow.",
+  "technologies": [
+    "Website",
+    "Ecommerce"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Toastloshi - Artisan Bakery",
+      "content": "A sensory digital experience for a luxury bakery, focusing on premium food photography and an elegant layout that captures the essence of artisanal baking."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Created a digital experience that reflects the warmth of artisanal baking.",
+      "content": "The layout uses warm earth tones and rich animations. The main design challenge was making product photography look tactile and appetizing on all screens while ensuring an incredibly quick purchase flow."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/toastloshi/toastloshi%20-%20hero.webp",
+          "alt": "Toastloshi - Artisan Bakery Screen 1"
+        },
+        {
+          "src": "/designs/toastloshi/toastloshi%20-%20homepage.webp",
+          "alt": "Toastloshi - Artisan Bakery Screen 2"
+        },
+        {
+          "src": "/designs/toastloshi/about%20us.webp",
+          "alt": "Toastloshi - Artisan Bakery Screen 3"
+        },
+        {
+          "src": "/designs/toastloshi/envolope.webp",
+          "alt": "Toastloshi - Artisan Bakery Screen 4"
+        },
+        {
+          "src": "/designs/toastloshi/gallery.webp",
+          "alt": "Toastloshi - Artisan Bakery Screen 5"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Toastloshi - Artisan Bakery | Jay Singh Chauhan",
+    "description": "A sensory digital experience for a luxury bakery, focusing on premium food photography and an elegant layout that captures the essence of artisanal baking."
+  }
+}

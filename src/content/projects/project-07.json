@@ -1,0 +1,66 @@
+{
+  "id": "project-07",
+  "slug": "greater-construction-website",
+  "title": "Greater Construction - Website",
+  "description": "A modern, clean marketing website built for a construction and architecture firm to display recent build portfolios and credentials.",
+  "category": "Website",
+  "tags": [
+    "Website"
+  ],
+  "tag": "Wordpress",
+  "featured": true,
+  "order": 7,
+  "thumbnail": "/designs/Greater%20Construction/mockup.webp",
+  "coverImage": "/designs/Greater%20Construction/mockup.webp",
+  "images": [
+    "/designs/Greater%20Construction/mockup.webp",
+    "/designs/Greater%20Construction/full%20page.webp"
+  ],
+  "role": "Web Developer",
+  "client": "Greater Construction",
+  "year": "2023",
+  "challenge_title": "Developed a modern branding site for a premium architecture and construction firm.",
+  "challenge": "Built to present large-scale portfolios and architectural blueprints elegantly, featuring high-performance image optimization and fully responsive grid layouts.",
+  "technologies": [
+    "Wordpress",
+    "Website"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Greater Construction - Website",
+      "content": "A modern, clean marketing website built for a construction and architecture firm to display recent build portfolios and credentials."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Developed a modern branding site for a premium architecture and construction firm.",
+      "content": "Built to present large-scale portfolios and architectural blueprints elegantly, featuring high-performance image optimization and fully responsive grid layouts."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/Greater%20Construction/mockup.webp",
+          "alt": "Greater Construction - Website Screen 1"
+        },
+        {
+          "src": "/designs/Greater%20Construction/full%20page.webp",
+          "alt": "Greater Construction - Website Screen 2"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Greater Construction - Website | Jay Singh Chauhan",
+    "description": "A modern, clean marketing website built for a construction and architecture firm to display recent build portfolios and credentials."
+  }
+}

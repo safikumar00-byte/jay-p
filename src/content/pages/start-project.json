@@ -1,0 +1,93 @@
+{
+  "stepLabels": [
+    "Scope of project",
+    "Contact details",
+    "Timeline & budget",
+    "Project brief",
+    "Confirmation"
+  ],
+  "step1": {
+    "heading": "What is the project about?",
+    "subheading": "Select the option that best fits your goals, or enter a custom request.",
+    "projectTypes": [
+      { "label": "Web Design & UI/UX", "desc": "Crafting modern, aesthetic interfaces" },
+      { "label": "Full-Stack Web App", "desc": "End-to-end web applications & SaaS" },
+      { "label": "Landing Page / MVP", "desc": "High-converting launch pages" },
+      { "label": "E-Commerce / Shopify", "desc": "Stores, checkout flows & catalogs" },
+      { "label": "Mobile App Concept", "desc": "iOS & Android responsive apps" }
+    ],
+    "customRequestLabel": "Custom Request",
+    "customInputPlaceholder": "e.g. Figma System, Consulting, Custom API...",
+    "continueLabel": "Continue"
+  },
+  "step2": {
+    "heading": "How can I reach you?",
+    "subheading": "We need a valid email to reply to. Phone number is optional.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@company.com",
+    "phoneLabel": "Phone / WhatsApp",
+    "phoneOptionalLabel": "(Optional)",
+    "phonePlaceholder": "98765 43210",
+    "countrySearchPlaceholder": "Search country...",
+    "countryCodes": [
+      { "code": "+91", "country": "IN", "name": "India" },
+      { "code": "+1", "country": "US", "name": "United States" },
+      { "code": "+44", "country": "GB", "name": "United Kingdom" },
+      { "code": "+1", "country": "CA", "name": "Canada" },
+      { "code": "+61", "country": "AU", "name": "Australia" },
+      { "code": "+49", "country": "DE", "name": "Germany" },
+      { "code": "+33", "country": "FR", "name": "France" },
+      { "code": "+971", "country": "AE", "name": "UAE" },
+      { "code": "+65", "country": "SG", "name": "Singapore" },
+      { "code": "+31", "country": "NL", "name": "Netherlands" },
+      { "code": "+41", "country": "CH", "name": "Switzerland" },
+      { "code": "+46", "country": "SE", "name": "Sweden" },
+      { "code": "+81", "country": "JP", "name": "Japan" },
+      { "code": "+82", "country": "KR", "name": "South Korea" },
+      { "code": "+55", "country": "BR", "name": "Brazil" },
+      { "code": "+34", "country": "ES", "name": "Spain" },
+      { "code": "+39", "country": "IT", "name": "Italy" },
+      { "code": "+64", "country": "NZ", "name": "New Zealand" },
+      { "code": "+353", "country": "IE", "name": "Ireland" },
+      { "code": "+966", "country": "SA", "name": "Saudi Arabia" }
+    ]
+  },
+  "step3": {
+    "heading": "Timeline & role details",
+    "subheading": "Helps me plan availability around your schedule.",
+    "timelineLabel": "Expected Timeline",
+    "timelines": ["ASAP (1-2 weeks)", "1-2 Months", "3+ Months", "Flexible"],
+    "roleLabel": "Your Role / Context",
+    "companyRoles": [
+      "Founder / CEO",
+      "Product Manager",
+      "Designer / Creative",
+      "Engineering Lead",
+      "Startup / Solo",
+      "Agency",
+      "Other"
+    ]
+  },
+  "step4": {
+    "heading": "Tell me about the project",
+    "subheading": "Share your goals, inspiration links, budget range, or any specific features you have in mind.",
+    "textareaPlaceholder": "What are we building together? Feel free to include links to existing sites, design inspiration, or target launch dates...",
+    "submitLabel": "Send Project Brief",
+    "submittingLabel": "Sending..."
+  },
+  "confirmation": {
+    "heading": "Project Brief Prepared!",
+    "notice": "Automated email delivery from the original backend is unavailable in this frontend-only build — send it directly via your email client or book a quick call below.",
+    "emailButtonLabel": "Send via Email App",
+    "callButtonLabel": "Book 15-min call",
+    "homeButtonLabel": "Back to Portfolio"
+  },
+  "validationMessages": {
+    "customTopicRequired": "Please specify your project topic",
+    "emailRequired": "Email is required so I can get back to you",
+    "emailInvalid": "Please enter a valid email address (e.g. name@company.com)"
+  },
+  "backLabel": "Back",
+  "privacyNote": "Your details are private and will only be used to discuss your project.",
+  "returnHomeLabel": "Return to Home"
+}

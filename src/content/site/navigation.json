@@ -1,0 +1,56 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "label": "Home",
+      "description": "Introduction, experience, featured projects & interactive visitor passes",
+      "mobileOrder": 0
+    },
+    {
+      "path": "/work-with-me",
+      "label": "Work with me",
+      "description": "Web design & full-stack product services for ambitious teams",
+      "mobileOrder": 1
+    },
+    {
+      "path": "/about",
+      "label": "About",
+      "description": "Story, age counter, engineering stats & full tech stack",
+      "mobileOrder": 2
+    },
+    {
+      "path": "/projects",
+      "label": "Projects",
+      "description": "Selected client work, case studies, SaaS apps & UI concepts",
+      "mobileOrder": 3
+    },
+    {
+      "path": "/notes",
+      "label": "Notes",
+      "description": "Thoughts, write-ups & practical guides on design and engineering",
+      "mobileOrder": 4
+    },
+    {
+      "path": "/resume",
+      "label": "Resume",
+      "description": "Curriculum vitae, experience timeline & A4 PDF export",
+      "mobileOrder": 5
+    },
+    {
+      "path": "/#ask-me",
+      "label": "Ask me",
+      "description": "Quick questions, FAQ lookup, voice input & direct booking",
+      "mobileOrder": 6
+    }
+  ],
+  "mobileDrawer": {
+    "menuLabel": "Menu",
+    "closeLabel": "Close",
+    "socialHeading": "Social Links",
+    "availabilityNote": "Available to work"
+  },
+  "appBar": {
+    "boneButtonTitle": "Summon dog companion",
+    "sleepingDogTitle": "Dog companion resting (click to toggle)"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "project-04",
+  "slug": "monolith-web-design",
+  "title": "Monolith Web Design",
+  "description": "A modern minimalist website concept for Monolith, a steel fabrication and industrial construction company. The design focuses on clean typography, architectural layouts, cinematic motion storytelling, and a premium visual identity to showcase engineering excellence and build trust with B2B clients.",
+  "category": "Website",
+  "tags": [
+    "Website",
+    "Design"
+  ],
+  "tag": "Figma",
+  "featured": true,
+  "order": 4,
+  "thumbnail": "/designs/Monolith/Dribbble%20shot%20%231.webp",
+  "coverImage": "/designs/Monolith/Dribbble%20shot%20%231.webp",
+  "images": [
+    "/designs/Monolith/Dribbble%20shot%20%231.webp",
+    "/designs/Monolith/Dribbble%20shot%20%232.webp",
+    "/designs/Monolith/Dribbble%20shot%20%233.webp",
+    "/designs/Monolith/Dribbble%20shot%20%234.webp"
+  ],
+  "role": "Designer",
+  "client": "Self-Initiated",
+  "year": "2026",
+  "challenge_title": "Bringing a modern identity to engineering without compromising familiarity.",
+  "challenge": "A clean interface, bold typography, and architectural imagery were combined with a familiar user journey, making the website feel contemporary while remaining approachable and trustworthy for traditional decision-makers.",
+  "technologies": [
+    "Figma",
+    "Website",
+    "Design"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Monolith Web Design",
+      "content": "A modern minimalist website concept for Monolith, a steel fabrication and industrial construction company. The design focuses on clean typography, architectural layouts, cinematic motion storytelling, and a premium visual identity to showcase engineering excellence and build trust with B2B clients."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Bringing a modern identity to engineering without compromising familiarity.",
+      "content": "A clean interface, bold typography, and architectural imagery were combined with a familiar user journey, making the website feel contemporary while remaining approachable and trustworthy for traditional decision-makers."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Project Gallery",
+      "images": [
+        {
+          "src": "/designs/Monolith/Dribbble%20shot%20%231.webp",
+          "alt": "Monolith Web Design Screen 1"
+        },
+        {
+          "src": "/designs/Monolith/Dribbble%20shot%20%232.webp",
+          "alt": "Monolith Web Design Screen 2"
+        },
+        {
+          "src": "/designs/Monolith/Dribbble%20shot%20%233.webp",
+          "alt": "Monolith Web Design Screen 3"
+        },
+        {
+          "src": "/designs/Monolith/Dribbble%20shot%20%234.webp",
+          "alt": "Monolith Web Design Screen 4"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Monolith Web Design | Jay Singh Chauhan",
+    "description": "A modern minimalist website concept for Monolith, a steel fabrication and industrial construction company. The design focuses on clean typography, architectural layouts, cinematic motion storytelling, and a premium visual identity to showcase engineering excellence and build trust with B2B clients."
+  }
+}
