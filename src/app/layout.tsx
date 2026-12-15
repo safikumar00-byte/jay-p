@@ -4,6 +4,7 @@ import { DogStateProvider } from "@/context/DogStateContext";
 import { ActiveVisitorsProvider } from "@/context/ActiveVisitorsContext";
 import { GlobalInteractions } from "@/components/shared";
 import { getSeoMetadata } from "@/lib/content";
+import { Analytics } from "@vercel/analytics/next";
 
 const seoSite = getSeoMetadata().site;
 
@@ -38,6 +39,7 @@ export default function RootLayout({
             <GlobalInteractions />
           </DogStateProvider>
         </ActiveVisitorsProvider>
+        <Analytics />
       </body>
     </html>
   );
