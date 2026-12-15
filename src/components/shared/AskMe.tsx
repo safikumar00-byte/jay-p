@@ -210,11 +210,16 @@ interface SpeechRecognitionLike {
   stop: () => void;
 }
 
+interface ConversationItem {
+  role: "user" | "assistant";
+  content: string;
+}
+
 /**
  * AskMe UI Component.
  * Reproduces the original prompt layout, image attachment validator (<= 5 MB),
  * Web Speech voice input control, suggestion chips, and email hint states
- * using pure client-side FAQ responses (no external AI or email backend).
+ * with server-side Cloudflare Workers AI and static FAQ fallback.
  */
 export function AskMe() {
   const [query, setQuery] = useState("");
@@ -225,10 +230,13 @@ export function AskMe() {
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [statusNotice, setStatusNotice] = useState<string | null>(null);
   const [isEmailMode, setIsEmailMode] = useState(false);
+  const [isAsking, setIsAsking] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
   const recognitionRef = useRef<SpeechRecognitionLike | null>(null);
   const prefixBeforeVoiceRef = useRef("");
+  const activeRequestRef = useRef<AbortController | null>(null);
+  const conversationRef = useRef<ConversationItem[]>([]);
 
   const handleReset = () => {
     setQuery("");
@@ -236,9 +244,13 @@ export function AskMe() {
     setErrorMsg(null);
     setStatusNotice(null);
     setIsEmailMode(false);
+    setIsAsking(false);
+    activeRequestRef.current?.abort();
+    activeRequestRef.current = null;
+    conversationRef.current = [];
   };
 
-  const handleSubmitQuery = (submittedText: string) => {
+  const handleSubmitQuery = async (submittedText: string) => {
     const clean = submittedText.trim();
     if (!clean && !attachedImage) return;
 
@@ -256,8 +268,62 @@ export function AskMe() {
       return;
     }
 
-    setStatusNotice(buildPortfolioFaqReply(clean, Boolean(pendingImage)));
+    if (pendingImage) {
+      setStatusNotice(buildPortfolioFaqReply(clean, true));
+      setQuery("");
+      return;
+    }
+
+    activeRequestRef.current?.abort();
+    const controller = new AbortController();
+    activeRequestRef.current = controller;
+    setIsAsking(true);
+    setStatusNotice("Thinking...");
     setQuery("");
+
+    try {
+      const response = await fetch("/api/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          question: clean,
+          history: conversationRef.current,
+        }),
+        signal: controller.signal,
+      });
+      const data = (await response.json()) as {
+        response?: unknown;
+        error?: unknown;
+      };
+
+      if (!response.ok || typeof data.response !== "string") {
+        throw new Error(
+          typeof data.error === "string"
+            ? data.error
+            : "The AI assistant is temporarily unavailable."
+        );
+      }
+
+      setStatusNotice(data.response);
+      const nextConversation: ConversationItem[] = [
+        ...conversationRef.current,
+        { role: "user", content: clean },
+        { role: "assistant", content: data.response },
+      ];
+      conversationRef.current = nextConversation.slice(-6);
+    } catch (error) {
+      if (error instanceof DOMException && error.name === "AbortError") return;
+
+      setStatusNotice(buildPortfolioFaqReply(clean));
+      setErrorMsg(
+        "AI service is temporarily unavailable. Showing the verified portfolio answer."
+      );
+    } finally {
+      if (activeRequestRef.current === controller) {
+        activeRequestRef.current = null;
+        setIsAsking(false);
+      }
+    }
   };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -523,9 +589,9 @@ export function AskMe() {
 
           <button
             type="submit"
-            disabled={!hasContent}
+            disabled={!hasContent || isAsking}
             className={`w-8 h-8 sm:w-9 sm:h-9 shrink-0 rounded-lg flex items-center justify-center transition-all duration-150 select-none ${
-              hasContent
+              hasContent && !isAsking
                 ? "bg-gradient-to-b from-slate-700 via-slate-800 to-slate-950 text-white border border-slate-700/80 shadow-[inset_0_1.5px_1.5px_rgba(255,255,255,0.35),0_2px_4px_rgba(0,0,0,0.22)] hover:from-slate-600 hover:to-slate-900 active:translate-y-0.5 active:shadow-[inset_0_1.5px_3px_rgba(0,0,0,0.5),0_1px_2px_rgba(0,0,0,0.15)] cursor-pointer"
                 : "bg-gradient-to-b from-slate-100 to-slate-200/80 text-slate-400 border border-slate-200/90 shadow-[inset_0_1px_1px_rgba(255,255,255,0.8),0_1px_2px_rgba(0,0,0,0.04)] opacity-60 cursor-not-allowed"
             }`}
