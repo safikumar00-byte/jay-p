@@ -574,7 +574,6 @@ function DesignVisual({ activeTopicIndex }: { activeTopicIndex: number }) {
                 src="/Client/images/quintin.webp"
                 alt="Quintin"
                 fill
-                unoptimized
                 sizes="28px"
                 className="object-cover"
               />
@@ -1546,7 +1545,6 @@ function StayCuriousVisual({ activeTopicIndex }: { activeTopicIndex: number }) {
                       src="/footer-me.webp"
                       alt=""
                       fill
-                      unoptimized
                       sizes="16px"
                       className="object-cover"
                     />

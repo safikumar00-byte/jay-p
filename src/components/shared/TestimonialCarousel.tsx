@@ -20,6 +20,8 @@ interface TestimonialCarouselTrackProps<T> {
   showIndicators?: boolean;
   indicatorTotal?: number;
   indicatorActiveIndex?: number;
+  indicatorWindowSize?: number;
+  indicatorClassName?: string;
   enableMouseSwipe?: boolean;
   containerClassName?: string;
   viewportClassName?: string;
@@ -44,6 +46,8 @@ export function TestimonialCarouselTrack<T>({
   showIndicators = false,
   indicatorTotal,
   indicatorActiveIndex,
+  indicatorWindowSize = 7,
+  indicatorClassName,
   enableMouseSwipe = false,
   containerClassName = "",
   viewportClassName = "",
@@ -55,6 +59,18 @@ export function TestimonialCarouselTrack<T>({
   const mouseStartXRef = useRef<number | null>(null);
   const dotCount = indicatorTotal ?? items.length;
   const activeDot = indicatorActiveIndex ?? activeIndex;
+  const visibleIndicatorCount = Math.min(
+    Math.max(indicatorWindowSize, 1),
+    dotCount
+  );
+  const indicatorStart = Math.min(
+    Math.max(activeDot - Math.floor(visibleIndicatorCount / 2), 0),
+    Math.max(dotCount - visibleIndicatorCount, 0)
+  );
+  const visibleIndicators = Array.from(
+    { length: visibleIndicatorCount },
+    (_, offset) => indicatorStart + offset
+  );
 
   React.useEffect(() => {
     if (!enableMouseSwipe) return;
@@ -156,11 +172,30 @@ export function TestimonialCarouselTrack<T>({
 
       {showIndicators && dotCount > 1 && (
         <div
-          className="mt-4 flex items-center justify-center gap-1.5 flex-wrap"
+          className={
+            indicatorClassName ??
+            "mt-4 flex min-h-9 items-center justify-center gap-1"
+          }
           role="tablist"
-          aria-label="Screen slides"
+          aria-label={`Screen slides ${visibleIndicators[0] + 1} to ${visibleIndicators[visibleIndicators.length - 1] + 1} of ${dotCount}`}
+          onKeyDown={(event) => {
+            if (event.key === "ArrowLeft") {
+              event.preventDefault();
+              onSelectIndex?.(
+                (activeDot - 1 + dotCount) % dotCount
+              );
+            } else if (event.key === "ArrowRight") {
+              event.preventDefault();
+              onSelectIndex?.((activeDot + 1) % dotCount);
+            }
+          }}
         >
-          {Array.from({ length: dotCount }).map((_, idx) => {
+          {/* {indicatorStart > 0 && (
+            <span aria-hidden="true" className="px-0.5 text-[10px] text-body/50">
+              …
+            </span>
+          )}
+          {visibleIndicators.map((idx) => {
             const isActive = idx === activeDot;
             return (
               <button
@@ -170,14 +205,29 @@ export function TestimonialCarouselTrack<T>({
                 aria-selected={isActive}
                 aria-label={`View screen ${idx + 1} of ${dotCount}`}
                 onClick={() => onSelectIndex?.(idx)}
-                className={`h-2 rounded-full transition-all duration-200 cursor-pointer ${
+                className={`min-h-8 rounded-full transition-all duration-200 cursor-pointer ${
                   isActive
-                    ? "w-6 bg-primary"
-                    : "w-2 bg-foreground/20 hover:bg-foreground/40"
+                    ? "w-8 bg-primary shadow-sm"
+                    : "w-8 bg-foreground/10 hover:bg-foreground/25"
                 }`}
-              />
+              >
+                <span
+                  aria-hidden="true"
+                  className={`mx-auto block h-2 w-2 rounded-full ${
+                    isActive ? "bg-white" : "bg-foreground/35"
+                  }`}
+                />
+              </button>
             );
           })}
+          {indicatorStart + visibleIndicatorCount < dotCount && (
+            <span aria-hidden="true" className="px-0.5 text-[10px] text-body/50">
+              …
+            </span>
+          )} */}
+          <span className="ml-1 min-w-[3.5rem] text-right font-mono text-[10px] text-body">
+            {activeDot + 1}/{dotCount}
+          </span>
         </div>
       )}
     </div>

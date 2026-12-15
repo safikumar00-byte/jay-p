@@ -1,13 +1,10 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import {
-  FiBriefcase,
-  FiEdit2,
-  FiFileText,
   FiFolder,
   FiHelpCircle,
   FiHome,
@@ -21,11 +18,8 @@ import { MobileNavigation, type NavRouteItem } from "./MobileNavigation";
 
 const ROUTE_ICON_MAP: Record<string, IconType> = {
   "/": FiHome,
-  "/work-with-me": FiBriefcase,
   "/about": FiUser,
   "/projects": FiFolder,
-  "/notes": FiEdit2,
-  "/resume": FiFileText,
   "/#ask-me": FiHelpCircle,
   "#ask-me": FiHelpCircle,
 };
@@ -210,9 +204,11 @@ export function AppBar({
   const { isDogActive, isDogDocked, setIsDogActive, setIsDogDocked } =
     useDogState();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const mobileMenuButtonRef = useRef<HTMLButtonElement>(null);
   const [scrolled, setScrolled] = useState(false);
   const scrollLockTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const isScrollLockedRef = useRef(false);
+  const closeMobileNavigation = useCallback(() => setMobileOpen(false), []);
 
   const lockScrollDetection = (ms: number) => {
     isScrollLockedRef.current = true;
@@ -267,15 +263,10 @@ export function AppBar({
 
   const currentLabel = (() => {
     if (activeHash === "#ask-me") return "Ask Me";
-    if (pathname.startsWith("/notes")) return "Notes";
     if (pathname.startsWith("/projects")) return "Projects";
     switch (pathname) {
       case "/about":
         return "About";
-      case "/resume":
-        return "Resume";
-      case "/work-with-me":
-        return "Work with me";
       default:
         return "Home";
     }
@@ -334,11 +325,13 @@ export function AppBar({
         <div className="mx-auto max-w-[52rem] px-2 flex items-center justify-between">
           <div className="inline-flex md:hidden items-center">
             <button
+              ref={mobileMenuButtonRef}
               type="button"
               onClick={() => setMobileOpen(true)}
               className="inline-flex items-center gap-2 bg-[#EAEFEF]/90 border border-border/60 rounded-xl px-3 py-1.5 text-xs font-mona font-medium text-title shadow-xs cursor-pointer select-none active:scale-95 transition-all"
               aria-label="Open menu"
               aria-expanded={mobileOpen}
+              aria-controls="mobile-navigation"
             >
               <span className="flex flex-col gap-0.5 w-3.5 items-start pointer-events-none">
                 <span className="w-full h-0.5 bg-title/80 rounded-full" />
@@ -455,8 +448,9 @@ export function AppBar({
       </header>
 
       <MobileNavigation
+        triggerRef={mobileMenuButtonRef}
         isOpen={mobileOpen}
-        onClose={() => setMobileOpen(false)}
+        onClose={closeMobileNavigation}
         navItems={NAV_ITEMS}
         pathname={pathname}
         activeHash={activeHash}

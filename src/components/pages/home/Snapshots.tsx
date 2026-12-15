@@ -25,8 +25,15 @@ type SnapshotPhoto = SnapshotPhotoItem;
 type BadgeConfig = NonNullable<SnapshotPhoto["badge"]>;
 
 const snapshotsContent = getHomeContent().snapshots;
-const PHOTOS: SnapshotPhoto[] = snapshotsContent.photos;
-const BRAND_COLLECTIONS = snapshotsContent.brandCollections || {};
+const HIDDEN_BRAND_KEYS = new Set(snapshotsContent.hiddenBrandKeys ?? []);
+const PHOTOS: SnapshotPhoto[] = snapshotsContent.photos.filter(
+  (photo) => !HIDDEN_BRAND_KEYS.has(photo.brandKey)
+);
+const BRAND_COLLECTIONS = Object.fromEntries(
+  Object.entries(snapshotsContent.brandCollections || {}).filter(
+    ([brandKey]) => !HIDDEN_BRAND_KEYS.has(brandKey)
+  )
+) as Record<string, SnapshotBrandCollection>;
 
 const LOOP_PHOTOS = [...PHOTOS, ...PHOTOS];
 
@@ -173,7 +180,6 @@ function PolaroidCard({
             src={photo.src}
             alt={photo.caption}
             fill
-            unoptimized
             sizes="(max-width: 640px) 290px, (max-width: 768px) 340px, 390px"
             draggable={false}
             onDragStart={(e) => e.preventDefault()}

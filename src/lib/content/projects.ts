@@ -16,6 +16,8 @@ import project15 from "@/content/projects/project-15.json";
 import project16 from "@/content/projects/project-16.json";
 import project17 from "@/content/projects/project-17.json";
 import project18 from "@/content/projects/project-18.json";
+import project19 from "@/content/projects/project-19.json";
+import project20 from "@/content/projects/project-20.json";
 import type { ProjectContent } from "./types";
 
 const RAW_PROJECT_CONTENT: ProjectContent[] = [
@@ -37,6 +39,8 @@ const RAW_PROJECT_CONTENT: ProjectContent[] = [
   project16,
   project17,
   project18,
+  project19,
+  project20,
 ] as ProjectContent[];
 
 function validateProjectRecords(records: ProjectContent[]): ProjectContent[] {
@@ -65,6 +69,8 @@ const PUBLISHED_PROJECT_SLUGS = new Set([
   "volt-matrix",
   "urban-sprouts",
   "siddarth-forex",
+  "lunex",
+  "moon-safe",
 ]);
 
 const VALIDATED_PROJECTS = validateProjectRecords(

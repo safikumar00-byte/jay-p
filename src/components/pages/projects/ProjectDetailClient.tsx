@@ -135,25 +135,42 @@ export function ProjectDetailClient({
               </div>
             )}
 
-            <div className="px-4 py-8 flex flex-col gap-6">
-              {project.images.map((src, idx) => (
-                <div
-                  key={idx}
-                  className="group relative w-full overflow-hidden rounded-sm border border-border bg-tinted shadow-2xs"
-                >
-                  <Image
-                    src={src}
-                    alt={`${project.title} Screen ${idx + 1}`}
-                    width={1600}
-                    height={1000}
-                    unoptimized
-                    sizes="(max-width: 832px) 100vw, 800px"
-                    className="w-full h-auto block object-cover transition-transform duration-500 ease-out group-hover:scale-[1.01]"
-                    priority={idx === 0}
+            {project.embedUrl ? (
+              <div className="px-4 py-8">
+                <div className="relative w-full overflow-hidden rounded-sm border border-border bg-tinted shadow-2xs">
+                  <iframe
+                    src={project.embedUrl}
+                    title={`${project.title} Behance project`}
+                    width="404"
+                    height="316"
+                    loading="lazy"
+                    allowFullScreen
+                    allow="clipboard-write"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    className="block h-[316px] w-full border-0 bg-white"
                   />
                 </div>
-              ))}
-            </div>
+              </div>
+            ) : (
+              <div className="px-4 py-8 flex flex-col gap-6">
+                {project.images.map((src, idx) => (
+                  <div
+                    key={idx}
+                    className="group relative w-full overflow-hidden rounded-sm border border-border bg-tinted shadow-2xs"
+                  >
+                    <Image
+                      src={src}
+                      alt={`${project.title} Screen ${idx + 1}`}
+                      width={1600}
+                      height={1000}
+                      sizes="(max-width: 832px) 100vw, 800px"
+                      className="w-full h-auto block object-cover transition-transform duration-500 ease-out group-hover:scale-[1.01]"
+                      priority={idx === 0}
+                    />
+                  </div>
+                ))}
+              </div>
+            )}
 
             {liveUrl && (
               <div className="px-4 pb-8 flex justify-center">

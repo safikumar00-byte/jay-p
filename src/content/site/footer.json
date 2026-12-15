@@ -25,10 +25,10 @@
     "proceedHintSuffix": "to proceed",
     "bookCallLabel": "or send me an email directly",
     "faqResponses": {
-      "easterEggs": "Try clicking the Bone icon in the header to summon the Dog Cursor, clicking the avatar fusion in the footer to trigger the GOAT mix chime, dragging the 3D visitor pass lanyards, testing the interactive mobile games & landing pages, or hovering the PixelShader hero.",
+      "easterEggs": "Try clicking the Bone icon in the header to summon the Dog Cursor, clicking the avatar fusion in the footer to trigger the GOAT mix chime, testing the interactive mobile games & landing pages, or hovering the PixelShader hero.",
       "techStack": "Sunil works across UI/UX & graphic design (Figma, FigJam, Adobe Creative Cloud, Framer, ProtoPie, Canva, Microsoft Office) and application development (React.js, Next.js, React Native, Expo, TypeScript, Tailwind CSS, ShadCN UI, GSAP, Framer Motion, Node.js, Supabase, Firebase, MongoDB, MySQL).",
       "projects": "Selected projects include Bug Blooms, Volt Matrix, Urban Sprouts, and Siddarth Forex on /projects, alongside Core Volt Matrix HRMS, Visionicx (40+ mobile screens), Karyotica Labs, and interactive fintech campaigns at Intexm Media.",
-      "availability": "Currently Graphic Designer at TekWissen Software Pvt. Ltd. (Dec 2025 – Present), following 3+ years across UI/UX design and frontend engineering (including Intexm Media). Reach out at vsunilkumarvzg@gmail.com or visit /work-with-me and /start-project.",
+      "availability": "Currently Graphic Designer at TekWissen Software Pvt. Ltd. (Dec 2025 – Present), following 3+ years across UI/UX design and frontend engineering (including Intexm Media). Reach out at vsunilkumarvzg@gmail.com or visit /start-project.",
       "contact": "You can email Sunil at vsunilkumarvzg@gmail.com, call +91 8790549591, view Behance (behance.net/8fc59bee) or LinkedIn (linkedin.com/in/sunilkumarvzg), or start a brief on /start-project.",
       "imageFallback": "Image attached locally! Note: automated AI image analysis is disabled in this frontend-only portfolio. You can still email your attachment directly to vsunilkumarvzg@gmail.com.",
       "defaultFallback": "This interactive FAQ runs locally on verified portfolio data: explore branding & UI work on /projects, view credentials on /resume, send a brief on /start-project, or email vsunilkumarvzg@gmail.com."
@@ -74,8 +74,8 @@
           "external": false
         },
         {
-          "label": "Work with me",
-          "href": "/work-with-me",
+          "label": "About",
+          "href": "/about",
           "external": false
         }
       ]

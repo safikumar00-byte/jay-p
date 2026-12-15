@@ -1,7 +1,7 @@
 {
   "statusText": "Available to work",
-  "ctaLabel": "Work with me",
-  "ctaHref": "/work-with-me",
+  "ctaLabel": "Start a project",
+  "ctaHref": "/start-project",
   "backgroundImage": "/pixel-new-bg.webp",
   "backgroundAlt": "Pixel Art Blue Landscape"
 }

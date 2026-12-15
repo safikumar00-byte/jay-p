@@ -8,7 +8,6 @@ import { getWorkWithMeContent } from "@/lib/content";
 
 const wwmHero = getWorkWithMeContent().hero;
 const HERO_STATS = wwmHero.stats;
-const CLIENT_AVATARS = wwmHero.clientAvatars;
 
 function VectorSelectionBox() {
   return (
@@ -34,7 +33,7 @@ export function WorkWithMeHero() {
   return (
     <section
       id="hero"
-      aria-label="Work With Me Hero"
+      aria-label="Home introduction"
       className="portfolio-section flex flex-col items-center"
     >
       <div
@@ -57,7 +56,6 @@ export function WorkWithMeHero() {
             src={wwmHero.bannerImage}
             alt=""
             fill
-            unoptimized
             priority
             className="object-cover object-top"
           />
@@ -93,7 +91,7 @@ export function WorkWithMeHero() {
       </div>
 
       <div className="relative z-10 -mt-10 sm:-mt-12 md:-mt-14 flex flex-col items-center text-center px-4 w-full">
-        <h1 className="font-mona font-semibold text-2xl sm:text-3xl md:text-[34px] lg:text-[36px] leading-[1.3] tracking-tight text-[#0F172A] text-center w-full max-w-3xl mx-auto">
+        <h2 className="font-mona font-semibold text-2xl sm:text-3xl md:text-[34px] lg:text-[36px] leading-[1.3] tracking-tight text-[#0F172A] text-center w-full max-w-3xl mx-auto">
           <span className="block">{wwmHero.line1}</span>
           <LayoutGroup id="headline-selection">
             <span className="inline-flex items-center justify-center flex-wrap sm:flex-nowrap gap-x-2 gap-y-1 mt-1 sm:mt-1.5 whitespace-nowrap">
@@ -115,7 +113,7 @@ export function WorkWithMeHero() {
               </span>
             </span>
           </LayoutGroup>
-        </h1>
+        </h2>
 
         <p className="font-archivo text-base text-body font-normal max-w-xl sm:max-w-2xl leading-relaxed text-center mt-3 sm:mt-4">
           {wwmHero.description}
@@ -133,7 +131,6 @@ export function WorkWithMeHero() {
               alt={wwmHero.primaryCta.avatarAlt}
               width={20}
               height={20}
-              unoptimized
               className="w-4 h-4 ml-2 sm:w-5 sm:h-5 rounded-md object-cover border border-background/80 shadow-2xs shrink-0"
             />
           </Button>
@@ -147,31 +144,8 @@ export function WorkWithMeHero() {
         </div>
       </div>
 
+
       <div className="w-full flex flex-col items-center mt-18 sm:mt-20">
-        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 text-center pb-6 sm:pb-8">
-          <span className="font-archivo text-base text-body font-normal">
-            {wwmHero.ratingPrefix}
-          </span>
-
-          <div className="flex items-center -space-x-1.5">
-            {CLIENT_AVATARS.map((client) => (
-              <Image
-                key={client.alt}
-                src={client.src}
-                alt={client.alt}
-                width={22}
-                height={22}
-                unoptimized
-                className="w-5.5 h-5.5 rounded-full border border-white object-cover shadow-2xs"
-              />
-            ))}
-          </div>
-
-          <span className="font-archivo text-base text-body font-normal">
-            {wwmHero.ratingSuffix}
-          </span>
-        </div>
-
         <div className="skh-lines grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-border bg-background w-full">
           {HERO_STATS.map((stat) => (
             <div

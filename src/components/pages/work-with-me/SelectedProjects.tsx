@@ -174,7 +174,6 @@ export function SelectedProjects() {
                         src={imgSrc}
                         alt={project.title}
                         fill
-                        unoptimized
                         priority
                         className="object-cover object-top select-none pointer-events-none"
                       />
@@ -184,7 +183,6 @@ export function SelectedProjects() {
                       src={imgSrc}
                       alt={project.title}
                       fill
-                      unoptimized
                       priority
                       className="object-cover object-top select-none pointer-events-none"
                     />

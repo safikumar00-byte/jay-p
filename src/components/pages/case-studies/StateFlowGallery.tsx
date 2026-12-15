@@ -92,7 +92,6 @@ export function StateFlowGallery({ groups, onOpenImage }: StateFlowGalleryProps)
                         src={st.src}
                         alt={st.alt}
                         fill
-                        unoptimized
                         sizes={
                           st.device === "phone"
                             ? "(max-width: 640px) 45vw, 180px"

@@ -3,11 +3,9 @@
 import React from "react";
 import { AppBar, AvailabilityBar, Footer } from "@/components/shared";
 import { AboutHero } from "./AboutHero";
-import { Approach } from "./Approach";
-import { Capabilities } from "./Capabilities";
-import { PersonalProjects } from "./PersonalProjects";
 import { Statistics } from "./Statistics";
 import { TechStack } from "./TechStack";
+import { Experience } from "../home/Experience";
 
 export function AboutClient() {
   return (
@@ -19,10 +17,8 @@ export function AboutClient() {
         <main className="main-grid flex flex-col gap-[50px] mt-2">
           <AboutHero />
           <Statistics />
-          <Approach />
+          <Experience />
           <TechStack />
-          <PersonalProjects />
-          <Capabilities />
           <Footer />
         </main>
       </div>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { ProjectsClient } from "@/components/pages/projects/ProjectsClient";
-import { getAllProjects, getSeoMetadata } from "@/lib/content";
+import { getSeoMetadata } from "@/lib/content";
 
 const projectsSeo = getSeoMetadata().routes.projects;
 
@@ -10,6 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function ProjectsPage() {
-  const allProjects = getAllProjects();
-  return <ProjectsClient allProjects={allProjects} />;
+  return <ProjectsClient />;
 }

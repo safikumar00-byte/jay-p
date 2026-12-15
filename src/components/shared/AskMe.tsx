@@ -214,8 +214,7 @@ export function AskMe() {
           src={askMeContent.backgroundImage}
           alt="ask-me-bg"
           fill
-          unoptimized
-          priority
+          sizes="100vw"
           className="object-cover object-top pointer-events-none select-none"
         />
         <div

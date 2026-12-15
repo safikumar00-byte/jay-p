@@ -23,5 +23,6 @@ export interface ProjectSummary {
   year: string;
   description: string;
   images: string[];
+  thumbnail?: string;
   link?: string;
 }

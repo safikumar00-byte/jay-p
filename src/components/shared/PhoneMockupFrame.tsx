@@ -17,16 +17,17 @@ export function PhoneMockupFrame({
 }: PhoneMockupFrameProps) {
   return (
     <div
-      className={`relative mx-auto rounded-[36px] border-[6px] border-slate-900 bg-slate-950 p-2 shadow-xl ${className}`}
+      className={`relative mx-auto rounded-[40px] border-[7px] border-slate-900 bg-slate-950 p-[7px] shadow-[0_24px_55px_-24px_rgba(15,23,42,0.72),0_8px_18px_-12px_rgba(15,23,42,0.55)] ring-1 ring-white/15 ${className}`}
     >
-      <div className="mx-auto mb-1.5 h-1.5 w-14 rounded-full bg-slate-700/90" />
+      <div className="absolute left-1/2 top-2 z-40 h-5 w-[82px] -translate-x-1/2 rounded-full bg-slate-950" />
+      <div className="absolute left-1/2 top-[13px] z-50 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-slate-700 ring-1 ring-slate-600" />
       <div
-        className={`relative w-full overflow-hidden rounded-[26px] bg-white ${screenClassName}`}
+        className={`relative w-full overflow-hidden rounded-[29px] bg-white ${screenClassName}`}
       >
         {children}
       </div>
       {showHomeIndicator && (
-        <div className="mx-auto mt-1.5 h-1 w-16 rounded-full bg-slate-700/75" />
+        <div className="absolute bottom-2 left-1/2 z-40 h-1 w-16 -translate-x-1/2 rounded-full bg-slate-800/80" />
       )}
     </div>
   );

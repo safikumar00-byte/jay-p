@@ -1,8 +1,7 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView } from "framer-motion";
-import { CiGlobe } from "react-icons/ci";
 import {
   FiBatteryCharging,
   FiChevronDown,
@@ -20,11 +19,122 @@ import { Button, SectionTitle } from "@/components/shared";
 import { PhoneMockupFrame } from "@/components/shared/PhoneMockupFrame";
 import { TestimonialCarouselTrack } from "@/components/shared/TestimonialCarousel";
 import { getHomeContent, type PortfolioVersionItem } from "@/lib/content";
+import { copyTextToClipboard } from "@/lib/clipboard";
 
 type PortfolioVersion = PortfolioVersionItem;
 
 const prevPortContent = getHomeContent().previousPortfolios;
 const PORTFOLIOS: PortfolioVersion[] = prevPortContent.versions;
+const CATEGORY_ORDER = [
+  "Fintech & Loan Pages",
+  "Prize & Spin Games",
+  "Puzzle & Reward Games",
+  "Rewards & Loyalty",
+];
+
+function ExperienceNavigationPanel({
+  selected,
+  categoryIndex,
+  categoryCount,
+  activeCategory,
+  onSelectCategory,
+  onInteract,
+}: {
+  selected: PortfolioVersion;
+  categoryIndex: number;
+  categoryCount: number;
+  activeCategory: string;
+  onSelectCategory: (category: string) => void;
+  onInteract: () => void;
+}) {
+  return (
+    <div className="flex h-full flex-col">
+      <div className="flex items-baseline justify-between gap-3">
+        <div className="min-w-0">
+          <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-primary">
+            Browse experiences
+          </span>
+          <h3 className="mt-1 truncate font-mona text-lg font-semibold text-title sm:text-xl">
+            {selected.title}
+          </h3>
+        </div>
+        <span className="shrink-0 rounded-full border border-border bg-tinted px-2 py-1 font-mono text-[10px] text-body">
+          {categoryIndex + 1}/{categoryCount}
+        </span>
+      </div>
+
+      <p className="mt-2 font-archivo text-xs leading-relaxed text-body sm:text-sm">
+        {selected.description}
+      </p>
+
+      <div className="my-4 border-b border-dashed border-border/80" />
+
+      <div
+        className={`grid gap-2 pr-1 overflow-y-auto`}
+      >
+        {CATEGORY_ORDER.map((category) => {
+          const count = PORTFOLIOS.filter(
+            (item) => item.category === category
+          ).length;
+          const isActive = activeCategory === category;
+
+          return (
+            <button
+              key={category}
+              type="button"
+              aria-pressed={isActive}
+              onClick={() => onSelectCategory(category)}
+              className={`rounded-lg border px-3 py-2.5 text-left transition-colors ${isActive
+                  ? "border-primary/40 bg-primary/10"
+                  : "border-border/70 bg-background hover:border-primary/25 hover:bg-tinted"
+                }`}
+            >
+              <span
+                className={`block font-mona text-xs font-semibold ${isActive ? "text-primary" : "text-title"
+                  }`}
+              >
+                {category}
+              </span>
+              <span className="mt-1 block font-mono text-[10px] text-body">
+                {count} experiences
+              </span>
+            </button>
+          );
+        })}
+      </div>
+
+      <div className="mt-auto pt-4">
+        <div className="grid grid-cols-2 gap-3">
+          <div>
+            <span className="font-archivo text-[10px] uppercase tracking-wide text-body">
+              Highlight
+            </span>
+            <span className="mt-1 block truncate font-mona text-xs text-title">
+              {selected.stats.mostVisitedPage}
+            </span>
+          </div>
+          <div>
+            <span className="font-archivo text-[10px] uppercase tracking-wide text-body">
+              Built with
+            </span>
+            <span className="mt-1 block truncate font-mona text-xs text-title">
+              {selected.stats.contactClicked}
+            </span>
+          </div>
+        </div>
+
+        <Button
+          type="button"
+          onClick={onInteract}
+          variant="primary"
+          className="mt-4 w-full text-center"
+        >
+          Open {selected.title}
+        </Button>
+      </div>
+    </div>
+  );
+}
 
 function ScaledMobileExperienceScreen({
   item,
@@ -33,6 +143,7 @@ function ScaledMobileExperienceScreen({
   isInteracting,
   isLoading,
   isCopied,
+  copyError,
   showTabs,
   isFullscreen,
   onToggleFullscreen,
@@ -50,6 +161,7 @@ function ScaledMobileExperienceScreen({
   isInteracting: boolean;
   isLoading: boolean;
   isCopied: boolean;
+  copyError: string | null;
   showTabs: boolean;
   isFullscreen: boolean;
   onToggleFullscreen: () => void;
@@ -168,11 +280,10 @@ function ScaledMobileExperienceScreen({
               e.stopPropagation();
               onToggleFullscreen();
             }}
-            className={`p-1 rounded text-neutral-500 hover:text-neutral-800 transition-colors cursor-pointer ${
-              isFullscreen
+            className={`p-1 rounded text-neutral-500 hover:text-neutral-800 transition-colors cursor-pointer ${isFullscreen
                 ? "bg-neutral-300/80 text-neutral-900 font-semibold"
                 : "hover:bg-neutral-200/60"
-            }`}
+              }`}
             title={isFullscreen ? "Show details panel" : "Expand preview area"}
             aria-label={isFullscreen ? "Show details panel" : "Expand preview area"}
           >
@@ -189,8 +300,11 @@ function ScaledMobileExperienceScreen({
           >
             <div className="flex items-center gap-1 truncate pr-1">
               <FiLock className="w-2.5 h-2.5 text-neutral-400 shrink-0" />
-              <span className="truncate font-sans text-neutral-800">
-                {isCopied ? "Copied!" : item.version}
+              <span
+                aria-live="polite"
+                className="truncate font-sans text-neutral-800"
+              >
+                {copyError || (isCopied ? "Copied!" : item.version)}
               </span>
             </div>
             <button
@@ -239,11 +353,10 @@ function ScaledMobileExperienceScreen({
                 e.stopPropagation();
                 onToggleTabs();
               }}
-              className={`p-1 rounded hover:text-neutral-800 cursor-pointer ${
-                showTabs
+              className={`p-1 rounded hover:text-neutral-800 cursor-pointer ${showTabs
                   ? "bg-neutral-300/80 text-neutral-900"
                   : "hover:bg-neutral-200/60"
-              }`}
+                }`}
               title="Tabs switcher"
               aria-label="Toggle tabs switcher"
             >
@@ -277,11 +390,10 @@ function ScaledMobileExperienceScreen({
                       e.stopPropagation();
                       onSelectSlideIndex(tabIdx);
                     }}
-                    className={`w-full text-left px-2 py-1 rounded text-[11px] font-sans flex items-center justify-between transition-colors cursor-pointer ${
-                      tab.id === item.id
+                    className={`w-full text-left px-2 py-1 rounded text-[11px] font-sans flex items-center justify-between transition-colors cursor-pointer ${tab.id === item.id
                         ? "bg-blue-600 text-white font-medium"
                         : "hover:bg-neutral-800 text-neutral-300"
-                    }`}
+                      }`}
                   >
                     <span className="truncate">{tab.title}</span>
                     <span className="text-[9px] text-neutral-400 shrink-0 ml-2">
@@ -374,9 +486,8 @@ function ScaledMobileExperienceScreen({
               transform: `scale(${scaleFactor})`,
               transformOrigin: "top left",
             }}
-            className={`overflow-hidden bg-white ${
-              isInteracting && isActiveSlide ? "pointer-events-auto" : "pointer-events-none"
-            }`}
+            className={`overflow-hidden bg-white ${isInteracting && isActiveSlide ? "pointer-events-auto" : "pointer-events-none"
+              }`}
           >
             {shouldMountIframe ? (
               <iframe
@@ -413,9 +524,14 @@ function ScaledMobileExperienceScreen({
 
 export function PreviousPortfolios() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [activeCategory, setActiveCategory] = useState(
+    PORTFOLIOS[0]?.category ?? CATEGORY_ORDER[0]
+  );
+  const [categoryAutoPlay, setCategoryAutoPlay] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isCopied, setIsCopied] = useState(false);
+  const [copyError, setCopyError] = useState<string | null>(null);
   const [showTabs, setShowTabs] = useState(false);
   const [interactingId, setInteractingId] = useState<string | null>(null);
   const sectionBodyRef = useRef<HTMLDivElement>(null);
@@ -427,6 +543,18 @@ export function PreviousPortfolios() {
   const total = PORTFOLIOS.length;
   const safeIndex = ((activeIndex % total) + total) % total;
   const selected = PORTFOLIOS[safeIndex];
+  const categoryItems = useMemo(
+    () =>
+      PORTFOLIOS.map((item, index) => ({
+        item,
+        index,
+      })).filter(({ item }) => item.category === activeCategory),
+    [activeCategory]
+  );
+  const categoryIndex = Math.max(
+    categoryItems.findIndex(({ item }) => item.id === selected.id),
+    0
+  );
 
   const selectSlide = (idx: number) => {
     const nextIdx = ((idx % total) + total) % total;
@@ -434,6 +562,52 @@ export function PreviousPortfolios() {
     setShowTabs(false);
     setInteractingId(null);
   };
+
+  const selectCategory = (category: string) => {
+    const firstItem = PORTFOLIOS.find((item) => item.category === category);
+    if (!firstItem) return;
+    setActiveCategory(category);
+    setCategoryAutoPlay(true);
+    selectSlide(PORTFOLIOS.indexOf(firstItem));
+  };
+
+  useEffect(() => {
+    if (
+      !categoryAutoPlay ||
+      interactingId ||
+      categoryItems.length < 2
+    ) {
+      return;
+    }
+
+    let intervalId: ReturnType<typeof setInterval> | undefined;
+    const timeoutId = setTimeout(() => {
+      setActiveIndex((currentIndex) => {
+        const currentCategoryIndex = categoryItems.findIndex(
+          ({ index }) => index === currentIndex
+        );
+        const nextCategoryIndex =
+          (currentCategoryIndex + 1) % categoryItems.length;
+        return categoryItems[nextCategoryIndex]?.index ?? currentIndex;
+      });
+
+      intervalId = setInterval(() => {
+        setActiveIndex((currentIndex) => {
+          const currentCategoryIndex = categoryItems.findIndex(
+            ({ index }) => index === currentIndex
+          );
+          const nextCategoryIndex =
+            (currentCategoryIndex + 1) % categoryItems.length;
+          return categoryItems[nextCategoryIndex]?.index ?? currentIndex;
+        });
+      }, 2800);
+    }, 1200);
+
+    return () => {
+      clearTimeout(timeoutId);
+      if (intervalId) clearInterval(intervalId);
+    };
+  }, [activeCategory, categoryAutoPlay, categoryItems, interactingId]);
 
   useEffect(() => {
     const onMouseDown = (e: MouseEvent) => {
@@ -449,10 +623,16 @@ export function PreviousPortfolios() {
     return () => document.removeEventListener("mousedown", onMouseDown);
   }, [interactingId]);
 
-  const copyUrl = () => {
-    navigator.clipboard.writeText(selected.url);
-    setIsCopied(true);
-    setTimeout(() => setIsCopied(false), 2000);
+  const copyUrl = async () => {
+    try {
+      await copyTextToClipboard(selected.url);
+      setCopyError(null);
+      setIsCopied(true);
+      setTimeout(() => setIsCopied(false), 2000);
+    } catch {
+      setIsCopied(false);
+      setCopyError("Could not copy this link. Select it manually.");
+    }
   };
 
   const handleShare = async () => {
@@ -464,7 +644,7 @@ export function PreviousPortfolios() {
           url: selected.url,
         });
       } catch {
-        copyUrl();
+        await copyUrl();
       }
     } else {
       copyUrl();
@@ -486,85 +666,24 @@ export function PreviousPortfolios() {
           animate={{
             width: isFullscreen ? 0 : "35.7%",
             opacity: isFullscreen ? 0 : 1,
-            padding: isFullscreen ? 0 : "1.25rem",
+            padding: isFullscreen ? 0 : "1rem",
           }}
           transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          className="skh-lines bg-diagonal-pattern flex-col justify-between overflow-hidden shrink-0 hidden lg:flex"
+          className="skh-lines bg-diagonal-pattern overflow-hidden shrink-0 hidden lg:flex"
           style={{ pointerEvents: isFullscreen ? "none" : "auto" }}
         >
-          <div className="w-full bg-[var(--background)] border border-border rounded-2xl p-3 sm:p-4 flex flex-col justify-between h-full">
-            <div className="flex flex-col justify-between h-full">
-              <div>
-                <div className="flex items-baseline justify-between gap-2">
-                  <h3 className="font-mona text-xl sm:text-2xl font-semibold text-title">
-                    {selected.title}
-                  </h3>
-                  <span className="font-sketch text-md sm:text-md text-body font-normal shrink-0">
-                    {safeIndex + 1} / {total}
-                  </span>
-                </div>
-                <p className="mt-3 font-archivo text-sm text-body leading-relaxed min-h-[2.5rem] flex items-center">
-                  {selected.description}
-                </p>
-                <div className="my-5 border-b border-dashed border-border/80" />
-                <div className="flex items-center gap-1.5 flex-wrap max-h-[124px] overflow-y-auto pr-1">
-                  {PORTFOLIOS.map((item, idx) => {
-                    const active = idx === safeIndex;
-                    return (
-                      <button
-                        key={item.id}
-                        type="button"
-                        onClick={() => selectSlide(idx)}
-                        className={`px-2 py-1 rounded-sm text-xs font-archivo transition-all cursor-pointer ${
-                          active
-                            ? "bg-primary/10 text-primary border border-primary/40 font-medium"
-                            : "bg-tinted text-foreground border border-border hover:border-primary/30"
-                        }`}
-                      >
-                        {item.version}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
-              <div>
-                <div className="grid grid-cols-2 gap-4 mt-6">
-                  <div className="flex flex-col justify-between">
-                    <span className="font-archivo text-xs text-body font-normal">
-                      Highlight
-                    </span>
-                    <span className="font-mona text-sm sm:text-base text-title mt-1 truncate">
-                      {selected.stats.mostVisitedPage}
-                    </span>
-                  </div>
-                  <div className="flex flex-col justify-between">
-                    <span className="font-archivo text-xs text-body font-normal">
-                      Built with
-                    </span>
-                    <span className="font-mona text-sm sm:text-base text-title mt-1">
-                      {selected.stats.contactClicked}
-                    </span>
-                  </div>
-                </div>
-                <div className="mt-6 flex items-center justify-center gap-1.5 text-xs font-archivo text-body">
-                  <CiGlobe className="w-3.5 h-3.5" />
-                  <span>Swipe mobile screens or click to test</span>
-                </div>
-              </div>
-
-              <div className="mt-3">
-                <Button
-                  href={selected.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  variant="primary"
-                  className="w-full text-center"
-                >
-                  Open {selected.version}
-                </Button>
-              </div>
-            </div>
+          <div className="h-full w-full rounded-2xl border border-border bg-background p-4">
+            <ExperienceNavigationPanel
+              selected={selected}
+              categoryIndex={categoryIndex}
+              categoryCount={categoryItems.length}
+              activeCategory={activeCategory}
+              onSelectCategory={selectCategory}
+              onInteract={() => {
+                setCategoryAutoPlay(false);
+                setInteractingId(selected.id);
+              }}
+            />
           </div>
         </motion.div>
 
@@ -575,54 +694,20 @@ export function PreviousPortfolios() {
               animate={{ height: "auto", opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
               transition={{ duration: 0.3 }}
-              className="lg:hidden skh-lines bg-diagonal-pattern p-4 sm:p-5 flex flex-col justify-between overflow-hidden"
+              className="lg:hidden skh-lines bg-diagonal-pattern p-3 sm:p-5 overflow-hidden"
             >
-              <div className="w-full bg-[var(--background)] border border-border rounded-2xl p-5 sm:p-6 flex flex-col justify-between h-full">
-                <div>
-                  <div className="flex items-baseline justify-between gap-2">
-                    <h3 className="font-mona text-xl sm:text-2xl font-semibold text-title">
-                      {selected.title}
-                    </h3>
-                    <span className="font-sketch text-md text-body font-normal shrink-0">
-                      {safeIndex + 1} / {total}
-                    </span>
-                  </div>
-                  <p className="mt-2 font-archivo text-sm text-body leading-relaxed">
-                    {selected.description}
-                  </p>
-                  <div className="my-4 border-b border-dashed border-border/80" />
-                  <div className="flex items-center gap-1.5 flex-wrap max-h-[108px] overflow-y-auto pr-1">
-                    {PORTFOLIOS.map((item, idx) => {
-                      const active = idx === safeIndex;
-                      return (
-                        <button
-                          key={item.id}
-                          type="button"
-                          onClick={() => selectSlide(idx)}
-                          className={`px-2 py-1 rounded-sm text-xs font-archivo transition-all cursor-pointer ${
-                            active
-                              ? "bg-primary/10 text-primary border border-primary/40 font-medium"
-                              : "bg-tinted text-foreground border border-border"
-                          }`}
-                        >
-                          {item.version}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-
-                <div className="mt-4">
-                  <Button
-                    href={selected.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    variant="primary"
-                    className="w-full text-center"
-                  >
-                    Open {selected.title}
-                  </Button>
-                </div>
+              <div className="w-full rounded-2xl border border-border bg-background p-4 sm:p-5">
+                <ExperienceNavigationPanel
+                  selected={selected}
+                  categoryIndex={categoryIndex}
+                  categoryCount={categoryItems.length}
+                  activeCategory={activeCategory}
+                  onSelectCategory={selectCategory}
+                  onInteract={() => {
+                    setCategoryAutoPlay(false);
+                    setInteractingId(selected.id);
+                  }}
+                />
               </div>
             </motion.div>
           )}
@@ -632,32 +717,62 @@ export function PreviousPortfolios() {
         <div className="flex-1 skh-lines p-4 sm:p-6 flex flex-col items-center justify-center min-w-0 bg-tinted/10">
           <div className="w-full max-w-[440px] mx-auto">
             <TestimonialCarouselTrack
-              items={PORTFOLIOS}
-              activeIndex={safeIndex}
-              onPrev={() => selectSlide(safeIndex - 1)}
-              onNext={() => selectSlide(safeIndex + 1)}
-              onSelectIndex={selectSlide}
+              items={categoryItems.map(({ item }) => item)}
+              activeIndex={categoryIndex}
+              onPrev={() =>
+                selectSlide(
+                  categoryItems[
+                    (categoryIndex - 1 + categoryItems.length) %
+                    categoryItems.length
+                  ].index
+                )
+              }
+              onNext={() =>
+                selectSlide(
+                  categoryItems[
+                    (categoryIndex + 1) % categoryItems.length
+                  ].index
+                )
+              }
+              onSelectIndex={(index) =>
+                selectSlide(categoryItems[index]?.index ?? safeIndex)
+              }
               prevLabel="Previous interactive experience"
               nextLabel="Next interactive experience"
               alwaysShowArrows
               showIndicators
-              indicatorTotal={total}
-              indicatorActiveIndex={safeIndex}
+              indicatorWindowSize={7}
+              indicatorTotal={categoryItems.length}
+              indicatorActiveIndex={categoryIndex}
+              indicatorClassName="absolute bottom-2 right-3 z-20 flex min-h-9 items-center justify-center gap-1 opacity-0 transition-opacity duration-200 group-hover/carousel:opacity-100"
+              onPauseChange={(paused) => {
+                if (paused) {
+                  setCategoryAutoPlay(false);
+                } else if (!interactingId) {
+                  setCategoryAutoPlay(true);
+                }
+              }}
               enableMouseSwipe={interactingId === null}
               getKey={(item) => item.id}
               renderItem={(item, idx) => {
-                const isPrev = idx === (safeIndex - 1 + total) % total;
-                const isNext = idx === (safeIndex + 1) % total;
+                const isPrev =
+                  idx ===
+                  (categoryIndex - 1 + categoryItems.length) %
+                  categoryItems.length;
+                const isNext =
+                  idx === (categoryIndex + 1) % categoryItems.length;
                 const shouldMountIframe =
-                  isSectionInView && (idx === safeIndex || isPrev || isNext);
+                  isSectionInView &&
+                  (idx === categoryIndex || isPrev || isNext);
                 return (
                   <ScaledMobileExperienceScreen
                     item={item}
                     shouldMountIframe={shouldMountIframe}
-                    isActiveSlide={idx === safeIndex}
+                    isActiveSlide={idx === categoryIndex}
                     isInteracting={interactingId === item.id}
                     isLoading={isLoading}
                     isCopied={isCopied}
+                    copyError={copyError}
                     showTabs={showTabs}
                     isFullscreen={isFullscreen}
                     onToggleFullscreen={() => setIsFullscreen((f) => !f)}

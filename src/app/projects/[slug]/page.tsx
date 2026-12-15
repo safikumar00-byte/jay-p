@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import {
   getAdjacentFigmaWorks,
   getAdjacentProjects,
@@ -51,6 +51,10 @@ export default async function ProjectDetailPage({
   params,
 }: ProjectDetailPageProps) {
   const { slug } = await params;
+  if (slug === "urban-sprouts") {
+    redirect("https://www.behance.net/gallery/217229665/Urban-Sprouts");
+  }
+
   const { project, prevProject, nextProject } = getAdjacentProjects(slug);
 
   if (project && prevProject && nextProject) {

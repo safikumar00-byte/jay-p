@@ -147,7 +147,6 @@ export function MediaLightboxModal({
                   src={current.src}
                   alt={current.alt}
                   fill
-                  unoptimized
                   sizes="(max-width: 768px) 94vw, 960px"
                   className="object-contain drop-shadow-sm"
                   priority
@@ -214,7 +213,6 @@ export function MediaLightboxModal({
                               src={item.src}
                               alt={item.alt}
                               fill
-                              unoptimized
                               sizes="64px"
                               className="object-cover object-top"
                             />

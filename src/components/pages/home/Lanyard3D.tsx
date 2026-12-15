@@ -57,7 +57,49 @@ const FRONT_ATLAS_RECT = { x: 0, y: 0, w: 0.5, h: 0.755 };
 const BACK_ATLAS_RECT = { x: 0.5, y: 0, w: 0.5, h: 0.757 };
 
 const imageCache = new Map<string, HTMLImageElement>();
-const textureCache = new Map<string, THREE.CanvasTexture>();
+const textureCache = new Map<
+  string,
+  { texture: THREE.CanvasTexture; users: number }
+>();
+const texturePending = new Map<string, Promise<THREE.CanvasTexture>>();
+
+function acquireCompositeTexture(
+  key: string,
+  create: () => Promise<THREE.CanvasTexture>
+): Promise<THREE.CanvasTexture> {
+  const existing = textureCache.get(key);
+  if (existing) {
+    existing.users += 1;
+    return Promise.resolve(existing.texture);
+  }
+
+  let pending = texturePending.get(key);
+  if (!pending) {
+    pending = create()
+      .then((texture) => {
+        textureCache.set(key, { texture, users: 0 });
+        return texture;
+      })
+      .finally(() => texturePending.delete(key));
+    texturePending.set(key, pending);
+  }
+
+  return pending.then((texture) => {
+    const entry = textureCache.get(key);
+    if (entry) entry.users += 1;
+    return texture;
+  });
+}
+
+function releaseCompositeTexture(key: string) {
+  const entry = textureCache.get(key);
+  if (!entry) return;
+  entry.users -= 1;
+  if (entry.users <= 0) {
+    entry.texture.dispose();
+    textureCache.delete(key);
+  }
+}
 
 export function preloadPassImage(url?: string | null): Promise<HTMLImageElement | null> {
   if (!url) return Promise.resolve(null);
@@ -93,7 +135,7 @@ function useCompositeCardTexture(
 ): THREE.Texture | null {
   const [tex, setTex] = useState<THREE.Texture | null>(() => {
     const key = `${frontUrl || ""}__${backUrl || ""}__${fit}`;
-    return textureCache.get(key) || baseMap || null;
+    return textureCache.get(key)?.texture || baseMap || null;
   });
 
   useEffect(() => {
@@ -102,76 +144,75 @@ function useCompositeCardTexture(
       return () => clearTimeout(t);
     }
     const key = `${frontUrl || ""}__${backUrl || ""}__${fit}`;
-    const existing = textureCache.get(key);
-    if (existing) {
-      const t = setTimeout(() => setTex(existing), 0);
-      return () => clearTimeout(t);
-    }
-
     let mounted = true;
-    Promise.all([preloadPassImage(frontUrl), preloadPassImage(backUrl)]).then(
-      ([frontImg, backImg]) => {
-        if (!mounted) return;
-        if (!frontImg && !backImg) {
-          setTex(baseMap || null);
-          return;
-        }
-
-        const canvas = document.createElement("canvas");
-        canvas.width = 2048;
-        canvas.height = 2048;
-        const ctx = canvas.getContext("2d", { alpha: true });
-        if (!ctx) {
-          setTex(baseMap || null);
-          return;
-        }
-
-        ctx.imageSmoothingEnabled = true;
-        ctx.imageSmoothingQuality = "high";
-        ctx.clearRect(0, 0, 2048, 2048);
-
-        const drawHalf = (
-          img: HTMLImageElement,
-          rect: { x: number; y: number; w: number; h: number }
-        ) => {
-          if (!img.width || !img.height) return;
-          const rx = 2048 * rect.x;
-          const ry = 2048 * rect.y;
-          const rw = 2048 * rect.w;
-          const rh = 2048 * rect.h;
-          const scale =
-            fit === "contain"
-              ? Math.min(rw / img.width, rh / img.height)
-              : Math.max(rw / img.width, rh / img.height);
-          const dw = img.width * scale;
-          const dh = img.height * scale;
-          ctx.save();
-          ctx.beginPath();
-          ctx.rect(rx, ry, rw, rh);
-          ctx.clip();
-          ctx.drawImage(img, rx + (rw - dw) / 2, ry + (rh - dh) / 2, dw, dh);
-          ctx.restore();
-        };
-
-        if (frontImg) drawHalf(frontImg, FRONT_ATLAS_RECT);
-        if (backImg) drawHalf(backImg, BACK_ATLAS_RECT);
-
-        const canvasTex = new THREE.CanvasTexture(canvas);
-        canvasTex.colorSpace = THREE.SRGBColorSpace;
-        canvasTex.flipY = baseMap?.flipY ?? true;
-        canvasTex.generateMipmaps = true;
-        canvasTex.minFilter = THREE.LinearMipmapLinearFilter;
-        canvasTex.magFilter = THREE.LinearFilter;
-        canvasTex.anisotropy = 16;
-        canvasTex.needsUpdate = true;
-
-        textureCache.set(key, canvasTex);
-        if (mounted) setTex(canvasTex);
+    let acquired = false;
+    acquireCompositeTexture(key, async () => {
+      const [frontImg, backImg] = await Promise.all([
+        preloadPassImage(frontUrl),
+        preloadPassImage(backUrl),
+      ]);
+      if (!frontImg && !backImg) {
+        throw new Error("No pass images were available.");
       }
-    );
+
+      const canvas = document.createElement("canvas");
+      canvas.width = 2048;
+      canvas.height = 2048;
+      const ctx = canvas.getContext("2d", { alpha: true });
+      if (!ctx) throw new Error("Could not create the pass texture.");
+
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = "high";
+      ctx.clearRect(0, 0, 2048, 2048);
+
+      const drawHalf = (
+        img: HTMLImageElement,
+        rect: { x: number; y: number; w: number; h: number }
+      ) => {
+        if (!img.width || !img.height) return;
+        const rx = 2048 * rect.x;
+        const ry = 2048 * rect.y;
+        const rw = 2048 * rect.w;
+        const rh = 2048 * rect.h;
+        const scale =
+          fit === "contain"
+            ? Math.min(rw / img.width, rh / img.height)
+            : Math.max(rw / img.width, rh / img.height);
+        const dw = img.width * scale;
+        const dh = img.height * scale;
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(rx, ry, rw, rh);
+        ctx.clip();
+        ctx.drawImage(img, rx + (rw - dw) / 2, ry + (rh - dh) / 2, dw, dh);
+        ctx.restore();
+      };
+
+      if (frontImg) drawHalf(frontImg, FRONT_ATLAS_RECT);
+      if (backImg) drawHalf(backImg, BACK_ATLAS_RECT);
+
+      const canvasTex = new THREE.CanvasTexture(canvas);
+      canvasTex.colorSpace = THREE.SRGBColorSpace;
+      canvasTex.flipY = baseMap?.flipY ?? true;
+      canvasTex.generateMipmaps = true;
+      canvasTex.minFilter = THREE.LinearMipmapLinearFilter;
+      canvasTex.magFilter = THREE.LinearFilter;
+      canvasTex.anisotropy = 16;
+      canvasTex.needsUpdate = true;
+      return canvasTex;
+    })
+      .then((texture) => {
+        acquired = true;
+        if (mounted) setTex(texture);
+        else releaseCompositeTexture(key);
+      })
+      .catch(() => {
+        if (mounted) setTex(baseMap || null);
+      });
 
     return () => {
       mounted = false;
+      if (acquired) releaseCompositeTexture(key);
     };
   }, [frontUrl, backUrl, fit, baseMap]);
 
@@ -627,6 +668,8 @@ function LanyardPhysicsScene({
     cloned.needsUpdate = true;
     return cloned;
   }, [rawLanyardTex]);
+
+  useEffect(() => () => lanyardTex.dispose(), [lanyardTex]);
 
   return (
     <Physics gravity={gravity} timeStep={isMobile ? 1 / 30 : 1 / 60}>

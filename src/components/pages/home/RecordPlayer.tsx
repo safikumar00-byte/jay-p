@@ -48,7 +48,7 @@ export function RecordPlayer({
         src="/wooden-texture.webp"
         alt="Wooden Cabinet Texture"
         fill
-        unoptimized
+        sizes="(max-width: 640px) 100vw, 640px"
         className="object-cover pointer-events-none rounded-[14px] opacity-30"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/2 via-transparent to-black/5 pointer-events-none rounded-[14px]" />
@@ -59,6 +59,7 @@ export function RecordPlayer({
           alt="Left Speaker Grille"
           fill
           unoptimized
+          sizes="90px"
           className="object-contain"
         />
       </div>
@@ -69,6 +70,7 @@ export function RecordPlayer({
           alt="Right Speaker Grille"
           fill
           unoptimized
+          sizes="90px"
           className="object-contain"
         />
       </div>
@@ -103,7 +105,7 @@ export function RecordPlayer({
             src="/record.webp"
             alt="Record"
             fill
-            unoptimized
+            sizes="(max-width: 640px) 36vw, 220px"
             className="object-contain pointer-events-none"
           />
           <div className="relative w-[36%] h-[36%] rounded-full overflow-hidden border border-slate-900/40 shadow-inner flex items-center justify-center bg-transparent">
@@ -112,7 +114,7 @@ export function RecordPlayer({
                 src={track.albumArt}
                 alt={track.title || "Album Art"}
                 fill
-                unoptimized
+                sizes="(max-width: 640px) 18vw, 110px"
                 onLoad={() => setArtLoaded(true)}
                 onError={() => setArtLoaded(false)}
                 className={`object-cover transition-opacity duration-300 ${
@@ -135,6 +137,7 @@ export function RecordPlayer({
           alt="Record Player Cord"
           fill
           unoptimized
+          sizes="160px"
           className="object-contain pointer-events-none drop-shadow-md"
         />
       </motion.div>

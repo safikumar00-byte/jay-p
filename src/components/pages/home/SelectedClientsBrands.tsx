@@ -4,7 +4,6 @@ import React from "react";
 import Image from "next/image";
 import { SectionTitle } from "@/components/shared";
 import { getHomeContent } from "@/lib/content";
-import { ClientReviews } from "./ClientReviews";
 
 const businessesContent = getHomeContent().businesses;
 const MARQUEE_LOGOS = [
@@ -13,9 +12,9 @@ const MARQUEE_LOGOS = [
   ...businessesContent.logos,
 ];
 
-export function Businesses() {
+export function SelectedClientsBrands() {
   return (
-    <section id="businesses" className="portfolio-section">
+    <section id="clients-brands" className="portfolio-section" aria-label="Selected Clients / Brands">
       <SectionTitle
         title={businessesContent.title}
         subtitle={businessesContent.subtitle}
@@ -48,7 +47,6 @@ export function Businesses() {
                 alt={logo.name}
                 width={160}
                 height={80}
-                unoptimized
                 className="max-h-10 sm:max-h-20 w-auto object-contain transition-opacity duration-300 opacity-85 hover:opacity-100"
               />
             </div>
@@ -56,7 +54,6 @@ export function Businesses() {
         </div>
       </div>
 
-      <ClientReviews />
     </section>
   );
 }

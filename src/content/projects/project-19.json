@@ -1,0 +1,100 @@
+{
+  "id": "project-19",
+  "slug": "lunex",
+  "title": "Lunex",
+  "description": "Luxury fashion brand identity for Lunex Wear, built around a geometric gold monogram, restrained burgundy palette, and coordinated logo, apparel, and stationery applications.",
+  "category": "Branding",
+  "tags": [
+    "Branding",
+    "Logo Design",
+    "Fashion"
+  ],
+  "tag": "Brand Identity",
+  "featured": true,
+  "order": 5,
+  "thumbnail": "/mine/brand-gallery/lunex/lunex-logo-primary-monogram-gold-01.png",
+  "coverImage": "/mine/brand-gallery/lunex/lunex-logo-primary-monogram-gold-01.png",
+  "images": [
+    "/mine/brand-gallery/lunex/lunex-logo-primary-monogram-gold-01.png",
+    "/mine/brand-gallery/lunex/lunex-logo-crest-transparent-01.png",
+    "/mine/brand-gallery/lunex/lunex-logo-symbol-app-icon-01.png",
+    "/mine/brand-gallery/lunex/lunex-logo-symbol-monochrome-black-01.png",
+    "/mine/brand-gallery/lunex/lunex-logo-symbol-monochrome-white-01.png",
+    "/mine/brand-gallery/lunex/lunex-logo-symbol-vector-01.svg",
+    "/mine/brand-gallery/lunex/lunex-mockup-apparel-price-hangtag-01.jpg",
+    "/mine/brand-gallery/lunex/lunex-mockup-stationery-thank-you-card-01.jpg"
+  ],
+  "role": "Brand Designer",
+  "client": "Lunex Wear",
+  "year": "",
+  "challenge_title": "Creating a refined identity for a premium fashion label.",
+  "challenge": "Lunex Wear needed a distinctive monogram and coordinated brand system that could remain clear across digital icons, apparel labels, stationery, and monochrome applications.",
+  "technologies": [
+    "Logo Design",
+    "Brand Identity",
+    "Illustrator",
+    "Fashion Branding"
+  ],
+  "links": {
+    "live": null,
+    "github": null
+  },
+  "link": null,
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Lunex",
+      "content": "Luxury fashion brand identity for Lunex Wear, built around a geometric gold monogram, restrained burgundy palette, and coordinated logo, apparel, and stationery applications."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Creating a refined identity for a premium fashion label.",
+      "content": "The identity extends the core monogram across primary, crest, app-icon, monochrome, and vector treatments, with apparel and stationery mockups showing how the system performs in real-world use."
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "heading": "Logo & Brand Applications",
+      "images": [
+        {
+          "src": "/mine/brand-gallery/lunex/lunex-logo-primary-monogram-gold-01.png",
+          "alt": "Lunex primary gold monogram and wordmark"
+        },
+        {
+          "src": "/mine/brand-gallery/lunex/lunex-logo-crest-transparent-01.png",
+          "alt": "Lunex transparent crest"
+        },
+        {
+          "src": "/mine/brand-gallery/lunex/lunex-logo-symbol-app-icon-01.png",
+          "alt": "Lunex app icon"
+        },
+        {
+          "src": "/mine/brand-gallery/lunex/lunex-logo-symbol-monochrome-black-01.png",
+          "alt": "Lunex monochrome black symbol"
+        },
+        {
+          "src": "/mine/brand-gallery/lunex/lunex-logo-symbol-monochrome-white-01.png",
+          "alt": "Lunex monochrome white symbol"
+        },
+        {
+          "src": "/mine/brand-gallery/lunex/lunex-logo-symbol-vector-01.svg",
+          "alt": "Lunex vector symbol"
+        },
+        {
+          "src": "/mine/brand-gallery/lunex/lunex-mockup-apparel-price-hangtag-01.jpg",
+          "alt": "Lunex apparel price hangtag"
+        },
+        {
+          "src": "/mine/brand-gallery/lunex/lunex-mockup-stationery-thank-you-card-01.jpg",
+          "alt": "Lunex stationery thank-you card"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "title": "Lunex — Brand Identity | V Sunil Kumar Reddy",
+    "description": "Luxury fashion brand identity, geometric monogram, and coordinated apparel and stationery applications for Lunex Wear."
+  }
+}
