@@ -2,11 +2,11 @@
   "hero": {
     "bannerImage": "/work-with-me-hero.png",
     "bannerAlt": "Pixel Art Cloud Landscape Banner",
-    "line1": "I'm V Sunil Kumar Reddy",
-    "selectableWord1": "UI/UX",
-    "middleWord": "&",
-    "selectableWord2": "Graphic Designer",
-    "description": "Multidisciplinary designer and developer with 3+ years of experience across brand identity, UI/UX product systems, interactive campaigns, and React/Next.js & React Native development.",
+    "line1": "Hello! This is Sunil Kumar V",
+    "selectableWord1": "Designer",
+    "middleWord": "&&",
+    "selectableWord2": "Developer",
+    "description": "I'm a multidisciplinary designer and developer with 3+ years of experience across brand identity, UI/UX product systems, interactive campaigns, and React/Next.js & React Native development.",
     "primaryCta": {
       "label": "Start a project",
       "href": "/start-project",

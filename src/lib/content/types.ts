@@ -92,6 +92,11 @@ export interface FooterContent {
     proceedHintKey: string;
     proceedHintSuffix: string;
     bookCallLabel: string;
+    knowledgeBase: Array<{
+      id: string;
+      aliases: string[];
+      response: string;
+    }>;
     faqResponses: {
       easterEggs: string;
       techStack: string;

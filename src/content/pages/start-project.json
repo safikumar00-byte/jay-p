@@ -77,8 +77,8 @@
   },
   "confirmation": {
     "heading": "Project Brief Prepared!",
-    "notice": "Automated form submission is disabled in this frontend build — send your brief directly to vsunilkumarvzg@gmail.com via your email app below.",
-    "emailButtonLabel": "Send to vsunilkumarvzg@gmail.com",
+    "notice": "Oops — the bridge is under construction! But don't worry, you can still send your brief straight through the mail by clicking the link below.",
+    "emailButtonLabel": "Send my brief via email",
     "callButtonLabel": "Open Email Client",
     "homeButtonLabel": "Back to Portfolio"
   },
