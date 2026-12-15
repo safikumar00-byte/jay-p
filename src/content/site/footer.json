@@ -73,7 +73,7 @@
           "open to work",
           "current role"
         ],
-        "response": "Sunil is currently employed as a Graphic Designer at TekWissen Software Pvt. Ltd. and can be contacted about suitable freelance, collaboration, or project opportunities. His listed project scope includes UI/UX and product design, brand identity and guidelines, web and mobile development, campaign and social design, and presentation systems. Use /start-project for a project brief or email vsunilkumarvzg@gmail.com."
+        "response": "Sunil is currently employed as a Graphic Designer at TekWissen Software Pvt. Ltd. and can be contacted about suitable freelance, collaboration, or project opportunities. His listed project scope includes UI/UX and product design, brand identity and guidelines, web and mobile development, campaign and social design, and presentation systems. Use the [project enquiry form](/start-project) for a project brief or email vsunilkumarvzg@gmail.com."
       },
       {
         "id": "react",
@@ -216,7 +216,7 @@
           "wireframes",
           "user flows"
         ],
-        "response": "Figma is a primary design tool for Sunil. The published case studies are CredBuddha (/projects/credbuddha), TurboPaisa (/projects/turbopaisa), Core Volt Matrix HRMS (/projects/cvm-hrm), and the School Management System (/projects/school-management-system). His work covers mobile and enterprise flows, reusable components, design systems, wireframes, state designs, and interactive prototypes where links are available."
+        "response": "Figma is a primary design tool for Sunil. The published case studies are [CredBuddha](/projects/credbuddha), [TurboPaisa](/projects/turbopaisa), [Core Volt Matrix HRMS](/projects/cvm-hrm), and the [School Management System](/projects/school-management-system). His work covers mobile and enterprise flows, reusable components, design systems, wireframes, state designs, and interactive prototypes where links are available."
       },
       {
         "id": "credbuddha",
@@ -228,7 +228,7 @@
           "personal loan app",
           "fintech loan"
         ],
-        "response": "CredBuddha is a mobile lending and fintech experience designed at Intexm Media from June 2023 to April 2025. Sunil's role was UI/UX Designer. The 17-screen, 8-flow case study covers welcome and OTP onboarding, profile registration, loan discovery, offer comparison, KYC and personal details, review status, approved/declined outcomes, account editing, and referral rewards. Explore /projects/credbuddha or open the interactive Figma prototype: https://www.figma.com/proto/L03mwtiwKeLRPx8Ti7SF02/Credbuddha-v-2--Copy-?node-id=4800-2214&starting-point-node-id=3209%3A1361"
+        "response": "CredBuddha is a mobile lending and fintech experience designed at Intexm Media from June 2023 to April 2025. Sunil's role was UI/UX Designer. The 17-screen, 8-flow case study covers welcome and OTP onboarding, profile registration, loan discovery, offer comparison, KYC and personal details, review status, approved/declined outcomes, account editing, and referral rewards. Explore the [CredBuddha case study](/projects/credbuddha) or open the [interactive Figma prototype](https://www.figma.com/proto/L03mwtiwKeLRPx8Ti7SF02/Credbuddha-v-2--Copy-?node-id=4800-2214&starting-point-node-id=3209%3A1361)."
       },
       {
         "id": "turbopaisa",
@@ -241,7 +241,7 @@
           "spin wheel app",
           "wallet app"
         ],
-        "response": "TurboPaisa is a gamified fintech and rewards mobile UI designed at Intexm Media from June 2023 to April 2025. Sunil's role was UI/UX Designer. The 18-screen, 12-flow case study includes multilingual onboarding, login and referral signup, challenges, scratch cards, spin-wheel rewards, wallet balances, transaction history, WhatsApp referral sharing, and withdrawal processing. Explore /projects/turbopaisa or open the interactive prototype: https://www.figma.com/proto/HvtFw171Xxz7oVaqDQHIGC/TurboPaisa-Mobile-App--Copy-?node-id=6184-22012"
+        "response": "TurboPaisa is a gamified fintech and rewards mobile UI designed at Intexm Media from June 2023 to April 2025. Sunil's role was UI/UX Designer. The 18-screen, 12-flow case study includes multilingual onboarding, login and referral signup, challenges, scratch cards, spin-wheel rewards, wallet balances, transaction history, WhatsApp referral sharing, and withdrawal processing. Explore the [TurboPaisa case study](/projects/turbopaisa) or open the [interactive prototype](https://www.figma.com/proto/HvtFw171Xxz7oVaqDQHIGC/TurboPaisa-Mobile-App--Copy-?node-id=6184-22012)."
       },
       {
         "id": "cvm-hrms",
@@ -257,7 +257,7 @@
           "leave management",
           "asset management"
         ],
-        "response": "Core Volt Matrix (CVM HRMS) is an enterprise HR platform designed and built by Sunil from May to October 2025. He served as UI/UX Designer and Frontend Developer, using Figma, React.js, and Tailwind CSS. The 28-asset case study covers dashboards, broadcasts, employee onboarding cohorts, attendance, timesheets, leave approvals, profiles, and IT asset lifecycle management. Explore /projects/cvm-hrm, the prototype, or the live app: https://hrm-1-omega.vercel.app/v1/home."
+        "response": "Core Volt Matrix (CVM HRMS) is an enterprise HR platform designed and built by Sunil from May to October 2025. He served as UI/UX Designer and Frontend Developer, using Figma, React.js, and Tailwind CSS. The 28-asset case study covers dashboards, broadcasts, employee onboarding cohorts, attendance, timesheets, leave approvals, profiles, and IT asset lifecycle management. Explore the [CVM HRMS case study](/projects/cvm-hrm), [interactive prototype](https://www.figma.com/proto/QHz9fHEgbZqwUJKJR6N8ab/CVM-HRM?node-id=39-10478), or [live application](https://hrm-1-omega.vercel.app/v1/home)."
       },
       {
         "id": "school-management",
@@ -271,7 +271,7 @@
           "school fees",
           "school payroll"
         ],
-        "response": "The School Management System case study contains 64 mobile interface screens across seven modules. Sunil built the interface screens to connect with the client's existing database. The screens cover role-based access, dashboards, timetables, attendance, examinations, fee ledgers, payroll, inventory, tasks, messaging, canteen, hostel, transport, sports, and support. The repository does not provide a production app link or Figma/prototype link. Explore /projects/school-management-system."
+        "response": "The School Management System case study contains 64 mobile interface screens across seven modules. Sunil built the interface screens to connect with the client's existing database. The screens cover role-based access, dashboards, timetables, attendance, examinations, fee ledgers, payroll, inventory, tasks, messaging, canteen, hostel, transport, sports, and support. The repository does not provide a production app link or Figma/prototype link. Explore the [School Management System case study](/projects/school-management-system)."
       },
       {
         "id": "forex-signals",
@@ -283,7 +283,7 @@
           "market signals",
           "expo app"
         ],
-        "response": "Forex Sigma Signals is a live mobile application exposed through Expo. The portfolio records it as a mobile app and presents screens for home, settings, loading/skeleton states, and trade history. The repository does not document the complete feature architecture, backend, or Sunil's exact implementation scope beyond the live build. Open it at https://forex-sigma-signals.expo.app/."
+        "response": "Forex Sigma Signals is a live mobile application exposed through Expo. The portfolio records it as a mobile app and presents screens for home, settings, loading/skeleton states, and trade history. The repository does not document the complete feature architecture, backend, or Sunil's exact implementation scope beyond the live build. [Open the Expo application](https://forex-sigma-signals.expo.app/)."
       },
       {
         "id": "visionicx",
@@ -340,7 +340,7 @@
           "events branding",
           "celebration branding"
         ],
-        "response": "Party Perfkt is a verified events-and-celebration branding project presented as a link-only Behance archive. The available portfolio record confirms brand identity and promotional visual presentation but does not document a detailed deliverable inventory. View https://www.behance.net/gallery/198877865/Party-Perfkt."
+        "response": "Party Perfkt is a verified events-and-celebration branding project presented as a link-only Behance archive. The available portfolio record confirms brand identity and promotional visual presentation but does not document a detailed deliverable inventory. View the [Party Perfkt Behance project](https://www.behance.net/gallery/198877865/Party-Perfkt)."
       },
       {
         "id": "bug-blooms",
@@ -350,7 +350,7 @@
           "eco friendly brand",
           "agriculture brand"
         ],
-        "response": "Bug Blooms is an eco-friendly farming identity built around a dual-leaf organic monogram, teal-and-mint palette, typography guidance, moodboards, highway signage, and social media templates. Sunil's role was Brand & Visual Designer. Explore /projects/bug-blooms or Behance: https://www.behance.net/gallery/235525017/Bug-Blooms."
+        "response": "Bug Blooms is an eco-friendly farming identity built around a dual-leaf organic monogram, teal-and-mint palette, typography guidance, moodboards, highway signage, and social media templates. Sunil's role was Brand & Visual Designer. Explore the [Bug Blooms project](/projects/bug-blooms) or [Behance case study](https://www.behance.net/gallery/235525017/Bug-Blooms)."
       },
       {
         "id": "volt-matrix",
@@ -360,7 +360,7 @@
           "lightning logo",
           "security badge brand"
         ],
-        "response": "Volt Matrix is a high-contrast brand identity and visual guideline system featuring a circular lightning monogram, brand grid tokens, lanyard badges, office signage, business cards, and corporate stationery. Sunil's role was Brand Designer. Explore /projects/volt-matrix or Behance: https://www.behance.net/gallery/235525379/Volt-Matrix."
+        "response": "Volt Matrix is a high-contrast brand identity and visual guideline system featuring a circular lightning monogram, brand grid tokens, lanyard badges, office signage, business cards, and corporate stationery. Sunil's role was Brand Designer. Explore the [Volt Matrix project](/projects/volt-matrix) or [Behance case study](https://www.behance.net/gallery/235525379/Volt-Matrix)."
       },
       {
         "id": "urban-sprouts",
@@ -371,7 +371,7 @@
           "leaf logo",
           "brand manual"
         ],
-        "response": "Urban Sprouts is a complete botanical identity and 9-page brand guidelines system. It includes a custom U-leaf emblem, Harper Bold and Product Sans typography, defined color rules, a seamless leaf pattern, circular badge lockups, packaging, and stationery. Sunil's role was Brand Designer. The internal route redirects to Behance: https://www.behance.net/gallery/217229665/Urban-Sprouts."
+        "response": "Urban Sprouts is a complete botanical identity and 9-page brand guidelines system. It includes a custom U-leaf emblem, Harper Bold and Product Sans typography, defined color rules, a seamless leaf pattern, circular badge lockups, packaging, and stationery. Sunil's role was Brand Designer. View the [Urban Sprouts Behance case study](https://www.behance.net/gallery/217229665/Urban-Sprouts)."
       },
       {
         "id": "siddarth-forex",
@@ -382,7 +382,7 @@
           "trading logo",
           "finance identity"
         ],
-        "response": "Siddarth Forex is a metallic SFX monogram and digital brand identity for currency, commodities, and live-trading communication. The documented scope includes a bull-horn-inspired crest, horizontal lockups, dark-background treatments, and social avatars. Sunil's role was Brand Designer. Explore /projects/siddarth-forex or Behance: https://www.behance.net/gallery/237501437/Siddarth-Forex."
+        "response": "Siddarth Forex is a metallic SFX monogram and digital brand identity for currency, commodities, and live-trading communication. The documented scope includes a bull-horn-inspired crest, horizontal lockups, dark-background treatments, and social avatars. Sunil's role was Brand Designer. Explore the [Siddarth Forex project](/projects/siddarth-forex) or [Behance case study](https://www.behance.net/gallery/237501437/Siddarth-Forex)."
       },
       {
         "id": "lunex",
@@ -393,7 +393,7 @@
           "luxury fashion identity",
           "gold monogram"
         ],
-        "response": "Lunex is a luxury fashion identity for Lunex Wear, built around a geometric gold monogram, restrained burgundy palette, and coordinated logo, apparel labels, stationery, digital icons, and monochrome applications. Sunil's role was Brand Designer. Explore /projects/lunex."
+        "response": "Lunex is a luxury fashion identity for Lunex Wear, built around a geometric gold monogram, restrained burgundy palette, and coordinated logo, apparel labels, stationery, digital icons, and monochrome applications. Sunil's role was Brand Designer. Explore the [Lunex project](/projects/lunex)."
       },
       {
         "id": "moon-safe",
@@ -404,7 +404,7 @@
           "healthcare branding",
           "medical brand"
         ],
-        "response": "Moon Safe Diagnostics is a healthcare identity built around an orbital lens mark and structured blue-and-navy palette. The documented scope includes clinical stationery, facility signage, staff identification, medical equipment, and large-format applications. Sunil's role was Brand Designer. Explore /projects/moon-safe or Behance: https://www.behance.net/gallery/204659263/Moon-Light-Diagnostic-center-%28COPY%29."
+        "response": "Moon Safe Diagnostics is a healthcare identity built around an orbital lens mark and structured blue-and-navy palette. The documented scope includes clinical stationery, facility signage, staff identification, medical equipment, and large-format applications. Sunil's role was Brand Designer. Explore the [Moon Safe project](/projects/moon-safe) or [Behance case study](https://www.behance.net/gallery/204659263/Moon-Light-Diagnostic-center-%28COPY%29)."
       },
       {
         "id": "graphic-design",
@@ -454,7 +454,7 @@
           "what have you built",
           "project list"
         ],
-        "response": "The published portfolio includes four Figma case studies—CredBuddha, TurboPaisa, Core Volt Matrix HRMS, and the School Management System—plus six published brand projects: Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, and Moon Safe Diagnostics. It also contains a live Forex Sigma Signals Expo build, 16 interactive HTML experiences, graphic-design collections, and archived project records. Start at /projects."
+        "response": "The published portfolio includes four Figma case studies—[CredBuddha](/projects/credbuddha), [TurboPaisa](/projects/turbopaisa), [Core Volt Matrix HRMS](/projects/cvm-hrm), and the [School Management System](/projects/school-management-system)—plus six published brand projects: [Bug Blooms](/projects/bug-blooms), [Volt Matrix](/projects/volt-matrix), [Urban Sprouts](/projects/urban-sprouts), [Siddarth Forex](/projects/siddarth-forex), [Lunex](/projects/lunex), and [Moon Safe Diagnostics](/projects/moon-safe). It also contains a live Forex Sigma Signals Expo build, 16 interactive HTML experiences, graphic-design collections, and archived project records. Start at the [projects page](/projects)."
       },
       {
         "id": "interactive-experiences",
@@ -489,7 +489,7 @@
           "baby ecommerce",
           "baby products website"
         ],
-        "response": "Mevasa is an archived e-commerce concept for modern baby products, with playful motion, soft visuals, optimized CSS, and lazy loading. The record lists a Frontend Engineer role and live URL https://mevasa.in, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route and should not be attributed to Sunil without source confirmation."
+        "response": "Mevasa is an archived e-commerce concept for modern baby products, with playful motion, soft visuals, optimized CSS, and lazy loading. The record lists a Frontend Engineer role and [live URL](https://mevasa.in), but its SEO metadata identifies Jay Singh Chauhan. It is not a published project route and should not be attributed to Sunil without source confirmation."
       },
       {
         "id": "greater-construction",
@@ -508,7 +508,7 @@
           "rag application",
           "ai document"
         ],
-        "response": "Think File is an archived RAG document-intelligence concept where users can ask questions of parsed documents. The record lists AI Engineer & Designer responsibilities and a live URL at https://think-file.vercel.app, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route and no implementation evidence is available to verify Sunil's contribution."
+        "response": "Think File is an archived RAG document-intelligence concept where users can ask questions of parsed documents. The record lists AI Engineer & Designer responsibilities and a [live demo](https://think-file.vercel.app), but its SEO metadata identifies Jay Singh Chauhan. It is not a published project route and no implementation evidence is available to verify Sunil's contribution."
       },
       {
         "id": "toastloshi",
@@ -625,7 +625,7 @@
           "reach sunil",
           "contact details"
         ],
-        "response": "You can email Sunil at vsunilkumarvzg@gmail.com, call or WhatsApp +91 8790549591, connect on LinkedIn at https://www.linkedin.com/in/sunilkumarvzg, or view his Behance profile at https://www.behance.net/8fc59bee. For a project brief, use /start-project."
+        "response": "You can email Sunil at vsunilkumarvzg@gmail.com, call or WhatsApp +91 8790549591, connect on [LinkedIn](https://www.linkedin.com/in/sunilkumarvzg), or view his [Behance profile](https://www.behance.net/8fc59bee). For a project brief, use the [project enquiry form](/start-project)."
       },
       {
         "id": "resume",
@@ -638,7 +638,7 @@
           "education",
           "certifications"
         ],
-        "response": "Sunil's resume is available at /resume and the downloadable PDF is /Sunil_Kumar_Reddy.pdf. It covers his profile, skills, employment history, selected projects, education, and certifications."
+        "response": "Sunil's [resume](/resume) and [downloadable PDF](/Sunil_Kumar_Reddy.pdf) cover his profile, skills, employment history, selected projects, education, and certifications."
       },
       {
         "id": "project-enquiry",
@@ -651,7 +651,7 @@
           "quote",
           "project discussion"
         ],
-        "response": "Use /start-project to prepare a brief for UI/UX and product design, brand identity and guidelines, web/mobile development, campaign/social design, or presentation systems. The current form prepares a brief locally and hands it off by email; automated submission is disabled. You can also email vsunilkumarvzg@gmail.com directly."
+        "response": "Use the [project enquiry form](/start-project) to prepare a brief for UI/UX and product design, brand identity and guidelines, web/mobile development, campaign/social design, or presentation systems. The current form prepares a brief locally and hands it off by email; automated submission is disabled. You can also email vsunilkumarvzg@gmail.com directly."
       },
       {
         "id": "easter-eggs",
@@ -673,10 +673,10 @@
       "graphicDesign": "The graphic design portfolio includes campaign visuals, social media systems, brand collateral, presentation design, and high-impact digital assets created with Adobe Creative Cloud, Figma, Canva, and Microsoft Office. Featured identity work includes Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, and Moon Safe Diagnostics.",
       "process": "Sunil's design process moves from discovery and content mapping to user flows, wireframes, visual direction, reusable component systems, and interactive prototypes. For brand work, it expands into strategy, logo exploration, typography and colour systems, guidelines, and practical collateral testing.",
       "projects": "Selected work includes Figma case studies such as CredBuddha, TurboPaisa, and Core Volt Matrix HRMS, plus brand identities for Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, and Moon Safe Diagnostics. Explore the full collection on /projects.",
-      "availability": "Currently Graphic Designer at TekWissen Software Pvt. Ltd. (Dec 2025 – Present), following 3+ years across UI/UX design and frontend engineering (including Intexm Media). Reach out at vsunilkumarvzg@gmail.com or visit /start-project.",
-      "contact": "You can email Sunil at vsunilkumarvzg@gmail.com, call +91 8790549591, view Behance (behance.net/8fc59bee) or LinkedIn (linkedin.com/in/sunilkumarvzg), or start a brief on /start-project.",
+      "availability": "Currently Graphic Designer at TekWissen Software Pvt. Ltd. (Dec 2025 – Present), following 3+ years across UI/UX design and frontend engineering (including Intexm Media). Reach out at vsunilkumarvzg@gmail.com or use the [project enquiry form](/start-project).",
+      "contact": "You can email Sunil at vsunilkumarvzg@gmail.com, call +91 8790549591, view his [Behance profile](https://www.behance.net/8fc59bee) or [LinkedIn](https://www.linkedin.com/in/sunilkumarvzg), or start a [project brief](/start-project).",
       "imageFallback": "Image attached locally! Note: automated AI image analysis is disabled in this frontend-only portfolio. You can still email your attachment directly to vsunilkumarvzg@gmail.com.",
-      "defaultFallback": "This interactive FAQ runs locally on verified portfolio data: explore branding & UI work on /projects, view credentials on /resume, send a brief on /start-project, or email vsunilkumarvzg@gmail.com."
+      "defaultFallback": "This interactive FAQ runs locally on verified portfolio data: explore [branding and UI work](/projects), view [credentials](/resume), send a [project brief](/start-project), or email vsunilkumarvzg@gmail.com."
     }
   },
   "columns": [

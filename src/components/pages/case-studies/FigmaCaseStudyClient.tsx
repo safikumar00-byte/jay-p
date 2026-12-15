@@ -94,7 +94,6 @@ export function FigmaCaseStudyClient({
           <section className="portfolio-section flex flex-col" aria-label={work.title}>
             <Breadcrumb
               items={[
-                { label: "Home", href: "/" },
                 { label: "Curated UI/UX", href: "/#curated-works" },
                 { label: work.title },
               ]}
