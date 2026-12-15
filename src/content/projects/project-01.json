@@ -1,79 +1,95 @@
 {
   "id": "project-01",
-  "slug": "aurora-modern-fashion-e-commerce",
-  "title": "Aurora - Modern Fashion E-commerce",
-  "description": "A modern women's fashion storefront designed around confident browsing, editorial product storytelling, and a refined shopping experience.",
-  "category": "Website",
+  "slug": "bug-blooms",
+  "title": "Bug Blooms",
+  "description": "Eco-friendly farming brand identity built around an organic monogram mark, earthy teal-and-mint visual palette, typography guidelines, outdoor signage, and campaign templates.",
+  "category": "Branding",
   "tags": [
-    "Website",
-    "Ecommerce",
-    "Fashion"
+    "Branding",
+    "Logo Design",
+    "Visual Identity"
   ],
-  "tag": null,
+  "tag": "Brand Identity",
   "featured": true,
   "order": 1,
-  "thumbnail": "/designs/Aurora/Dribbble%20shot%20HD%20-%201.png",
-  "coverImage": "/designs/Aurora/Dribbble%20shot%20HD%20-%201.png",
+  "thumbnail": "/mine/brand-gallery/bug-bloons/bug-bloons-application-vineyard-landscape-brand-lockup-01.jpg",
+  "coverImage": "/mine/brand-gallery/bug-bloons/bug-bloons-application-vineyard-landscape-brand-lockup-01.jpg",
   "images": [
-    "/designs/Aurora/Dribbble%20shot%20HD%20-%201.png",
-    "/designs/Aurora/Dribbble%20shot%20HD%20-%202.png",
-    "/designs/Aurora/hero.png",
-    "/designs/Aurora/fullpage.png"
+    "/mine/brand-gallery/bug-bloons/bug-bloons-application-vineyard-landscape-brand-lockup-01.jpg",
+    "/mine/brand-gallery/bug-bloons/bug-bloons-logo-horizontal-teal-dark-01.jpg",
+    "/mine/brand-gallery/bug-bloons/bug-bloons-logo-symbol-organic-monogram-light-01.jpg",
+    "/mine/brand-gallery/bug-bloons/bug-bloons-identity-moodboard-brand-imagery-01.jpg",
+    "/mine/brand-gallery/bug-bloons/bug-bloons-identity-color-palette-typography-01.jpg",
+    "/mine/brand-gallery/bug-bloons/bug-bloons-application-highway-billboard-mockup-01.jpg",
+    "/mine/brand-gallery/bug-bloons/bug-bloons-application-social-media-story-templates-01.jpg"
   ],
-  "role": "UI/UX Designer & Developer",
-  "client": "Aurora Fashion",
-  "year": "2026",
-  "challenge_title": "Creating a premium fashion storefront that feels editorial, effortless, and easy to shop.",
-  "challenge": "Aurora needed a modern women's fashion experience that balances visual storytelling with clear product discovery. The design focuses on confident typography, curated collections, responsive browsing, and a polished path from inspiration to checkout.",
+  "role": "Brand & Visual Designer",
+  "client": "Bug Blooms",
+  "year": "",
+  "challenge_title": "Crafting an approachable, nature-rooted agricultural brand identity.",
+  "challenge": "Bug Blooms needed a cohesive brand identity that pairs dual-leaf organic symbolism with structured typography and versatile real-world applications — spanning brand marks, moodboards, highway billboards, and social media storytelling.",
   "technologies": [
-    "Website",
-    "Ecommerce",
-    "Fashion"
+    "Brand Identity",
+    "Illustrator",
+    "Visual Systems",
+    "Campaign Collateral"
   ],
   "links": {
-    "live": null,
+    "live": "https://www.behance.net/gallery/235525017/Bug-Blooms",
     "github": null
   },
-  "link": null,
+  "link": "https://www.behance.net/gallery/235525017/Bug-Blooms",
   "sections": [
     {
       "id": "overview",
       "type": "text",
-      "heading": "Aurora - Modern Fashion E-commerce",
-      "content": "A modern women's fashion storefront designed around confident browsing, editorial product storytelling, and a refined shopping experience."
+      "heading": "Bug Blooms",
+      "content": "Eco-friendly farming brand identity built around an organic monogram mark, earthy teal-and-mint visual palette, typography guidelines, outdoor signage, and campaign templates."
     },
     {
       "id": "challenge",
       "type": "text",
-      "heading": "Creating a premium fashion storefront that feels editorial, effortless, and easy to shop.",
-      "content": "Aurora needed a modern women's fashion experience that balances visual storytelling with clear product discovery. The design focuses on confident typography, curated collections, responsive browsing, and a polished path from inspiration to checkout."
+      "heading": "Crafting an approachable, nature-rooted agricultural brand identity.",
+      "content": "Bug Blooms needed a cohesive brand identity that pairs dual-leaf organic symbolism with structured typography and versatile real-world applications — spanning brand marks, moodboards, highway billboards, and social media storytelling."
     },
     {
       "id": "gallery",
       "type": "gallery",
-      "heading": "Project Gallery",
+      "heading": "Brand Identity Gallery",
       "images": [
         {
-          "src": "/designs/Aurora/Dribbble%20shot%20HD%20-%201.png",
-          "alt": "Aurora - Modern Fashion E-commerce Screen 1"
+          "src": "/mine/brand-gallery/bug-bloons/bug-bloons-application-vineyard-landscape-brand-lockup-01.jpg",
+          "alt": "Bug Blooms Vineyard Landscape Brand Lockup"
         },
         {
-          "src": "/designs/Aurora/Dribbble%20shot%20HD%20-%202.png",
-          "alt": "Aurora - Modern Fashion E-commerce Screen 2"
+          "src": "/mine/brand-gallery/bug-bloons/bug-bloons-logo-horizontal-teal-dark-01.jpg",
+          "alt": "Bug Blooms Horizontal Wordmark on Deep Teal"
         },
         {
-          "src": "/designs/Aurora/hero.png",
-          "alt": "Aurora - Modern Fashion E-commerce Screen 3"
+          "src": "/mine/brand-gallery/bug-bloons/bug-bloons-logo-symbol-organic-monogram-light-01.jpg",
+          "alt": "Bug Blooms Organic Monogram Symbol"
         },
         {
-          "src": "/designs/Aurora/fullpage.png",
-          "alt": "Aurora - Modern Fashion E-commerce Screen 4"
+          "src": "/mine/brand-gallery/bug-bloons/bug-bloons-identity-moodboard-brand-imagery-01.jpg",
+          "alt": "Bug Blooms Brand Moodboard"
+        },
+        {
+          "src": "/mine/brand-gallery/bug-bloons/bug-bloons-identity-color-palette-typography-01.jpg",
+          "alt": "Bug Blooms Color Palette & Typography"
+        },
+        {
+          "src": "/mine/brand-gallery/bug-bloons/bug-bloons-application-highway-billboard-mockup-01.jpg",
+          "alt": "Bug Blooms Highway Billboard Application"
+        },
+        {
+          "src": "/mine/brand-gallery/bug-bloons/bug-bloons-application-social-media-story-templates-01.jpg",
+          "alt": "Bug Blooms Social Media Story Templates"
         }
       ]
     }
   ],
   "seo": {
-    "title": "Aurora - Modern Fashion E-commerce | Jay Singh Chauhan",
-    "description": "A modern women's fashion storefront designed around confident browsing, editorial product storytelling, and a refined shopping experience."
+    "title": "Bug Blooms — Brand Identity | V Sunil Kumar Reddy",
+    "description": "Eco-friendly farming brand identity, monogram construction, typography, and real-world brand applications designed by V Sunil Kumar Reddy."
   }
 }

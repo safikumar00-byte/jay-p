@@ -8,7 +8,8 @@ interface NoteDetailPageProps {
 }
 
 export async function generateStaticParams() {
-  return getAllNotes().map((note) => ({ slug: note.slug }));
+  const notes = getAllNotes();
+  return notes.length > 0 ? notes.map((note) => ({ slug: note.slug })) : [{ slug: "empty" }];
 }
 
 export async function generateMetadata({
@@ -17,7 +18,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const note = getNoteBySlug(slug);
   if (!note) {
-    return { title: "Note Not Found | Jay Singh Chauhan" };
+    return { title: "Note Not Found | V Sunil Kumar Reddy" };
   }
   return {
     title: note.seo.title,

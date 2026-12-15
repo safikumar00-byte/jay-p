@@ -4,10 +4,7 @@ import React from "react";
 import { AppBar, AvailabilityBar, Footer } from "@/components/shared";
 import { WorkWithMeHero } from "./WorkWithMeHero";
 import { SelectedProjects } from "./SelectedProjects";
-import { Approach } from "./Approach";
-import { WorkWithMeReviews } from "./WorkWithMeReviews";
 import { WorkWithMeMosaic } from "./WorkWithMeMosaic";
-import { WorkWithMePricing } from "./WorkWithMePricing";
 
 export function WorkWithMeClient() {
   return (
@@ -19,10 +16,7 @@ export function WorkWithMeClient() {
         <main className="main-grid flex flex-col gap-[50px]">
           <WorkWithMeHero />
           <SelectedProjects />
-          <Approach />
-          <WorkWithMeReviews />
           <WorkWithMeMosaic />
-          <WorkWithMePricing />
         </main>
         <Footer />
       </div>

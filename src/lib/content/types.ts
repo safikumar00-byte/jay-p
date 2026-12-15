@@ -6,15 +6,16 @@ export interface SocialLinkEntry {
 }
 
 export type SocialLinkKey =
-  | "fiverr"
   | "linkedin"
+  | "behance"
+  | "fiverr"
   | "instagram"
   | "dribbble"
   | "discord"
   | "twitter"
   | "github";
 
-export type SocialLinksMap = Record<SocialLinkKey, SocialLinkEntry>;
+export type SocialLinksMap = Partial<Record<SocialLinkKey, SocialLinkEntry>>;
 
 export interface SiteConfig {
   ownerName: string;
@@ -120,7 +121,7 @@ export interface ExperienceTimelineItem {
   title: string;
   subtitle: string;
   description: string;
-  videoSrc: string;
+  videoSrc?: string | null;
   technologies: string[];
 }
 
@@ -171,6 +172,11 @@ export interface EducationContent {
     period: string | null;
     institution: string | null;
   }>;
+  certifications?: Array<{
+    title: string;
+    issuer: string;
+    date: string;
+  }>;
 }
 
 export interface ReviewEntry {
@@ -183,6 +189,8 @@ export interface ReviewEntry {
   rating: number;
   sector: string;
   location: string;
+  href?: string | null;
+  isLinkOnly?: boolean;
 }
 
 export interface TestimonialsContent {
@@ -316,11 +324,122 @@ export interface SnapshotPhotoItem {
   emoji: string;
   rot: string;
   offset: string;
+  brandKey: string;
   badge?: {
     text: string[];
     bgColor: string;
     textColor: string;
   };
+}
+
+export interface SnapshotBrandAsset {
+  src: string;
+  alt: string;
+  title: string;
+}
+
+export interface SnapshotBrandCollection {
+  brandKey: string;
+  brandName: string;
+  categoryLabel: string;
+  description: string;
+  images: SnapshotBrandAsset[];
+}
+
+export interface FigmaWorkScreenItem {
+  id: string;
+  title: string;
+  description: string;
+  src: string;
+  alt: string;
+  device: "phone" | "desktop";
+  category: string;
+}
+
+export interface FigmaWorkCategory {
+  id: string;
+  label: string;
+  description: string;
+  screens: FigmaWorkScreenItem[];
+}
+
+export interface FigmaUserFlowStep {
+  id: string;
+  step: string;
+  title: string;
+  description: string;
+  categoryId: string;
+  screenCount: number;
+}
+
+export interface FigmaStateFlowGroup {
+  id: string;
+  title: string;
+  description: string;
+  states: Array<{
+    label: string;
+    caption: string;
+    src: string;
+    alt: string;
+    device: "phone" | "desktop";
+  }>;
+}
+
+export interface FigmaWorkContent {
+  id: string;
+  slug: string;
+  title: string;
+  subtitle: string;
+  badgeLabel: string;
+  periodLabel: string;
+  screenCountLabel: string;
+  shortDescription: string;
+  overview: string;
+  role: string;
+  timeline: string;
+  platformLabel: string;
+  deviceType: "phone" | "desktop";
+  sourceLinks: {
+    figma: string | null;
+    behance: string | null;
+    liveApp?: string | null;
+    liveAppLabel?: string | null;
+    prototype?: string | null;
+    prototypeLabel?: string | null;
+    figmaEmbed?: string | null;
+  };
+  thumbnail: string;
+  previewScreens: string[];
+  tools: string[];
+  focusAreas: string[];
+  highlights: string[];
+  userFlows: FigmaUserFlowStep[];
+  stateFlows: FigmaStateFlowGroup[];
+  screenCategories: FigmaWorkCategory[];
+  interactiveScreens: FigmaWorkScreenItem[];
+  missingAssetsNote: string | null;
+  missingMobileNotice: string | null;
+  seo: RouteSeoEntry;
+}
+
+export interface ExternalMobileAppWork {
+  id: string;
+  title: string;
+  subtitle: string;
+  badgeLabel: string;
+  categoryLabel: string;
+  description: string;
+  liveUrl: string;
+  actionLabel: string;
+  thumbnail: string | null;
+}
+
+export interface FigmaWorksSectionContent {
+  sectionTitle: string;
+  sectionSubtitle: string;
+  exploreLabel: string;
+  works: FigmaWorkContent[];
+  externalApps?: ExternalMobileAppWork[];
 }
 
 export interface PortfolioVersionItem {
@@ -399,7 +518,13 @@ export interface HomePageContent {
   snapshots: {
     title: string;
     subtitle: string;
+    description?: string;
+    wallBadgeTop: string;
+    wallBadgeBottomTop: string;
+    wallBadgeBottomBottom: string;
+    captionHint: string;
     photos: SnapshotPhotoItem[];
+    brandCollections: Record<string, SnapshotBrandCollection>;
   };
   previousPortfolios: {
     title: string;

@@ -8,10 +8,12 @@ import { getAboutContent, getSiteConfig } from "@/lib/content";
 const aboutContent = getAboutContent().hero;
 const siteConfig = getSiteConfig();
 
-const BIRTH_TIMESTAMP = new Date(siteConfig.birthDate).getTime();
+const HAS_BIRTH_DATE = Boolean(siteConfig.birthDate);
+const BIRTH_TIMESTAMP = HAS_BIRTH_DATE ? new Date(siteConfig.birthDate).getTime() : 0;
 const MS_PER_YEAR = 31556952000;
 
 function computeExactAge(): string {
+  if (!HAS_BIRTH_DATE || Number.isNaN(BIRTH_TIMESTAMP)) return "";
   return ((Date.now() - BIRTH_TIMESTAMP) / MS_PER_YEAR).toFixed(8);
 }
 
@@ -19,6 +21,7 @@ export function AboutHero() {
   const [age, setAge] = useState<string>(aboutContent.fallbackAge);
 
   useEffect(() => {
+    if (!HAS_BIRTH_DATE) return;
     const initialTimer = setTimeout(() => {
       setAge(computeExactAge());
     }, 0);
@@ -35,7 +38,7 @@ export function AboutHero() {
     <section
       id="about"
       className="portfolio-section"
-      aria-label="About Jay Singh Chauhan"
+      aria-label={`About ${siteConfig.ownerName}`}
     >
       <motion.div
         initial={{ opacity: 0, y: 15 }}
@@ -63,9 +66,13 @@ export function AboutHero() {
         title={aboutContent.title}
         subtitle={aboutContent.subtitle}
         rightContent={
-          <span suppressHydrationWarning className="font-archivo tabular-nums">
-            {age} y.o
-          </span>
+          age ? (
+            <span suppressHydrationWarning className="font-archivo tabular-nums">
+              {age} y.o
+            </span>
+          ) : (
+            siteConfig.locationShort
+          )
         }
       />
 

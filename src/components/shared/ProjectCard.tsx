@@ -3,10 +3,9 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useMotionValue, useSpring } from "framer-motion";
-import { FiArrowUpRight, FiEye } from "react-icons/fi";
+import { motion } from "framer-motion";
+import { FiArrowUpRight } from "react-icons/fi";
 import type { ProjectSummary } from "@/lib/site-data";
-import { Button } from "./Button";
 
 function NoiseOverlay() {
   return (
@@ -44,11 +43,6 @@ export function ProjectCard({
   index?: number;
 }) {
   const [hovered, setHovered] = useState(false);
-  const cursorX = useMotionValue(-100);
-  const cursorY = useMotionValue(-100);
-  const springConfig = { damping: 24, stiffness: 300, mass: 0.5 };
-  const smoothX = useSpring(cursorX, springConfig);
-  const smoothY = useSpring(cursorY, springConfig);
 
   const slug = project.slug;
   const imageSrc =
@@ -56,25 +50,16 @@ export function ProjectCard({
       ? project.images[0]
       : "/exp-1.webp";
 
-  const updateCursor = (e: React.MouseEvent<HTMLDivElement>) => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    cursorX.set(e.clientX - rect.left);
-    cursorY.set(e.clientY - rect.top);
-  };
-
   return (
     <div className="group flex flex-col gap-4">
       <Link
         href={`/projects/${slug}`}
+        data-eye-cursor="true"
         className="w-full rounded-3xl border border-border bg-[var(--background)] p-2 transition-colors duration-300 block cursor-pointer"
       >
         <div
           className="relative w-full aspect-[16/11] rounded-2xl border border-border/60 bg-tinted pt-4 sm:pt-5 px-4 sm:px-5 pb-0 flex flex-col justify-end overflow-hidden transition-colors duration-500 ease-in-out"
-          onMouseEnter={(e) => {
-            setHovered(true);
-            updateCursor(e);
-          }}
-          onMouseMove={updateCursor}
+          onMouseEnter={() => setHovered(true)}
           onMouseLeave={() => setHovered(false)}
         >
           <Image
@@ -108,32 +93,6 @@ export function ProjectCard({
               sizes="(max-width: 768px) 100vw, 420px"
               className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.01]"
             />
-          </motion.div>
-
-          <motion.div
-            className="hidden sm:block absolute top-0 left-0 z-40 pointer-events-none"
-            style={{ x: smoothX, y: smoothY }}
-            initial={{ opacity: 0, scale: 0.5 }}
-            animate={{
-              opacity: hovered ? 1 : 0,
-              scale: hovered ? 1 : 0.5,
-            }}
-            transition={{
-              opacity: { duration: 0.15 },
-              scale: { type: "spring", stiffness: 350, damping: 22 },
-            }}
-          >
-            <div className="-translate-x-1/2 -translate-y-1/2">
-              <Button
-                variant="secondary"
-                aria-label={`View ${project.title}`}
-                tabIndex={-1}
-                className="!p-3.5 !rounded-full shadow-2xl backdrop-blur-md bg-white/95 text-title border border-border/60"
-              >
-                <FiEye className="w-5 h-5 text-title" aria-hidden="true" />
-                <span className="sr-only">View {project.title}</span>
-              </Button>
-            </div>
           </motion.div>
         </div>
       </Link>

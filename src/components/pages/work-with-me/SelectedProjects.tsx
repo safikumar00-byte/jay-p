@@ -167,6 +167,7 @@ export function SelectedProjects() {
                   {isCenter ? (
                     <Link
                       href={`/projects/${project.slug}`}
+                      data-eye-cursor="true"
                       className="w-full h-full block relative cursor-pointer no-underline"
                     >
                       <Image
@@ -225,7 +226,7 @@ export function SelectedProjects() {
                     </Link>
                   </h3>
                   <span className="font-archivo text-xs sm:text-sm text-body/60 select-none shrink-0">
-                    {activeProject.year || "2026"}
+                    {activeProject.year || activeProject.category}
                   </span>
                 </div>
                 <p className="font-archivo text-xs sm:text-sm text-body leading-relaxed mt-1.5 line-clamp-2 sm:line-clamp-3">

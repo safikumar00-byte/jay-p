@@ -66,7 +66,7 @@ export function ProjectDetailClient({
                     <FiArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </a>
                 ) : (
-                  project.year || "2024"
+                  project.year || project.category
                 )
               }
             />
@@ -110,15 +110,15 @@ export function ProjectDetailClient({
                     Client
                   </span>
                   <span className="font-medium text-title">
-                    {project.client || "Confidential"}
+                    {project.client || project.title}
                   </span>
                 </div>
                 <div className="flex flex-col gap-0.5">
                   <span className="text-body/60 text-[11px] uppercase tracking-wider font-medium">
-                    Year
+                    {project.year ? "Year" : "Category"}
                   </span>
                   <span className="font-medium text-title">
-                    {project.year || "2024"}
+                    {project.year || project.category}
                   </span>
                 </div>
               </div>

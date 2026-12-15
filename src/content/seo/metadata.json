@@ -1,46 +1,51 @@
 {
   "site": {
-    "title": "Jay Singh Chauhan — Software Engineer & Full Stack Developer",
-    "description": "Portfolio of Jay Singh Chauhan (Jay Singh) — Full-Stack Software Engineer and UI/UX Designer crafting beautiful websites and softwares that actually converts.",
-    "applicationName": "Jay Singh Chauhan Portfolio",
-    "authors": [{ "name": "Jay Singh Chauhan", "url": "https://jaysinghchauhan.com/" }],
-    "creator": "Jay Singh Chauhan",
-    "publisher": "Jay Singh Chauhan",
+    "title": "V Sunil Kumar Reddy — UI/UX Designer, Graphic Designer & Application Developer",
+    "description": "Portfolio of V Sunil Kumar Reddy — Multidisciplinary UI/UX Designer, Graphic Designer, and Application Developer with 3+ years of experience across branding, product design systems, React/Next.js, and React Native.",
+    "applicationName": "V Sunil Kumar Reddy Portfolio",
+    "authors": [
+      {
+        "name": "V Sunil Kumar Reddy",
+        "url": "https://www.linkedin.com/in/sunilkumarvzg"
+      }
+    ],
+    "creator": "V Sunil Kumar Reddy",
+    "publisher": "V Sunil Kumar Reddy",
     "manifest": "/manifest.webmanifest",
     "icons": {
       "icon": "/favicon.ico",
       "shortcut": "/favicon.ico",
-      "apple": "/me.webp"
+      "apple": "/avatar-default.svg"
     }
   },
   "routes": {
     "home": {
-      "title": "Jay Singh Chauhan — Software Engineer & Full Stack Developer",
-      "description": "Portfolio of Jay Singh Chauhan (Jay Singh) — Full-Stack Software Engineer and UI/UX Designer crafting beautiful websites and softwares that actually converts."
+      "title": "V Sunil Kumar Reddy — UI/UX Designer, Graphic Designer & Application Developer",
+      "description": "Portfolio of V Sunil Kumar Reddy — UI/UX design, brand identities, graphic design campaigns, and frontend/mobile application development."
     },
     "about": {
-      "title": "About Jay Singh Chauhan — Software Engineer & Full-Stack Developer | Jay Singh Chauhan",
-      "description": "Learn about Jay Singh Chauhan (Jay Singh), a full-stack software engineer and UI/UX designer with 5+ years of experience shipping production web applications, design systems, and WebGL interfaces."
+      "title": "About — V Sunil Kumar Reddy",
+      "description": "Background, approach, design tools, tech stack, and verified credentials of V Sunil Kumar Reddy."
     },
     "projects": {
-      "title": "Selected Projects & Case Studies — Jay Singh Chauhan | Software Engineer | Jay Singh Chauhan",
-      "description": "Explore production web applications, SaaS platforms, design systems, and WebGL experiments engineered by Jay Singh Chauhan (Jay Singh), full-stack software engineer."
+      "title": "Projects — V Sunil Kumar Reddy",
+      "description": "Selected brand identity systems and visual design work by V Sunil Kumar Reddy: Bug Blooms, Volt Matrix, Urban Sprouts, and Siddarth Forex."
     },
     "resume": {
-      "title": "Resume & Work History — Jay Singh Chauhan | Full-Stack Software Engineer | Jay Singh Chauhan",
-      "description": "Comprehensive professional background, CV, and technical skills of Jay Singh Chauhan (Jay Singh) — 5+ years experience building web applications, React, Next.js, Node.js, and design systems."
+      "title": "Resume — V Sunil Kumar Reddy",
+      "description": "Professional resume, verified employment history, featured projects, certifications, and skills of V Sunil Kumar Reddy."
     },
     "workWithMe": {
-      "title": "Work with Jay Singh Chauhan — Web Design & Full-Stack Development | Jay Singh Chauhan",
-      "description": "Work with Jay Singh Chauhan (Jay Singh), full-stack engineer and UI/UX designer. Web design that captures attention and drives conversions."
+      "title": "Work With Me — V Sunil Kumar Reddy",
+      "description": "Collaborate with V Sunil Kumar Reddy across UI/UX product design, branding systems, and responsive frontend development."
     },
     "notes": {
-      "title": "Technical Notes, Write-ups & Guides — Jay Singh Chauhan",
-      "description": "Thoughts, stories, and practical lessons on software engineering, design craft, freelancing ethics, and UX research by Jay Singh Chauhan."
+      "title": "Notes — V Sunil Kumar Reddy",
+      "description": "Design and development notes by V Sunil Kumar Reddy."
     },
     "startProject": {
-      "title": "Start a Project | Jay Singh Chauhan",
-      "description": "Tell Jay Singh Chauhan about your project, timeline, and design or engineering goals."
+      "title": "Start a Project | V Sunil Kumar Reddy",
+      "description": "Share your project goals, timeline, and design or development scope with V Sunil Kumar Reddy."
     }
   }
 }

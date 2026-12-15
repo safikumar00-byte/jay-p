@@ -16,6 +16,18 @@ const resumeCopy = getResumeContent();
 
 export function ResumeClient() {
   const handleDownloadPdf = () => {
+    if (resumeCopy.printableHtmlPath.toLowerCase().endsWith(".pdf")) {
+      const link = document.createElement("a");
+      link.href = resumeCopy.printableHtmlPath;
+      link.download = "Sunil_Kumar_Reddy.pdf";
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      return;
+    }
+
     const iframe = document.createElement("iframe");
     iframe.style.position = "fixed";
     iframe.style.right = "0";
@@ -65,7 +77,7 @@ export function ResumeClient() {
           <section
             id="resume"
             className="portfolio-section"
-            aria-label="Resume of Jay Singh Chauhan"
+            aria-label={`Resume of ${resumeCopy.name}`}
           >
             <div className="no-print">
               <Breadcrumb items={[{ label: resumeCopy.breadcrumbLabel }]} />

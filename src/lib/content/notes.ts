@@ -32,7 +32,11 @@ function validateNoteRecords(records: NoteContent[]): NoteContent[] {
   return records;
 }
 
-const VALIDATED_NOTES = validateNoteRecords(RAW_NOTE_CONTENT);
+const PUBLISHED_NOTE_SLUGS = new Set<string>();
+
+const VALIDATED_NOTES = validateNoteRecords(
+  RAW_NOTE_CONTENT.filter((n) => PUBLISHED_NOTE_SLUGS.has(n.slug))
+);
 
 export function getAllNotes(): NoteContent[] {
   return VALIDATED_NOTES;

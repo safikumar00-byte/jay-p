@@ -2,7 +2,13 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { SiDribbble, SiFiverr, SiGithub, SiInstagram } from "react-icons/si";
+import {
+  SiBehance,
+  SiDribbble,
+  SiFiverr,
+  SiGithub,
+  SiInstagram,
+} from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
 import { getHomeContent, getSocialLinks, type SocialLinkKey } from "@/lib/content";
 
@@ -35,6 +41,8 @@ function getPopProps(idx: number) {
 
 function renderSocialIcon(key: SocialLinkKey) {
   switch (key) {
+    case "behance":
+      return <SiBehance className="w-3.5 h-3.5" aria-label="Behance icon" />;
     case "fiverr":
       return <SiFiverr className="w-3.5 h-3.5" aria-label="Fiverr icon" />;
     case "github":
@@ -57,13 +65,13 @@ export function IntroList() {
     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-3.5 gap-x-8 mt-6 sm:mt-8 font-archivo text-sm sm:text-base text-[#0F172A]">
       {introBullets.map((item) => {
         const underlinedUrl = item.underlinedHrefKey
-          ? socialLinks[item.underlinedHrefKey].url
+          ? socialLinks[item.underlinedHrefKey]?.url ?? null
           : null;
         const trailingUrl = item.trailingLinkHrefKey
-          ? socialLinks[item.trailingLinkHrefKey].url
+          ? socialLinks[item.trailingLinkHrefKey]?.url ?? null
           : null;
         const highlightUrl = item.highlightLinkHrefKey
-          ? socialLinks[item.highlightLinkHrefKey].url
+          ? socialLinks[item.highlightLinkHrefKey]?.url ?? null
           : null;
 
         return (
@@ -117,7 +125,8 @@ export function IntroList() {
                 <div className="inline-flex items-center gap-1.5 shrink-0">
                   {item.badges.map((badge) => {
                     const idx = badgeCounter++;
-                    const targetUrl = socialLinks[badge.socialKey].url;
+                    const targetUrl = socialLinks[badge.socialKey]?.url;
+                    if (!targetUrl) return null;
                     const bgClass = badge.gradient
                       ? `bg-gradient-to-tr ${badge.gradient}`
                       : "";

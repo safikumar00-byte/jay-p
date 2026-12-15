@@ -7,114 +7,158 @@
       {
         "id": "skill-1",
         "number": "01",
-        "title": "Expertise",
+        "title": "UX Strategy & Systems",
         "segments": [
-          { "text": "Research, design, and build", "highlight": true },
-          { "text": " and constantly question how things can be made better.", "highlight": false }
+          { "text": "UX strategy, user research, wireframing, and prototyping", "highlight": true },
+          { "text": " paired with ", "highlight": false },
+          { "text": "interaction design, information architecture, design systems, usability testing, and WCAG accessibility", "highlight": true },
+          { "text": ".", "highlight": false }
         ]
       },
       {
         "id": "skill-2",
         "number": "02",
-        "title": "Technology",
+        "title": "Brand & Visual Comms",
         "segments": [
-          { "text": "Comfortable with ", "highlight": false },
-          { "text": "most tech stacks", "highlight": true },
-          { "text": ", currently ", "highlight": false },
-          { "text": "working with python, rust.", "highlight": true }
+          { "text": "Brand identity, visual branding, typography, art direction", "highlight": true },
+          { "text": ", marketing collateral, campaign design, pitch systems, and motion graphics using ", "highlight": false },
+          { "text": "Figma, Adobe Creative Cloud, Framer, ProtoPie, Canva, and Microsoft Office", "highlight": true },
+          { "text": ".", "highlight": false }
         ]
       },
       {
         "id": "skill-3",
         "number": "03",
-        "title": "Design Engineer",
+        "title": "App & Frontend Dev",
         "segments": [
-          { "text": "Loved designing websites", "highlight": true },
-          { "text": " for clients and hence got ", "highlight": false },
-          { "text": "familiar with UI UX.", "highlight": true }
+          { "text": "Shipping responsive web & cross-platform apps with ", "highlight": false },
+          { "text": "React.js, Next.js, React Native, Expo, NativeWind, TypeScript, Tailwind CSS, ShadCN UI, GSAP, and Framer Motion", "highlight": true },
+          { "text": " backed by Node.js, REST APIs, Supabase, and Firebase.", "highlight": false }
         ]
       },
       {
         "id": "skill-4",
         "number": "04",
-        "title": "Graphic Design",
+        "title": "AI & Operations",
         "segments": [
-          { "text": "Working as a intern", "highlight": true },
-          { "text": " at small startup made me acquire this skill as well.", "highlight": false }
+          { "text": "Applying ", "highlight": false },
+          { "text": "AI-assisted design, context engineering, and agentic workflows", "highlight": true },
+          { "text": " alongside real-world experience in ", "highlight": false },
+          { "text": "hospital administration, medical records, insurance documentation, and billing", "highlight": true },
+          { "text": ".", "highlight": false }
         ]
       }
     ]
   },
   "techStackCategories": [
     {
-      "title": "FRONT END",
+      "title": "UI/UX & VISUAL DESIGN",
       "items": [
-        "REACT JS",
-        "NEXT JS",
-        "TAILWIND CSS",
-        "SHADCN UI",
-        "FRAMER MOTION",
-        "REDUX",
-        "HTML5",
-        "CSS3"
+        "FIGMA",
+        "FIGJAM",
+        "ADOBE CREATIVE CLOUD",
+        "ADOBE PHOTOSHOP",
+        "ADOBE ILLUSTRATOR",
+        "AFTER EFFECTS",
+        "ADOBE XD",
+        "FRAMER",
+        "PROTOPIE",
+        "BALSAMIQ",
+        "CANVA",
+        "LOTTIEFILES"
       ]
     },
     {
-      "title": "BACK END",
+      "title": "FRONTEND & MOBILE",
+      "items": [
+        "REACT JS",
+        "NEXT JS",
+        "REACT NATIVE",
+        "EXPO",
+        "NATIVEWIND",
+        "TYPESCRIPT",
+        "JAVASCRIPT",
+        "HTML5",
+        "CSS / SCSS",
+        "TAILWIND CSS",
+        "BOOTSTRAP",
+        "SHADCN UI",
+        "GSAP",
+        "FRAMER MOTION"
+      ]
+    },
+    {
+      "title": "BACKEND & INTEGRATIONS",
       "items": [
         "NODE JS",
-        "EXPRESS",
-        "MONGODB",
-        "POSTGRESQL",
+        "EXPRESS JS",
+        "REST APIS",
+        "AXIOS",
         "SUPABASE",
         "FIREBASE",
+        "MONGODB",
         "MYSQL"
       ]
     },
     {
-      "title": "LANGUAGE",
-      "items": ["JAVASCRIPT", "TYPESCRIPT", "PYTHON", "C++", "PHP"]
-    },
-    {
-      "title": "TOOLS",
+      "title": "DEV & AI WORKFLOWS",
       "items": [
         "GIT",
         "GITHUB",
+        "POSTMAN",
         "CURSOR",
-        "DOCKER",
-        "CLAUDE",
-        "GEMINI",
-        "WORDPRESS",
-        "ELEMENTOR",
-        "SHOPIFY",
-        "WIX"
+        "WINDSURF",
+        "GITHUB COPILOT",
+        "MCP INTEGRATIONS",
+        "AGENTIC AI WORKFLOWS"
       ]
     },
     {
-      "title": "DEPLOYMENT",
-      "items": ["VERCEL", "AWS", "GOOGLE CLOUD", "NETLIFY"]
+      "title": "PRODUCTIVITY & OFFICE",
+      "items": [
+        "MICROSOFT WORD",
+        "MICROSOFT EXCEL",
+        "MICROSOFT POWERPOINT",
+        "SHAREPOINT"
+      ]
     },
     {
-      "title": "DESIGN",
-      "items": ["FIGMA"]
+      "title": "CORE DISCIPLINES",
+      "items": [
+        "UX STRATEGY",
+        "USER RESEARCH",
+        "WIREFRAMING & IA",
+        "DESIGN SYSTEMS",
+        "USABILITY & WCAG",
+        "BRAND IDENTITY",
+        "HOSPITAL ADMIN & BILLING"
+      ]
     }
   ],
   "resumeSkillGroups": [
     {
-      "category": "Languages/Frameworks",
-      "items": "JavaScript, Node JS, TypeScript, HTML, CSS, Next JS, React JS, REST API"
+      "category": "UI/UX & Product Design",
+      "items": "UX Strategy, User Research, Wireframing, Prototyping, Interaction Design, Design Systems, Information Architecture, Usability Testing, Accessibility (WCAG)"
     },
     {
-      "category": "Design & Product",
-      "items": "Figma, UI/UX Design, Responsive Design, Design Systems"
+      "category": "Graphic Design & Visual Communication",
+      "items": "Brand Identity, Visual Branding, Art Direction, Marketing Collateral, Social Media Design, Campaign Design, Typography, Motion Graphics"
     },
     {
-      "category": "Cloud/Database",
-      "items": "Vercel, GCP, AWS, Firebase, PostgreSQL, MongoDB"
+      "category": "Software, Design & Productivity Tools",
+      "items": "Figma, FigJam, Adobe Creative Cloud (Photoshop, Illustrator, After Effects, Adobe XD), Framer, ProtoPie, Balsamiq, Canva, Lottiefiles, Microsoft Office (Word, Excel, PowerPoint), SharePoint"
     },
     {
-      "category": "Platforms & Tools",
-      "items": "WordPress, Shopify, Zustand, Agentic AI"
+      "category": "Frontend & Application Development",
+      "items": "React.js, Next.js, React Native, Expo, NativeWind, TypeScript, JavaScript, HTML5, CSS/SCSS, Tailwind CSS, Bootstrap, ShadCN UI, GSAP, Framer Motion"
+    },
+    {
+      "category": "Backend, Dev Tools & Integrations",
+      "items": "Node.js, Express.js, REST APIs, Axios, Supabase, Firebase, MongoDB, MySQL, Git, GitHub, Postman"
+    },
+    {
+      "category": "AI Workflows & Healthcare Operations",
+      "items": "AI-Assisted Design, Context Engineering, Agentic AI Workflows, Specification-Driven Development, Cursor, Windsurf, GitHub Copilot, MCP Integrations · Patient Data, Medical Records, Insurance Documentation & Billing Operations"
     }
   ]
 }

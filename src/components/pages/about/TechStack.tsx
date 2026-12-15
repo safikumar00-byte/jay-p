@@ -1,39 +1,29 @@
 import React from "react";
-import { FaAws } from "react-icons/fa";
 import {
-  SiAnthropic,
-  SiCplusplus,
+  SiAxios,
+  SiBootstrap,
   SiCss,
-  SiDocker,
-  SiElementor,
+  SiExpo,
   SiExpress,
   SiFigma,
   SiFirebase,
   SiFramer,
   SiGit,
   SiGithub,
-  SiGooglecloud,
-  SiGooglegemini,
+  SiGreensock,
   SiHtml5,
   SiJavascript,
+  SiLottiefiles,
   SiMongodb,
   SiMysql,
-  SiNetlify,
   SiNextdotjs,
   SiNodedotjs,
-  SiPhp,
-  SiPostgresql,
-  SiPython,
+  SiPostman,
   SiReact,
-  SiRedux,
   SiShadcnui,
-  SiShopify,
   SiSupabase,
   SiTailwindcss,
   SiTypescript,
-  SiVercel,
-  SiWix,
-  SiWordpress,
 } from "react-icons/si";
 import { SectionTitle } from "@/components/shared";
 import { getAboutContent, getSkillsContent } from "@/lib/content";
@@ -54,40 +44,35 @@ function CursorIcon({ className = "w-4.5 h-4.5" }: { className?: string }) {
 
 const STACK_ICON_MAP: Record<string, React.ReactNode> = {
   "REACT JS": <SiReact className="w-4.5 h-4.5 text-[#61DAFB] shrink-0" />,
+  "REACT NATIVE": <SiReact className="w-4.5 h-4.5 text-[#61DAFB] shrink-0" />,
+  EXPO: <SiExpo className="w-4.5 h-4.5 text-title shrink-0" />,
+  NATIVEWIND: <SiTailwindcss className="w-4.5 h-4.5 text-[#06B6D4] shrink-0" />,
   "NEXT JS": <SiNextdotjs className="w-4.5 h-4.5 text-title shrink-0" />,
   "TAILWIND CSS": <SiTailwindcss className="w-4.5 h-4.5 text-[#06B6D4] shrink-0" />,
+  BOOTSTRAP: <SiBootstrap className="w-4.5 h-4.5 text-[#7952B3] shrink-0" />,
   "SHADCN UI": <SiShadcnui className="w-4.5 h-4.5 text-title shrink-0" />,
+  GSAP: <SiGreensock className="w-4.5 h-4.5 text-[#88CE02] shrink-0" />,
   "FRAMER MOTION": <SiFramer className="w-4.5 h-4.5 text-title shrink-0" />,
-  REDUX: <SiRedux className="w-4.5 h-4.5 text-[#764ABC] shrink-0" />,
+  FRAMER: <SiFramer className="w-4.5 h-4.5 text-title shrink-0" />,
   HTML5: <SiHtml5 className="w-4.5 h-4.5 text-[#E34F26] shrink-0" />,
-  CSS3: <SiCss className="w-4.5 h-4.5 text-[#1572B6] shrink-0" />,
+  "CSS / SCSS": <SiCss className="w-4.5 h-4.5 text-[#1572B6] shrink-0" />,
   "NODE JS": <SiNodedotjs className="w-4.5 h-4.5 text-[#5FA04E] shrink-0" />,
-  EXPRESS: <SiExpress className="w-4.5 h-4.5 text-title shrink-0" />,
+  "EXPRESS JS": <SiExpress className="w-4.5 h-4.5 text-title shrink-0" />,
+  AXIOS: <SiAxios className="w-4.5 h-4.5 text-[#5A29E4] shrink-0" />,
   MONGODB: <SiMongodb className="w-4.5 h-4.5 text-[#47A248] shrink-0" />,
-  POSTGRESQL: <SiPostgresql className="w-4.5 h-4.5 text-[#4169E1] shrink-0" />,
   SUPABASE: <SiSupabase className="w-4.5 h-4.5 text-[#3ECF8E] shrink-0" />,
   FIREBASE: <SiFirebase className="w-4.5 h-4.5 text-[#FFCA28] shrink-0" />,
   MYSQL: <SiMysql className="w-4.5 h-4.5 text-[#4479A1] shrink-0" />,
   JAVASCRIPT: <SiJavascript className="w-4.5 h-4.5 text-[#F7DF1E] shrink-0" />,
   TYPESCRIPT: <SiTypescript className="w-4.5 h-4.5 text-[#3178C6] shrink-0" />,
-  PYTHON: <SiPython className="w-4.5 h-4.5 text-[#3776AB] shrink-0" />,
-  "C++": <SiCplusplus className="w-4.5 h-4.5 text-[#00599C] shrink-0" />,
-  PHP: <SiPhp className="w-4.5 h-4.5 text-[#777BB4] shrink-0" />,
   GIT: <SiGit className="w-4.5 h-4.5 text-[#F05032] shrink-0" />,
   GITHUB: <SiGithub className="w-4.5 h-4.5 text-title shrink-0" />,
+  POSTMAN: <SiPostman className="w-4.5 h-4.5 text-[#FF6C37] shrink-0" />,
   CURSOR: <CursorIcon className="w-4.5 h-4.5 text-title shrink-0" />,
-  DOCKER: <SiDocker className="w-4.5 h-4.5 text-[#2496ED] shrink-0" />,
-  CLAUDE: <SiAnthropic className="w-4.5 h-4.5 text-[#D97757] shrink-0" />,
-  GEMINI: <SiGooglegemini className="w-4.5 h-4.5 text-[#4285F4] shrink-0" />,
-  WORDPRESS: <SiWordpress className="w-4.5 h-4.5 text-[#21759B] shrink-0" />,
-  ELEMENTOR: <SiElementor className="w-4.5 h-4.5 text-[#92003B] shrink-0" />,
-  SHOPIFY: <SiShopify className="w-4.5 h-4.5 text-[#95BF47] shrink-0" />,
-  WIX: <SiWix className="w-4.5 h-4.5 text-title shrink-0" />,
-  VERCEL: <SiVercel className="w-4.5 h-4.5 text-title shrink-0" />,
-  AWS: <FaAws className="w-4.5 h-4.5 text-[#FF9900] shrink-0" />,
-  "GOOGLE CLOUD": <SiGooglecloud className="w-4.5 h-4.5 text-[#4285F4] shrink-0" />,
-  NETLIFY: <SiNetlify className="w-4.5 h-4.5 text-[#00C7B7] shrink-0" />,
   FIGMA: <SiFigma className="w-4.5 h-4.5 text-[#F24E1E] shrink-0" />,
+  FIGJAM: <SiFigma className="w-4.5 h-4.5 text-[#A259FF] shrink-0" />,
+  CANVA: undefined,
+  LOTTIEFILES: <SiLottiefiles className="w-4.5 h-4.5 text-[#00DDB3] shrink-0" />,
 };
 
 const aboutTechSection = getAboutContent().techStack;
@@ -126,7 +111,12 @@ export function TechStack({
                     key={item.name}
                     className="flex items-center gap-3 px-1.5 py-1.5 opacity-60 hover:opacity-100 transition-opacity duration-200 cursor-default"
                   >
-                    {item.icon}
+                    {item.icon || (
+                      <span
+                        className="w-1.5 h-1.5 rounded-full bg-primary/70 shrink-0 ml-1.5 mr-1.5"
+                        aria-hidden="true"
+                      />
+                    )}
                     <span className="font-archivo text-xs font-normal tracking-wide text-title">
                       {item.name}
                     </span>
@@ -149,7 +139,12 @@ export function TechStack({
                     key={item.name}
                     className="flex items-center gap-3 px-1.5 py-1.5 opacity-60 hover:opacity-100 transition-opacity duration-200 cursor-default"
                   >
-                    {item.icon}
+                    {item.icon || (
+                      <span
+                        className="w-1.5 h-1.5 rounded-full bg-primary/70 shrink-0 ml-1.5 mr-1.5"
+                        aria-hidden="true"
+                      />
+                    )}
                     <span className="font-archivo text-xs font-normal tracking-wide text-title">
                       {item.name}
                     </span>

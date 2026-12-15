@@ -56,7 +56,7 @@ export function MobileNavigation({
               <FiX className="w-5 h-5 text-title pointer-events-none" />
             </button>
             <span className="font-mona text-xs tracking-widest text-body font-medium uppercase">
-              JSC
+              SKR
             </span>
           </div>
 

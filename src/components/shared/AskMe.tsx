@@ -89,7 +89,7 @@ export function AskMe() {
     const looksLikeEmailOnly = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean);
     if (isEmailMode && looksLikeEmailOnly) {
       setStatusNotice(
-        `Original automated email service is unavailable in this frontend reconstruction — please email work@jaysinghchauhan.com directly from ${clean} or book a call below.`
+        `Automated email service is disabled in this frontend build — please email ${siteConfig.contactEmail} directly from ${clean} or use the link below.`
       );
       setQuery("");
       setIsEmailMode(false);

@@ -1,74 +1,95 @@
 {
   "id": "project-02",
-  "slug": "focus-flow",
-  "title": "Focus Flow",
-  "description": "A calm, local-first daily life operating system combining on-device AI scheduling, offline voice input, focus analytics, and mindful routines.",
-  "category": "Desktop App",
+  "slug": "volt-matrix",
+  "title": "Volt Matrix",
+  "description": "High-contrast brand identity and visual guideline system featuring an electric lightning monogram, security badge lanyard, stationery, and brand grid tokens.",
+  "category": "Branding",
   "tags": [
-    "Desktop App",
-    "AI",
-    "Productivity"
+    "Branding",
+    "Visual Identity",
+    "Guidelines"
   ],
-  "tag": null,
+  "tag": "Brand System",
   "featured": true,
   "order": 2,
-  "thumbnail": "/designs/focusflow/Dribbble%20shot%20-%201.png",
-  "coverImage": "/designs/focusflow/Dribbble%20shot%20-%201.png",
+  "thumbnail": "/mine/brand-gallery/volt-matrix/volt-matrix-application-portal-architecture-hero-01.jpg",
+  "coverImage": "/mine/brand-gallery/volt-matrix/volt-matrix-application-portal-architecture-hero-01.jpg",
   "images": [
-    "/designs/focusflow/Dribbble%20shot%20-%201.png",
-    "/designs/focusflow/Dribbble%20shot%20-%202.png",
-    "/designs/focusflow/Dribbble%20shot%20-%203.png"
+    "/mine/brand-gallery/volt-matrix/volt-matrix-application-portal-architecture-hero-01.jpg",
+    "/mine/brand-gallery/volt-matrix/volt-matrix-identity-brand-guidelines-manual-01.jpg",
+    "/mine/brand-gallery/volt-matrix/volt-matrix-logo-primary-mark-electric-green-01.jpg",
+    "/mine/brand-gallery/volt-matrix/volt-matrix-identity-cloud-design-system-01.jpg",
+    "/mine/brand-gallery/volt-matrix/volt-matrix-identity-grid-typography-tokens-01.jpg",
+    "/mine/brand-gallery/volt-matrix/volt-matrix-mockup-business-cards-executive-01.jpg",
+    "/mine/brand-gallery/volt-matrix/volt-matrix-mockup-corporate-letterhead-stationery-01.jpg"
   ],
-  "role": "Full Stack Engineer & Designer",
-  "client": "Personal Project",
-  "year": "2026",
-  "challenge_title": "Building a distraction-free productivity system that keeps intelligent workflows private and calm.",
-  "challenge": "Focus Flow brings together local AI task operations, offline Whisper speech recognition, focus timers, real-time analytics, routines, and wellness tools inside a soothing desktop experience. The core challenge was making powerful planning features feel effortless while keeping data and voice input on the user's device.",
+  "role": "Brand Designer",
+  "client": "Volt Matrix",
+  "year": "",
+  "challenge_title": "Building a sharp, energetic brand mark and modular identity collateral.",
+  "challenge": "Volt Matrix explored a kinetic violet-and-yellow identity built around a circular lightning emblem, applied consistently across embossed office signage, corporate stationery, business cards, and access badge lanyards.",
   "technologies": [
-    "Desktop App",
-    "AI",
-    "Productivity"
+    "Brand Identity",
+    "Illustrator",
+    "Photoshop",
+    "Stationery Design"
   ],
   "links": {
-    "live": null,
-    "github": "https://github.com/jaysinghchauhanexe/focasflow"
+    "live": "https://www.behance.net/gallery/235525379/Volt-Matrix",
+    "github": null
   },
-  "link": "https://github.com/jaysinghchauhanexe/focasflow",
+  "link": "https://www.behance.net/gallery/235525379/Volt-Matrix",
   "sections": [
     {
       "id": "overview",
       "type": "text",
-      "heading": "Focus Flow",
-      "content": "A calm, local-first daily life operating system combining on-device AI scheduling, offline voice input, focus analytics, and mindful routines."
+      "heading": "Volt Matrix",
+      "content": "High-contrast brand identity and visual guideline system featuring an electric lightning monogram, security badge lanyard, stationery, and brand grid tokens."
     },
     {
       "id": "challenge",
       "type": "text",
-      "heading": "Building a distraction-free productivity system that keeps intelligent workflows private and calm.",
-      "content": "Focus Flow brings together local AI task operations, offline Whisper speech recognition, focus timers, real-time analytics, routines, and wellness tools inside a soothing desktop experience. The core challenge was making powerful planning features feel effortless while keeping data and voice input on the user's device."
+      "heading": "Building a sharp, energetic brand mark and modular identity collateral.",
+      "content": "Volt Matrix explored a kinetic violet-and-yellow identity built around a circular lightning emblem, applied consistently across embossed office signage, corporate stationery, business cards, and access badge lanyards."
     },
     {
       "id": "gallery",
       "type": "gallery",
-      "heading": "Project Gallery",
+      "heading": "Brand Identity Gallery",
       "images": [
         {
-          "src": "/designs/focusflow/Dribbble%20shot%20-%201.png",
-          "alt": "Focus Flow Screen 1"
+          "src": "/mine/brand-gallery/volt-matrix/volt-matrix-application-portal-architecture-hero-01.jpg",
+          "alt": "Volt Matrix Lanyard & Security Pass Application"
         },
         {
-          "src": "/designs/focusflow/Dribbble%20shot%20-%202.png",
-          "alt": "Focus Flow Screen 2"
+          "src": "/mine/brand-gallery/volt-matrix/volt-matrix-identity-brand-guidelines-manual-01.jpg",
+          "alt": "Volt Matrix Business Card Collateral"
         },
         {
-          "src": "/designs/focusflow/Dribbble%20shot%20-%203.png",
-          "alt": "Focus Flow Screen 3"
+          "src": "/mine/brand-gallery/volt-matrix/volt-matrix-logo-primary-mark-electric-green-01.jpg",
+          "alt": "Volt Matrix Dimensional Wall Signage Mark"
+        },
+        {
+          "src": "/mine/brand-gallery/volt-matrix/volt-matrix-identity-cloud-design-system-01.jpg",
+          "alt": "Volt Matrix Primary Logo Lockup"
+        },
+        {
+          "src": "/mine/brand-gallery/volt-matrix/volt-matrix-identity-grid-typography-tokens-01.jpg",
+          "alt": "Volt Matrix Grid & Visual System"
+        },
+        {
+          "src": "/mine/brand-gallery/volt-matrix/volt-matrix-mockup-business-cards-executive-01.jpg",
+          "alt": "Volt Matrix Executive Stationery Card"
+        },
+        {
+          "src": "/mine/brand-gallery/volt-matrix/volt-matrix-mockup-corporate-letterhead-stationery-01.jpg",
+          "alt": "Volt Matrix Corporate Letterhead Collateral"
         }
       ]
     }
   ],
   "seo": {
-    "title": "Focus Flow | Jay Singh Chauhan",
-    "description": "A calm, local-first daily life operating system combining on-device AI scheduling, offline voice input, focus analytics, and mindful routines."
+    "title": "Volt Matrix — Brand Identity | V Sunil Kumar Reddy",
+    "description": "High-contrast Volt Matrix visual identity system, monogram marks, and print collateral showcased by V Sunil Kumar Reddy."
   }
 }

@@ -8,14 +8,9 @@ export interface SocialLinkGridProps {
 }
 
 const rawLinks = getSocialLinks();
-const MOBILE_ITEMS = [
-  rawLinks.twitter,
-  rawLinks.linkedin,
-  rawLinks.github,
-  rawLinks.instagram,
-  rawLinks.dribbble,
-  rawLinks.discord,
-].map((item) => ({ label: item.name, url: item.url }));
+const MOBILE_ITEMS = Object.values(rawLinks)
+  .filter((item): item is NonNullable<typeof item> => Boolean(item?.url))
+  .map((item) => ({ label: item.name, url: item.url }));
 
 export function SocialLinks({
   variant = "mobile",

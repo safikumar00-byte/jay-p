@@ -4,6 +4,7 @@ import React from "react";
 import { AppBar, AvailabilityBar, Footer } from "@/components/shared";
 import { Hero } from "./Hero";
 import { Experience } from "./Experience";
+import { CuratedFigmaWorks } from "./CuratedFigmaWorks";
 import { FeaturedProjects } from "./FeaturedProjects";
 import { Businesses } from "./Businesses";
 import { Skills } from "./Skills";
@@ -22,6 +23,7 @@ export function HomeClient({ delhiTime }: { delhiTime?: string }) {
         <main className="main-grid flex flex-col gap-[50px] mt-2">
           <Hero delhiTime={delhiTime} />
           <Experience />
+          <CuratedFigmaWorks />
           <FeaturedProjects />
           <Businesses />
           <Skills />

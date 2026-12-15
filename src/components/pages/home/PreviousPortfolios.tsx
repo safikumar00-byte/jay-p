@@ -1,14 +1,11 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
-import Image from "next/image";
 import { AnimatePresence, motion, useInView } from "framer-motion";
 import { CiGlobe } from "react-icons/ci";
 import {
   FiBatteryCharging,
   FiChevronDown,
-  FiChevronLeft,
-  FiChevronRight,
   FiChevronUp,
   FiLock,
   FiMousePointer,
@@ -20,6 +17,8 @@ import {
   FiWifi,
 } from "react-icons/fi";
 import { Button, SectionTitle } from "@/components/shared";
+import { PhoneMockupFrame } from "@/components/shared/PhoneMockupFrame";
+import { TestimonialCarouselTrack } from "@/components/shared/TestimonialCarousel";
 import { getHomeContent, type PortfolioVersionItem } from "@/lib/content";
 
 type PortfolioVersion = PortfolioVersionItem;
@@ -27,51 +26,59 @@ type PortfolioVersion = PortfolioVersionItem;
 const prevPortContent = getHomeContent().previousPortfolios;
 const PORTFOLIOS: PortfolioVersion[] = prevPortContent.versions;
 
-export function PreviousPortfolios() {
-  const [selected, setSelected] = useState<PortfolioVersion>(PORTFOLIOS[0]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [isFullscreen, setIsFullscreen] = useState(false);
-  const [isCopied, setIsCopied] = useState(false);
-  const [showTabs, setShowTabs] = useState(false);
-  const [isInteracting, setIsInteracting] = useState(false);
-
-  const iframeRef = useRef<HTMLIFrameElement>(null);
+function ScaledMobileExperienceScreen({
+  item,
+  shouldMountIframe,
+  isActiveSlide,
+  isInteracting,
+  isLoading,
+  isCopied,
+  showTabs,
+  isFullscreen,
+  onToggleFullscreen,
+  onToggleTabs,
+  onSelectSlideIndex,
+  onCopyUrl,
+  onReload,
+  onShare,
+  onSetInteracting,
+  onIframeLoad,
+}: {
+  item: PortfolioVersion;
+  shouldMountIframe: boolean;
+  isActiveSlide: boolean;
+  isInteracting: boolean;
+  isLoading: boolean;
+  isCopied: boolean;
+  showTabs: boolean;
+  isFullscreen: boolean;
+  onToggleFullscreen: () => void;
+  onToggleTabs: () => void;
+  onSelectSlideIndex: (index: number) => void;
+  onCopyUrl: () => void;
+  onReload: () => void;
+  onShare: () => void;
+  onSetInteracting: (active: boolean) => void;
+  onIframeLoad: () => void;
+}) {
   const viewportRef = useRef<HTMLDivElement>(null);
-  const frameRef = useRef<HTMLDivElement>(null);
-  const isInView = useInView(viewportRef, {
-    margin: "300px 0px 300px 0px",
-    once: true,
-  });
+  const iframeRef = useRef<HTMLIFrameElement>(null);
 
-  const [scaleFactor, setScaleFactor] = useState(0.42);
-  const [virtualHeight, setVirtualHeight] = useState(800);
-
-  const scrollIframe = (dir: "up" | "down") => {
-    setIsInteracting(true);
-    const el = iframeRef.current;
-    if (el) {
-      try {
-        el.contentWindow?.scrollBy({
-          top: dir === "down" ? 400 : -400,
-          behavior: "smooth",
-        });
-      } catch {
-        // Cross-origin frame scrolling may be blocked by SOP
-      }
-    }
-  };
+  const [reloadNonce, setReloadNonce] = useState(0);
+  const overlayDownXRef = useRef<number | null>(null);
+  const [scaleFactor, setScaleFactor] = useState(0.64);
+  const virtualWidth = 390;
+  const [virtualHeight, setVirtualHeight] = useState(740);
 
   useEffect(() => {
     const el = viewportRef.current;
     if (!el) return;
 
     const recalc = (w: number, h: number) => {
-      if (w > 0) {
-        const s = w / 1280;
-        setScaleFactor(s);
-        if (h > 0 && s > 0) {
-          setVirtualHeight(Math.round(h / s));
-        }
+      if (w > 0 && h > 0) {
+        const s = w / virtualWidth;
+        setScaleFactor(s > 0 ? s : 0.64);
+        setVirtualHeight(Math.max(520, Math.round(h / (s > 0 ? s : 0.64))));
       }
     };
 
@@ -85,31 +92,362 @@ export function PreviousPortfolios() {
     return () => observer.disconnect();
   }, []);
 
-  useEffect(() => {
-    const t = setTimeout(() => setIsLoading(false), 2800);
-    return () => clearTimeout(t);
-  }, [selected]);
+  const scrollIframe = (dir: "up" | "down") => {
+    const el = iframeRef.current;
+    if (el) {
+      try {
+        el.contentWindow?.scrollBy({
+          top: dir === "down" ? 360 : -360,
+          behavior: "smooth",
+        });
+      } catch {
+        // Ignore if cross-origin
+      }
+    }
+  };
+
+  const handleIframeLoad = () => {
+    const doc = iframeRef.current?.contentDocument;
+    if (doc && doc.head) {
+      if (!doc.getElementById("portfolio-mockup-scrollbar-hide")) {
+        const style = doc.createElement("style");
+        style.id = "portfolio-mockup-scrollbar-hide";
+        style.textContent = `
+          html, body {
+            max-width: 100vw !important;
+            overflow-x: hidden !important;
+            scrollbar-width: none !important;
+            -ms-overflow-style: none !important;
+          }
+          *, *::before, *::after {
+            scrollbar-width: none !important;
+            -ms-overflow-style: none !important;
+          }
+          html::-webkit-scrollbar,
+          body::-webkit-scrollbar,
+          *::-webkit-scrollbar {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+          }
+        `;
+        doc.head.appendChild(style);
+      }
+      // Hide empty Chrome-saved folder-URL placeholder img elements without hiding real assets
+      doc.querySelectorAll('img[src^="https://tejkunitsolutions.com/"]').forEach((imgEl) => {
+        const img = imgEl as HTMLImageElement;
+        if (img.complete && img.naturalWidth === 0) {
+          img.style.display = "none";
+        }
+      });
+    }
+    onIframeLoad();
+  };
+
+  return (
+    <div className="flex flex-col items-center justify-center py-1">
+      <PhoneMockupFrame
+        className="w-[265px] sm:w-[295px]"
+        screenClassName="aspect-[9/17.5] flex flex-col"
+      >
+        {/* Mobile Status Bar */}
+        <div className="h-5 bg-white text-body flex justify-between items-center px-3 text-[9px] font-sans font-medium select-none z-20 border-b border-neutral-100 shrink-0">
+          <span>9:41</span>
+          <div className="flex items-center gap-1 text-body">
+            <FiWifi className="w-2.5 h-2.5" />
+            <span className="text-[9px]">100%</span>
+            <FiBatteryCharging className="w-3 h-3 text-green-600" />
+          </div>
+        </div>
+
+        {/* Compact Mobile Browser Controls */}
+        <div className="h-8 bg-[#f4f4f5] flex items-center justify-between px-2 gap-1.5 text-neutral-600 border-b border-neutral-200 select-none shrink-0 relative z-30">
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              onToggleFullscreen();
+            }}
+            className={`p-1 rounded text-neutral-500 hover:text-neutral-800 transition-colors cursor-pointer ${
+              isFullscreen
+                ? "bg-neutral-300/80 text-neutral-900 font-semibold"
+                : "hover:bg-neutral-200/60"
+            }`}
+            title={isFullscreen ? "Show details panel" : "Expand preview area"}
+            aria-label={isFullscreen ? "Show details panel" : "Expand preview area"}
+          >
+            <FiSidebar className="w-3 h-3" />
+          </button>
+
+          <div
+            onClick={(e) => {
+              e.stopPropagation();
+              onCopyUrl();
+            }}
+            className="flex-1 min-w-0 h-5 bg-white rounded px-1.5 flex items-center justify-between text-[9px] text-neutral-800 border border-neutral-200 cursor-pointer hover:bg-neutral-50"
+            title="Click to copy local path"
+          >
+            <div className="flex items-center gap-1 truncate pr-1">
+              <FiLock className="w-2.5 h-2.5 text-neutral-400 shrink-0" />
+              <span className="truncate font-sans text-neutral-800">
+                {isCopied ? "Copied!" : item.version}
+              </span>
+            </div>
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setReloadNonce((n) => n + 1);
+                onReload();
+              }}
+              className="hover:text-neutral-900 p-0.5 shrink-0 cursor-pointer"
+              title="Reload experience"
+              aria-label={`Reload ${item.title}`}
+            >
+              <FiRotateCw className="w-2.5 h-2.5" />
+            </button>
+          </div>
+
+          <div className="flex items-center gap-0.5 text-neutral-500 shrink-0">
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                onShare();
+              }}
+              className="p-1 hover:bg-neutral-200/60 rounded hover:text-neutral-800 cursor-pointer"
+              title="Share link"
+              aria-label={`Share ${item.title}`}
+            >
+              <FiShare className="w-3 h-3" />
+            </button>
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                window.open(item.url, "_blank", "noopener,noreferrer");
+              }}
+              className="p-1 hover:bg-neutral-200/60 rounded hover:text-neutral-800 cursor-pointer"
+              title="Open in new tab"
+              aria-label={`Open ${item.title} in new tab`}
+            >
+              <FiPlus className="w-3 h-3" />
+            </button>
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                onToggleTabs();
+              }}
+              className={`p-1 rounded hover:text-neutral-800 cursor-pointer ${
+                showTabs
+                  ? "bg-neutral-300/80 text-neutral-900"
+                  : "hover:bg-neutral-200/60"
+              }`}
+              title="Tabs switcher"
+              aria-label="Toggle tabs switcher"
+            >
+              <FiSquare className="w-3 h-3" />
+            </button>
+          </div>
+        </div>
+
+        {/* Mobile Screen Viewport */}
+        <div
+          ref={viewportRef}
+          className="flex-1 w-full relative overflow-hidden bg-neutral-100"
+        >
+          <AnimatePresence>
+            {showTabs && isActiveSlide && (
+              <motion.div
+                initial={{ opacity: 0, y: -8, scale: 0.96 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: -8, scale: 0.96 }}
+                transition={{ duration: 0.18, ease: "easeOut" }}
+                className="absolute top-2 right-2 left-2 z-30 bg-neutral-900/95 backdrop-blur-md border border-neutral-700 rounded-lg p-2 shadow-2xl flex flex-col gap-1 text-white max-h-[240px] overflow-y-auto"
+              >
+                <span className="text-[9px] font-sans font-semibold text-neutral-400 uppercase tracking-wider px-1">
+                  Interactive Tabs
+                </span>
+                {PORTFOLIOS.map((tab, tabIdx) => (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onSelectSlideIndex(tabIdx);
+                    }}
+                    className={`w-full text-left px-2 py-1 rounded text-[11px] font-sans flex items-center justify-between transition-colors cursor-pointer ${
+                      tab.id === item.id
+                        ? "bg-blue-600 text-white font-medium"
+                        : "hover:bg-neutral-800 text-neutral-300"
+                    }`}
+                  >
+                    <span className="truncate">{tab.title}</span>
+                    <span className="text-[9px] text-neutral-400 shrink-0 ml-2">
+                      {tab.year}
+                    </span>
+                  </button>
+                ))}
+              </motion.div>
+            )}
+          </AnimatePresence>
+
+          {isLoading && isActiveSlide && (
+            <div className="absolute inset-0 z-10 bg-white flex flex-col items-center justify-center gap-2 text-neutral-500">
+              <FiRotateCw className="animate-spin text-lg text-blue-500" />
+              <span className="text-[11px] font-sans">Loading {item.version}...</span>
+            </div>
+          )}
+
+          {!isInteracting && (
+            <div
+              data-eye-cursor="true"
+              onMouseDown={(e) => {
+                overlayDownXRef.current = e.clientX;
+              }}
+              onClick={(e) => {
+                e.stopPropagation();
+                if (
+                  overlayDownXRef.current !== null &&
+                  Math.abs(e.clientX - overlayDownXRef.current) > 8
+                ) {
+                  overlayDownXRef.current = null;
+                  return;
+                }
+                overlayDownXRef.current = null;
+                onSetInteracting(true);
+              }}
+              className="absolute inset-0 z-20 bg-neutral-950/15 hover:bg-neutral-950/25 flex items-center justify-center cursor-pointer group transition-colors"
+            >
+              <div className="px-3 py-1.5 rounded-xl bg-white/95 hover:bg-white text-neutral-900 font-mona text-[11px] font-semibold shadow-lg flex items-center gap-1.5 transform group-hover:scale-105 transition-transform">
+                <FiMousePointer className="w-3.5 h-3.5 text-neutral-900" />
+                <span>Click to interact</span>
+              </div>
+            </div>
+          )}
+
+          {isInteracting && isActiveSlide && (
+            <>
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onSetInteracting(false);
+                }}
+                className="absolute top-2 right-2 z-30 px-2 py-1 rounded-md bg-neutral-900/90 hover:bg-neutral-900 text-white font-mona text-[10px] font-medium border border-neutral-700 shadow-md backdrop-blur-sm transition-all cursor-pointer"
+              >
+                Exit interaction
+              </button>
+
+              <div className="absolute right-2 bottom-2.5 z-30 flex flex-col gap-1 select-none pointer-events-auto">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    scrollIframe("up");
+                  }}
+                  className="w-6 h-6 rounded-md bg-neutral-900/90 hover:bg-neutral-800 text-white border border-neutral-700/80 shadow-md flex items-center justify-center cursor-pointer"
+                  aria-label="Scroll mobile preview up"
+                >
+                  <FiChevronUp className="w-3.5 h-3.5 text-white" />
+                </button>
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    scrollIframe("down");
+                  }}
+                  className="w-6 h-6 rounded-md bg-neutral-900/90 hover:bg-neutral-800 text-white border border-neutral-700/80 shadow-md flex items-center justify-center cursor-pointer"
+                  aria-label="Scroll mobile preview down"
+                >
+                  <FiChevronDown className="w-3.5 h-3.5 text-white" />
+                </button>
+              </div>
+            </>
+          )}
+
+          <div
+            style={{
+              width: `${virtualWidth}px`,
+              height: `${virtualHeight}px`,
+              transform: `scale(${scaleFactor})`,
+              transformOrigin: "top left",
+            }}
+            className={`overflow-hidden bg-white ${
+              isInteracting && isActiveSlide ? "pointer-events-auto" : "pointer-events-none"
+            }`}
+          >
+            {shouldMountIframe ? (
+              <iframe
+                key={`${item.id}-${reloadNonce}`}
+                ref={iframeRef}
+                src={item.url}
+                title={item.title}
+                onLoad={handleIframeLoad}
+                className="w-full h-full border-0 bg-white select-none"
+                style={{
+                  scrollbarWidth: "none",
+                  msOverflowStyle: "none",
+                }}
+              />
+            ) : (
+              <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-tinted/40">
+                <span className="font-mono text-[11px] uppercase tracking-wider text-primary font-semibold">
+                  {item.year}
+                </span>
+                <span className="font-mona font-semibold text-base text-title mt-1">
+                  {item.title}
+                </span>
+                <span className="font-archivo text-xs text-body mt-1 max-w-[260px]">
+                  {item.description}
+                </span>
+              </div>
+            )}
+          </div>
+        </div>
+      </PhoneMockupFrame>
+    </div>
+  );
+}
+
+export function PreviousPortfolios() {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [isLoading, setIsLoading] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const [isCopied, setIsCopied] = useState(false);
+  const [showTabs, setShowTabs] = useState(false);
+  const [interactingId, setInteractingId] = useState<string | null>(null);
+  const sectionBodyRef = useRef<HTMLDivElement>(null);
+  const isSectionInView = useInView(sectionBodyRef, {
+    margin: "300px 0px 300px 0px",
+    once: true,
+  });
+
+  const total = PORTFOLIOS.length;
+  const safeIndex = ((activeIndex % total) + total) % total;
+  const selected = PORTFOLIOS[safeIndex];
+
+  const selectSlide = (idx: number) => {
+    const nextIdx = ((idx % total) + total) % total;
+    setActiveIndex(nextIdx);
+    setShowTabs(false);
+    setInteractingId(null);
+  };
 
   useEffect(() => {
     const onMouseDown = (e: MouseEvent) => {
       if (
-        isInteracting &&
-        frameRef.current &&
-        !frameRef.current.contains(e.target as Node)
+        interactingId &&
+        sectionBodyRef.current &&
+        !sectionBodyRef.current.contains(e.target as Node)
       ) {
-        setIsInteracting(false);
+        setInteractingId(null);
       }
     };
     document.addEventListener("mousedown", onMouseDown);
     return () => document.removeEventListener("mousedown", onMouseDown);
-  }, [isInteracting]);
-
-  const selectPortfolio = (item: PortfolioVersion) => {
-    setSelected(item);
-    setIsLoading(true);
-    setShowTabs(false);
-    setIsInteracting(false);
-  };
+  }, [interactingId]);
 
   const copyUrl = () => {
     navigator.clipboard.writeText(selected.url);
@@ -135,9 +473,15 @@ export function PreviousPortfolios() {
 
   return (
     <section id="previous-portfolios" className="portfolio-section w-full">
-      <SectionTitle title="Previous Portfolios" subtitle="& Their Stats" />
+      <SectionTitle
+        title={prevPortContent.title}
+        subtitle={prevPortContent.subtitle}
+      />
 
-      <div className="mt-6 flex flex-col lg:flex-row items-stretch w-full overflow-hidden relative">
+      <div
+        ref={sectionBodyRef}
+        className="mt-6 flex flex-col lg:flex-row items-stretch w-full overflow-hidden relative"
+      >
         <motion.div
           animate={{
             width: isFullscreen ? 0 : "35.7%",
@@ -155,26 +499,26 @@ export function PreviousPortfolios() {
                   <h3 className="font-mona text-xl sm:text-2xl font-semibold text-title">
                     {selected.title}
                   </h3>
-                  <span className="font-sketch text-md sm:text-md text-body font-normal">
-                    {selected.year} release
+                  <span className="font-sketch text-md sm:text-md text-body font-normal shrink-0">
+                    {safeIndex + 1} / {total}
                   </span>
                 </div>
                 <p className="mt-3 font-archivo text-sm text-body leading-relaxed min-h-[2.5rem] flex items-center">
                   {selected.description}
                 </p>
                 <div className="my-5 border-b border-dashed border-border/80" />
-                <div className="flex items-center gap-2">
-                  {PORTFOLIOS.map((item) => {
-                    const active = item.id === selected.id;
+                <div className="flex items-center gap-1.5 flex-wrap max-h-[124px] overflow-y-auto pr-1">
+                  {PORTFOLIOS.map((item, idx) => {
+                    const active = idx === safeIndex;
                     return (
                       <button
                         key={item.id}
                         type="button"
-                        onClick={() => selectPortfolio(item)}
-                        className={`p-1.5 rounded-sm text-xs font-archivo transition-all cursor-pointer ${
+                        onClick={() => selectSlide(idx)}
+                        className={`px-2 py-1 rounded-sm text-xs font-archivo transition-all cursor-pointer ${
                           active
-                            ? "bg-transparent text-foreground border-1 border-border font-medium"
-                            : "bg-tinted text-foreground border-1 border-border"
+                            ? "bg-primary/10 text-primary border border-primary/40 font-medium"
+                            : "bg-tinted text-foreground border border-border hover:border-primary/30"
                         }`}
                       >
                         {item.version}
@@ -188,7 +532,7 @@ export function PreviousPortfolios() {
                 <div className="grid grid-cols-2 gap-4 mt-6">
                   <div className="flex flex-col justify-between">
                     <span className="font-archivo text-xs text-body font-normal">
-                      Most visited page
+                      Highlight
                     </span>
                     <span className="font-mona text-sm sm:text-base text-title mt-1 truncate">
                       {selected.stats.mostVisitedPage}
@@ -196,7 +540,7 @@ export function PreviousPortfolios() {
                   </div>
                   <div className="flex flex-col justify-between">
                     <span className="font-archivo text-xs text-body font-normal">
-                      Contact clicked
+                      Built with
                     </span>
                     <span className="font-mona text-sm sm:text-base text-title mt-1">
                       {selected.stats.contactClicked}
@@ -205,7 +549,7 @@ export function PreviousPortfolios() {
                 </div>
                 <div className="mt-6 flex items-center justify-center gap-1.5 text-xs font-archivo text-body">
                   <CiGlobe className="w-3.5 h-3.5" />
-                  <span>Designed with love in {selected.year}</span>
+                  <span>Swipe mobile screens or click to test</span>
                 </div>
               </div>
 
@@ -217,7 +561,7 @@ export function PreviousPortfolios() {
                   variant="primary"
                   className="w-full text-center"
                 >
-                  Visit {selected.version}
+                  Open {selected.version}
                 </Button>
               </div>
             </div>
@@ -234,350 +578,105 @@ export function PreviousPortfolios() {
               className="lg:hidden skh-lines bg-diagonal-pattern p-4 sm:p-5 flex flex-col justify-between overflow-hidden"
             >
               <div className="w-full bg-[var(--background)] border border-border rounded-2xl p-5 sm:p-6 flex flex-col justify-between h-full">
-                <div className="flex flex-col justify-between h-full">
-                  <div>
-                    <div className="flex items-baseline justify-between gap-2">
-                      <h3 className="font-mona text-xl sm:text-2xl font-semibold text-title">
-                        {selected.title}
-                      </h3>
-                      <span className="font-sketch text-md sm:text-md text-body font-normal">
-                        {selected.year} release
-                      </span>
-                    </div>
-                    <p className="mt-3 font-archivo text-sm text-body leading-relaxed min-h-[2.5rem] flex items-center">
-                      {selected.description}
-                    </p>
-                    <div className="my-5 border-b border-dashed border-border/80" />
-                    <div className="flex items-center gap-2">
-                      {PORTFOLIOS.map((item) => {
-                        const active = item.id === selected.id;
-                        return (
-                          <button
-                            key={item.id}
-                            type="button"
-                            onClick={() => selectPortfolio(item)}
-                            className={`p-1.5 rounded-sm text-xs font-archivo transition-all cursor-pointer ${
-                              active
-                                ? "bg-transparent text-foreground border-1 border-border font-medium"
-                                : "bg-tinted text-foreground border-1 border-border"
-                            }`}
-                          >
-                            {item.version}
-                          </button>
-                        );
-                      })}
-                    </div>
+                <div>
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h3 className="font-mona text-xl sm:text-2xl font-semibold text-title">
+                      {selected.title}
+                    </h3>
+                    <span className="font-sketch text-md text-body font-normal shrink-0">
+                      {safeIndex + 1} / {total}
+                    </span>
                   </div>
+                  <p className="mt-2 font-archivo text-sm text-body leading-relaxed">
+                    {selected.description}
+                  </p>
+                  <div className="my-4 border-b border-dashed border-border/80" />
+                  <div className="flex items-center gap-1.5 flex-wrap max-h-[108px] overflow-y-auto pr-1">
+                    {PORTFOLIOS.map((item, idx) => {
+                      const active = idx === safeIndex;
+                      return (
+                        <button
+                          key={item.id}
+                          type="button"
+                          onClick={() => selectSlide(idx)}
+                          className={`px-2 py-1 rounded-sm text-xs font-archivo transition-all cursor-pointer ${
+                            active
+                              ? "bg-primary/10 text-primary border border-primary/40 font-medium"
+                              : "bg-tinted text-foreground border border-border"
+                          }`}
+                        >
+                          {item.version}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
 
-                  <div>
-                    <div className="grid grid-cols-2 gap-4 mt-6">
-                      <div className="flex flex-col justify-between">
-                        <span className="font-archivo text-xs text-body font-normal">
-                          Most visited page
-                        </span>
-                        <span className="font-mona text-sm sm:text-base text-title mt-1 truncate">
-                          {selected.stats.mostVisitedPage}
-                        </span>
-                      </div>
-                      <div className="flex flex-col justify-between">
-                        <span className="font-archivo text-xs text-body font-normal">
-                          Contact clicked
-                        </span>
-                        <span className="font-mona text-sm sm:text-base text-title mt-1">
-                          {selected.stats.contactClicked}
-                        </span>
-                      </div>
-                    </div>
-                    <div className="mt-6 flex items-center justify-center gap-1.5 text-xs font-archivo text-body">
-                      <CiGlobe className="w-3.5 h-3.5" />
-                      <span>Designed with love in {selected.year}</span>
-                    </div>
-                  </div>
-
-                  <div className="mt-3">
-                    <Button
-                      href={selected.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      variant="primary"
-                      className="w-full text-center"
-                    >
-                      Visit {selected.title}
-                    </Button>
-                  </div>
+                <div className="mt-4">
+                  <Button
+                    href={selected.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    variant="primary"
+                    className="w-full text-center"
+                  >
+                    Open {selected.title}
+                  </Button>
                 </div>
               </div>
             </motion.div>
           )}
         </AnimatePresence>
 
-        <div className="flex-1 p-4 sm:p-5 flex items-center justify-center min-w-0">
-          <div
-            ref={frameRef}
-            className={`relative w-full select-none aspect-[289/189] transition-all duration-400 ease-in-out ${
-              isFullscreen ? "max-w-[960px]" : "max-w-[620px]"
-            }`}
-          >
-            <Image
-              src="/ipad.svg"
-              alt="iPad Frame"
-              fill
-              unoptimized
-              className="object-contain pointer-events-none drop-shadow-sm"
-            />
-
-            <div className="absolute top-[2.9%] left-[6.4%] w-[87.2%] h-[94.2%] rounded-[5px] sm:rounded-[8px] overflow-hidden bg-white flex flex-col shadow-inner">
-              <div className="h-3 sm:h-4 bg-white text-body flex justify-between items-center px-3 sm:px-4 text-[5px] sm:text-[8px] font-sans font-medium select-none z-20 border-b border-neutral-100 shrink-0">
-                <div className="flex items-center gap-2">
-                  <span>9:41 AM</span>
-                  <span className="hidden sm:inline text-body font-normal">
-                    Tue Apr 1
-                  </span>
-                </div>
-                <div className="flex items-center gap-1 text-body">
-                  <FiWifi className="text-[8px]" />
-                  <span className="text-[5px] sm:text-[8px] font-sans">100%</span>
-                  <FiBatteryCharging className="text-[8px] text-green-600" />
-                </div>
-              </div>
-
-              <div className="h-7 sm:h-8 bg-[#f4f4f5] flex items-center justify-between px-2 sm:px-3 gap-2 text-neutral-600 border-b border-neutral-200 select-none shrink-0 relative z-30">
-                <div className="flex items-center gap-1 sm:gap-2">
-                  <button
-                    type="button"
-                    onClick={() => setIsFullscreen(!isFullscreen)}
-                    className={`p-1 rounded text-neutral-500 hover:text-neutral-800 transition-colors cursor-pointer ${
-                      isFullscreen
-                        ? "bg-neutral-300/80 text-neutral-900 font-semibold"
-                        : "hover:bg-neutral-200/60"
-                    }`}
-                    title={
-                      isFullscreen
-                        ? "Show stats card"
-                        : "Hide stats card & full screen"
+        {/* Mobile Mockup Swipe Carousel reusing TestimonialCarouselTrack */}
+        <div className="flex-1 skh-lines p-4 sm:p-6 flex flex-col items-center justify-center min-w-0 bg-tinted/10">
+          <div className="w-full max-w-[440px] mx-auto">
+            <TestimonialCarouselTrack
+              items={PORTFOLIOS}
+              activeIndex={safeIndex}
+              onPrev={() => selectSlide(safeIndex - 1)}
+              onNext={() => selectSlide(safeIndex + 1)}
+              onSelectIndex={selectSlide}
+              prevLabel="Previous interactive experience"
+              nextLabel="Next interactive experience"
+              alwaysShowArrows
+              showIndicators
+              indicatorTotal={total}
+              indicatorActiveIndex={safeIndex}
+              enableMouseSwipe={interactingId === null}
+              getKey={(item) => item.id}
+              renderItem={(item, idx) => {
+                const isPrev = idx === (safeIndex - 1 + total) % total;
+                const isNext = idx === (safeIndex + 1) % total;
+                const shouldMountIframe =
+                  isSectionInView && (idx === safeIndex || isPrev || isNext);
+                return (
+                  <ScaledMobileExperienceScreen
+                    item={item}
+                    shouldMountIframe={shouldMountIframe}
+                    isActiveSlide={idx === safeIndex}
+                    isInteracting={interactingId === item.id}
+                    isLoading={isLoading}
+                    isCopied={isCopied}
+                    showTabs={showTabs}
+                    isFullscreen={isFullscreen}
+                    onToggleFullscreen={() => setIsFullscreen((f) => !f)}
+                    onToggleTabs={() => setShowTabs((t) => !t)}
+                    onSelectSlideIndex={selectSlide}
+                    onCopyUrl={copyUrl}
+                    onReload={() => {
+                      setIsLoading(true);
+                      setTimeout(() => setIsLoading(false), 1200);
+                    }}
+                    onShare={handleShare}
+                    onSetInteracting={(active) =>
+                      setInteractingId(active ? item.id : null)
                     }
-                  >
-                    <FiSidebar className="text-xs sm:text-sm" />
-                  </button>
-                  <div className="flex items-center gap-0.5 text-neutral-400">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        const idx = PORTFOLIOS.findIndex(
-                          (p) => p.id === selected.id
-                        );
-                        selectPortfolio(
-                          PORTFOLIOS[(idx - 1 + PORTFOLIOS.length) % PORTFOLIOS.length]
-                        );
-                      }}
-                      className="p-1 hover:bg-neutral-200/60 rounded text-neutral-500 hover:text-neutral-800 transition-colors cursor-pointer"
-                      title="Previous portfolio version"
-                    >
-                      <FiChevronLeft className="text-xs sm:text-sm" />
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        const idx = PORTFOLIOS.findIndex(
-                          (p) => p.id === selected.id
-                        );
-                        selectPortfolio(
-                          PORTFOLIOS[(idx + 1) % PORTFOLIOS.length]
-                        );
-                      }}
-                      className="p-1 hover:bg-neutral-200/60 rounded text-neutral-500 hover:text-neutral-800 transition-colors cursor-pointer"
-                      title="Next portfolio version"
-                    >
-                      <FiChevronRight className="text-xs sm:text-sm" />
-                    </button>
-                  </div>
-                </div>
-
-                <div
-                  onClick={copyUrl}
-                  className="flex-1 max-w-[240px] sm:max-w-[340px] h-5 sm:h-6 bg-white rounded-md px-2 flex items-center justify-between text-[8px] sm:text-[10px] text-neutral-800 border border-neutral-200 shadow-2xs cursor-pointer hover:bg-neutral-50 transition-colors"
-                  title="Click to copy URL"
-                >
-                  <div className="flex items-center gap-1 truncate pr-1">
-                    <FiLock className="text-[9px] text-neutral-400 shrink-0" />
-                    <span className="truncate font-sans font-normal tracking-tight text-neutral-800">
-                      {isCopied ? "Link copied to clipboard!" : selected.displayUrl}
-                    </span>
-                  </div>
-                  <div className="flex items-center gap-1 text-neutral-400 shrink-0">
-                    {isCopied ? (
-                      <span className="text-[7px] sm:text-[9px] text-green-600 font-semibold font-sans">
-                        COPIED
-                      </span>
-                    ) : (
-                      <button
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          setIsLoading(true);
-                        }}
-                        className="hover:text-neutral-800 transition-colors p-0.5 cursor-pointer"
-                        title="Reload"
-                      >
-                        <FiRotateCw className="text-[9px] sm:text-[10px]" />
-                      </button>
-                    )}
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-1 sm:gap-2 text-neutral-500">
-                  <button
-                    type="button"
-                    onClick={handleShare}
-                    className="p-1 hover:bg-neutral-200/60 rounded hover:text-neutral-800 transition-colors cursor-pointer"
-                    title="Share portfolio"
-                  >
-                    <FiShare className="text-xs sm:text-sm" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => window.open(selected.url, "_blank")}
-                    className="p-1 hover:bg-neutral-200/60 rounded hover:text-neutral-800 transition-colors cursor-pointer"
-                    title="Open in new tab"
-                  >
-                    <FiPlus className="text-xs sm:text-sm" />
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setShowTabs(!showTabs)}
-                    className={`p-1 rounded hover:text-neutral-800 transition-colors cursor-pointer ${
-                      showTabs
-                        ? "bg-neutral-300/80 text-neutral-900"
-                        : "hover:bg-neutral-200/60"
-                    }`}
-                    title="Tabs view"
-                  >
-                    <FiSquare className="text-xs sm:text-sm" />
-                  </button>
-                </div>
-              </div>
-
-              <div
-                ref={viewportRef}
-                className="flex-1 w-full h-full relative overflow-hidden bg-white"
-              >
-                <AnimatePresence>
-                  {showTabs && (
-                    <motion.div
-                      initial={{ opacity: 0, y: -10, scale: 0.95 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      exit={{ opacity: 0, y: -10, scale: 0.95 }}
-                      transition={{ duration: 0.2, ease: "easeOut" }}
-                      className="absolute top-2 right-2 z-30 bg-neutral-900/95 backdrop-blur-md border border-neutral-700 rounded-lg p-2 shadow-2xl flex flex-col gap-1.5 w-48 text-white"
-                    >
-                      <span className="text-[9px] font-sans font-semibold text-neutral-400 uppercase tracking-wider px-1">
-                        Portfolio Tabs
-                      </span>
-                      {PORTFOLIOS.map((item) => (
-                        <button
-                          key={item.id}
-                          type="button"
-                          onClick={() => selectPortfolio(item)}
-                          className={`w-full text-left px-2 py-1.5 rounded text-xs font-sans flex items-center justify-between transition-colors cursor-pointer ${
-                            item.id === selected.id
-                              ? "bg-blue-600 text-white font-medium"
-                              : "hover:bg-neutral-800 text-neutral-300"
-                          }`}
-                        >
-                          <span>{item.version}</span>
-                          <span className="text-[9px] text-neutral-400">
-                            {item.year}
-                          </span>
-                        </button>
-                      ))}
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-
-                {isLoading && (
-                  <div className="absolute inset-0 z-10 bg-white flex flex-col items-center justify-center gap-2 text-neutral-500">
-                    <FiRotateCw className="animate-spin text-xl text-blue-500" />
-                    <span className="text-xs font-sans">
-                      Loading {selected.version}...
-                    </span>
-                  </div>
-                )}
-
-                {!isInteracting && !isLoading && (
-                  <div
-                    onClick={() => setIsInteracting(true)}
-                    className="absolute inset-0 z-20 bg-neutral-950/20 backdrop-blur-[1.5px] flex items-center justify-center cursor-pointer group transition-all"
-                  >
-                    <div className="px-4 py-2 rounded-xl bg-white/95 hover:bg-white text-neutral-900 font-mona text-xs font-semibold shadow-xl flex items-center gap-2 transform group-hover:scale-105 transition-all">
-                      <FiMousePointer className="w-4 h-4 text-neutral-900" />
-                      <span>Click to interact</span>
-                    </div>
-                  </div>
-                )}
-
-                {isInteracting && (
-                  <button
-                    type="button"
-                    onClick={() => setIsInteracting(false)}
-                    className="absolute top-2 right-2 z-30 px-2.5 py-1 rounded-md bg-neutral-900/90 hover:bg-neutral-900 text-white font-mona text-[10px] font-medium border border-neutral-700 shadow-md backdrop-blur-sm transition-all cursor-pointer"
-                    title="Exit interaction mode"
-                  >
-                    Exit interaction
-                  </button>
-                )}
-
-                {isInteracting && (
-                  <div className="absolute right-2.5 sm:right-3.5 bottom-2.5 sm:bottom-3.5 z-30 flex flex-col gap-1 sm:gap-1.5 select-none pointer-events-auto transition-opacity duration-200">
-                    <button
-                      type="button"
-                      onClick={() => scrollIframe("up")}
-                      className="w-6 h-6 sm:w-7 sm:h-7 rounded-md sm:rounded-lg bg-neutral-900/90 hover:bg-neutral-800 text-white border border-neutral-700/80 shadow-md backdrop-blur-md flex items-center justify-center transition-all active:scale-90 cursor-pointer"
-                      title="Scroll up"
-                      aria-label="Scroll up"
-                    >
-                      <FiChevronUp className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white" />
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => scrollIframe("down")}
-                      className="w-6 h-6 sm:w-7 sm:h-7 rounded-md sm:rounded-lg bg-neutral-900/90 hover:bg-neutral-800 text-white border border-neutral-700/80 shadow-md backdrop-blur-md flex items-center justify-center transition-all active:scale-90 cursor-pointer"
-                      title="Scroll down"
-                      aria-label="Scroll down"
-                    >
-                      <FiChevronDown className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-white" />
-                    </button>
-                  </div>
-                )}
-
-                <div
-                  style={{
-                    width: "1280px",
-                    height: `${virtualHeight}px`,
-                    transform: `scale(${scaleFactor})`,
-                    transformOrigin: "top left",
-                  }}
-                  className={`absolute top-0 left-0 overflow-hidden bg-white ${
-                    isInteracting ? "pointer-events-auto" : "pointer-events-none"
-                  }`}
-                >
-                  {isInView && (
-                    <iframe
-                      key={selected.id}
-                      ref={iframeRef}
-                      src={selected.url}
-                      title={selected.title}
-                      onLoad={() => setIsLoading(false)}
-                      className="w-full h-full border-0 bg-white select-none"
-                      style={{
-                        scrollbarWidth: "none",
-                        msOverflowStyle: "none",
-                      }}
-                      loading="lazy"
-                    />
-                  )}
-                </div>
-              </div>
-            </div>
+                    onIframeLoad={() => setIsLoading(false)}
+                  />
+                );
+              }}
+            />
           </div>
         </div>
       </div>

@@ -40,7 +40,25 @@ export function NotesClient({ notes }: NotesClientProps) {
             />
 
             <div className="mt-4 w-full divide-y divide-border border-b border-border">
-              {notes.map((note) => (
+              {notes.length === 0 ? (
+                <div className="px-4 py-10 text-center font-archivo text-sm text-body">
+                  Design and engineering notes are currently being curated. Explore verified brand &amp; UI case studies on{" "}
+                  <Link href="/projects" className="dots-underline text-title hover:text-primary font-medium">
+                    Projects
+                  </Link>{" "}
+                  or view work on{" "}
+                  <a
+                    href="https://www.behance.net/8fc59bee"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="dots-underline text-title hover:text-primary font-medium"
+                  >
+                    Behance
+                  </a>
+                  .
+                </div>
+              ) : (
+                notes.map((note) => (
                 <article
                   key={note.id}
                   className="group relative px-4 py-5 sm:py-6 transition-colors duration-200 hover:bg-diagonal-pattern"
@@ -50,7 +68,7 @@ export function NotesClient({ notes }: NotesClientProps) {
                       <div className="relative w-20 h-20 sm:w-22 sm:h-22 aspect-square shrink-0">
                         <NoteThumbnail
                           src={note.thumbnail}
-                          alt={`${note.title} — Jay Singh Chauhan Note`}
+                          alt={`${note.title} — Note thumbnail`}
                           className="w-full h-full"
                         />
                       </div>
@@ -84,7 +102,8 @@ export function NotesClient({ notes }: NotesClientProps) {
                     </div>
                   </Link>
                 </article>
-              ))}
+                ))
+              )}
             </div>
           </section>
 

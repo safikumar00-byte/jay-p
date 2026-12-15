@@ -1,78 +1,80 @@
 {
   "id": "project-04",
-  "slug": "monolith-web-design",
-  "title": "Monolith Web Design",
-  "description": "A modern minimalist website concept for Monolith, a steel fabrication and industrial construction company. The design focuses on clean typography, architectural layouts, cinematic motion storytelling, and a premium visual identity to showcase engineering excellence and build trust with B2B clients.",
-  "category": "Website",
+  "slug": "siddarth-forex",
+  "title": "Siddarth Forex",
+  "description": "Sharp metallic SFX monogram shield and high-contrast digital brand identity crafted for currency, commodities, and live trading communication.",
+  "category": "Branding",
   "tags": [
-    "Website",
-    "Design"
+    "Branding",
+    "Logo Design",
+    "Finance"
   ],
-  "tag": "Figma",
+  "tag": "Visual Identity",
   "featured": true,
   "order": 4,
-  "thumbnail": "/designs/Monolith/Dribbble%20shot%20%231.webp",
-  "coverImage": "/designs/Monolith/Dribbble%20shot%20%231.webp",
+  "thumbnail": "/mine/brand-gallery/sfx-forex/sfx-forex-application-social-media-avatar-01.jpg",
+  "coverImage": "/mine/brand-gallery/sfx-forex/sfx-forex-application-social-media-avatar-01.jpg",
   "images": [
-    "/designs/Monolith/Dribbble%20shot%20%231.webp",
-    "/designs/Monolith/Dribbble%20shot%20%232.webp",
-    "/designs/Monolith/Dribbble%20shot%20%233.webp",
-    "/designs/Monolith/Dribbble%20shot%20%234.webp"
+    "/mine/brand-gallery/sfx-forex/sfx-forex-application-social-media-avatar-01.jpg",
+    "/mine/brand-gallery/sfx-forex/sfx-forex-logo-primary-horizontal-01.jpg",
+    "/mine/brand-gallery/sfx-forex/sfx-forex-logo-symbol-square-app-01.jpg",
+    "/mine/brand-gallery/sfx-forex/sfx-forex-logo-symbol-launcher-transparent-01.png"
   ],
-  "role": "Designer",
-  "client": "Self-Initiated",
-  "year": "2026",
-  "challenge_title": "Bringing a modern identity to engineering without compromising familiarity.",
-  "challenge": "A clean interface, bold typography, and architectural imagery were combined with a familiar user journey, making the website feel contemporary while remaining approachable and trustworthy for traditional decision-makers.",
+  "role": "Brand Designer",
+  "client": "Siddarth Forex (SFX Forex)",
+  "year": "",
+  "challenge_title": "Creating a bold, recognizable trading identity across social avatars and horizontal lockups.",
+  "challenge": "Siddarth Forex required a distinctive monogram crest unifying the SFX initials with bull-horn geometry, paired with high-contrast silver and gold treatments built to stay sharp on dark trading UI backgrounds and square avatars.",
   "technologies": [
-    "Figma",
-    "Website",
-    "Design"
+    "Logo Design",
+    "Brand Identity",
+    "Illustrator",
+    "Photoshop"
   ],
   "links": {
-    "live": null,
+    "live": "https://www.behance.net/gallery/237501437/Siddarth-Forex",
     "github": null
   },
-  "link": null,
+  "link": "https://www.behance.net/gallery/237501437/Siddarth-Forex",
   "sections": [
     {
       "id": "overview",
       "type": "text",
-      "heading": "Monolith Web Design",
-      "content": "A modern minimalist website concept for Monolith, a steel fabrication and industrial construction company. The design focuses on clean typography, architectural layouts, cinematic motion storytelling, and a premium visual identity to showcase engineering excellence and build trust with B2B clients."
+      "heading": "Siddarth Forex",
+      "content": "Sharp metallic SFX monogram shield and high-contrast digital brand identity crafted for currency, commodities, and live trading communication."
     },
     {
       "id": "challenge",
       "type": "text",
-      "heading": "Bringing a modern identity to engineering without compromising familiarity.",
-      "content": "A clean interface, bold typography, and architectural imagery were combined with a familiar user journey, making the website feel contemporary while remaining approachable and trustworthy for traditional decision-makers."
+      "heading": "Creating a bold, recognizable trading identity across social avatars and horizontal lockups.",
+      "content": "Siddarth Forex required a distinctive monogram crest unifying the SFX initials with bull-horn geometry, paired with high-contrast silver and gold treatments built to stay sharp on dark trading UI backgrounds and square avatars."
     },
     {
       "id": "gallery",
       "type": "gallery",
-      "heading": "Project Gallery",
+      "heading": "Logo & Avatar Suite",
       "images": [
         {
-          "src": "/designs/Monolith/Dribbble%20shot%20%231.webp",
-          "alt": "Monolith Web Design Screen 1"
+          "src": "/mine/brand-gallery/sfx-forex/sfx-forex-application-social-media-avatar-01.jpg",
+          "alt": "Siddarth Forex Social Media Trading Frame"
         },
         {
-          "src": "/designs/Monolith/Dribbble%20shot%20%232.webp",
-          "alt": "Monolith Web Design Screen 2"
+          "src": "/mine/brand-gallery/sfx-forex/sfx-forex-logo-primary-horizontal-01.jpg",
+          "alt": "Siddarth Forex Primary Horizontal Lockup"
         },
         {
-          "src": "/designs/Monolith/Dribbble%20shot%20%233.webp",
-          "alt": "Monolith Web Design Screen 3"
+          "src": "/mine/brand-gallery/sfx-forex/sfx-forex-logo-symbol-square-app-01.jpg",
+          "alt": "Siddarth Forex Stacked Monogram"
         },
         {
-          "src": "/designs/Monolith/Dribbble%20shot%20%234.webp",
-          "alt": "Monolith Web Design Screen 4"
+          "src": "/mine/brand-gallery/sfx-forex/sfx-forex-logo-symbol-launcher-transparent-01.png",
+          "alt": "SFX Transparent Crest Mark"
         }
       ]
     }
   ],
   "seo": {
-    "title": "Monolith Web Design | Jay Singh Chauhan",
-    "description": "A modern minimalist website concept for Monolith, a steel fabrication and industrial construction company. The design focuses on clean typography, architectural layouts, cinematic motion storytelling, and a premium visual identity to showcase engineering excellence and build trust with B2B clients."
+    "title": "Siddarth Forex — Brand Identity | V Sunil Kumar Reddy",
+    "description": "Metallic SFX monogram crest, horizontal lockups, and digital avatars designed for Siddarth Forex by V Sunil Kumar Reddy."
   }
 }

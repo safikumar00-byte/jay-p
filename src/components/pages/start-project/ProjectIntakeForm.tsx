@@ -177,7 +177,7 @@ export function ProjectIntakeForm() {
         answers.details || "No extra brief provided",
       ].join("\n")
     );
-    return `mailto:work@jaysinghchauhan.com?subject=${subject}&body=${body}`;
+    return `mailto:${siteConfig.contactEmail}?subject=${subject}&body=${body}`;
   };
 
   const renderFlag = (iso: string, label: string) => {

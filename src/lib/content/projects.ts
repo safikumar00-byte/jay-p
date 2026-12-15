@@ -60,7 +60,16 @@ function validateProjectRecords(records: ProjectContent[]): ProjectContent[] {
   return [...records].sort((a, b) => a.order - b.order);
 }
 
-const VALIDATED_PROJECTS = validateProjectRecords(RAW_PROJECT_CONTENT);
+const PUBLISHED_PROJECT_SLUGS = new Set([
+  "bug-blooms",
+  "volt-matrix",
+  "urban-sprouts",
+  "siddarth-forex",
+]);
+
+const VALIDATED_PROJECTS = validateProjectRecords(
+  RAW_PROJECT_CONTENT.filter((p) => PUBLISHED_PROJECT_SLUGS.has(p.slug))
+);
 
 export function getAllProjects(): ProjectContent[] {
   return VALIDATED_PROJECTS;

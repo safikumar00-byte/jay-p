@@ -86,7 +86,7 @@ export function RecordPlayer({
       </div>
 
       <div className="absolute top-[35%] sm:top-[40%] left-[12%] -translate-x-1/2 z-10 pointer-events-none font-mona font-extrabold text-base sm:text-xl text-title">
-        JSC
+        SKR
       </div>
 
       <div className="absolute top-[39.36%] left-[50.9%] -translate-x-1/2 -translate-y-1/2 w-[46.6%] aspect-square z-10 pointer-events-none flex items-center justify-center">

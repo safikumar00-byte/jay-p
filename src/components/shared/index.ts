@@ -15,3 +15,5 @@ export { DogCursor } from "./DogCursor";
 export { DogCursorWrapper } from "./DogCursorWrapper";
 export { GutterCursorFollower } from "./GutterCursorFollower";
 export { GlobalInteractions } from "./GlobalInteractions";
+export { MediaLightboxModal, type LightboxMediaItem } from "./MediaLightboxModal";
+export { EyeCursor } from "./EyeCursor";

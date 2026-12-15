@@ -14,12 +14,19 @@ import {
   useVelocity,
   type MotionValue,
 } from "framer-motion";
-import { getHomeContent, type SnapshotPhotoItem } from "@/lib/content";
+import { MediaLightboxModal, SectionTitle } from "@/components/shared";
+import {
+  getHomeContent,
+  type SnapshotBrandCollection,
+  type SnapshotPhotoItem,
+} from "@/lib/content";
 
 type SnapshotPhoto = SnapshotPhotoItem;
 type BadgeConfig = NonNullable<SnapshotPhoto["badge"]>;
 
-const PHOTOS: SnapshotPhoto[] = getHomeContent().snapshots.photos;
+const snapshotsContent = getHomeContent().snapshots;
+const PHOTOS: SnapshotPhoto[] = snapshotsContent.photos;
+const BRAND_COLLECTIONS = snapshotsContent.brandCollections || {};
 
 const LOOP_PHOTOS = [...PHOTOS, ...PHOTOS];
 
@@ -125,63 +132,41 @@ function DanglingBadge({
   );
 }
 
-interface FloatingHeart {
-  id: number;
-  x: number;
-  y: number;
-  rot: number;
-}
-
 function PolaroidCard({
   photo,
   scrollVelocity,
   horizontalVelocityRef,
   isInView,
+  dragMovedRef,
+  onSelectPhoto,
 }: {
   photo: SnapshotPhoto;
   scrollVelocity: MotionValue<number>;
   horizontalVelocityRef: React.MutableRefObject<number>;
   isInView: boolean;
+  dragMovedRef: React.MutableRefObject<boolean>;
+  onSelectPhoto: (photo: SnapshotPhoto, triggerEl: HTMLElement | null) => void;
 }) {
-  const [hearts, setHearts] = useState<FloatingHeart[]>([]);
   const [isHovered, setIsHovered] = useState(false);
   const impulseRef = useRef(0);
-  const nextHeartId = useRef(0);
 
   return (
-    <motion.div
+    <motion.button
+      type="button"
       onClick={(e) => {
         e.stopPropagation();
-        const rect = e.currentTarget.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        const rot = (Math.random() - 0.5) * 40;
-        const id = nextHeartId.current++;
-        setHearts((prev) => [...prev, { id, x, y, rot }]);
+        if (dragMovedRef.current) return;
         impulseRef.current = (Math.random() > 0.5 ? 1 : -1) * 14;
-        setTimeout(() => {
-          setHearts((prev) => prev.filter((item) => item.id !== id));
-        }, 850);
+        onSelectPhoto(photo, e.currentTarget);
       }}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       whileHover={{ scale: 1.04 }}
-      whileTap={{ scale: 0.96 }}
-      className={`relative shrink-0 ${photo.rot} ${photo.offset} cursor-pointer transition-shadow duration-300 select-none group`}
+      whileTap={{ scale: 0.97 }}
+      data-eye-cursor="true"
+      aria-label={`Open ${photo.caption} graphic design collection`}
+      className={`relative text-left shrink-0 ${photo.rot} ${photo.offset} cursor-pointer transition-shadow duration-300 select-none group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary`}
     >
-      {hearts.map((h) => (
-        <motion.span
-          key={h.id}
-          initial={{ opacity: 1, y: 0, scale: 0.6, rotate: 0 }}
-          animate={{ opacity: 0, y: -90, scale: 1.8, rotate: h.rot }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          style={{ left: `${h.x}px`, top: `${h.y}px` }}
-          className="absolute -translate-x-1/2 -translate-y-1/2 text-3xl sm:text-4xl md:text-5xl pointer-events-none z-50 filter drop-shadow-md select-none"
-        >
-          ❤️
-        </motion.span>
-      ))}
-
       <div className="relative bg-white p-2.5 sm:p-3 pb-3.5 sm:pb-4 shadow-[0_5px_18px_rgba(0,0,0,0.08)] group-hover:shadow-[0_12px_28px_rgba(0,0,0,0.15)] rounded-[2px] w-[145px] sm:w-[170px] md:w-[195px] flex flex-col justify-between">
         <div className="relative aspect-[3/4] w-full overflow-hidden bg-neutral-100 rounded-[1px]">
           <Image
@@ -218,8 +203,13 @@ function PolaroidCard({
           />
         )}
       </div>
-    </motion.div>
+    </motion.button>
   );
+}
+
+interface ActiveModalState {
+  collection: SnapshotBrandCollection;
+  activeImageIndex: number;
 }
 
 export function Snapshots() {
@@ -228,8 +218,13 @@ export function Snapshots() {
   const [isHovered, setIsHovered] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
 
+  const [modalState, setModalState] = useState<ActiveModalState | null>(null);
+  const lastTriggerRef = useRef<HTMLElement | null>(null);
+
   const inertiaRef = useRef(0);
   const lastXRef = useRef(0);
+  const downXRef = useRef(0);
+  const dragMovedRef = useRef(false);
   const lastTimeRef = useRef(0);
   const horizVelocityRef = useRef(0);
   const offsetPct = useMotionValue(0);
@@ -252,7 +247,7 @@ export function Snapshots() {
   const speedScaleRef = useRef(1);
 
   useFrameStep((_elapsed, delta) => {
-    if (!isInView) return;
+    if (!isInView || modalState) return;
     if (!isDragging && Math.abs(inertiaRef.current) > 0.002) {
       offsetPct.set(offsetPct.get() + inertiaRef.current);
       horizVelocityRef.current = 10 * inertiaRef.current;
@@ -271,10 +266,64 @@ export function Snapshots() {
     }
   });
 
-  const endDrag = () => setIsDragging(false);
+  const endDrag = () => {
+    setIsDragging(false);
+    setTimeout(() => {
+      dragMovedRef.current = false;
+    }, 50);
+  };
+
+  const handleSelectPhoto = (photo: SnapshotPhoto, triggerEl: HTMLElement | null) => {
+    lastTriggerRef.current = triggerEl;
+    const group = BRAND_COLLECTIONS[photo.brandKey];
+    if (group && group.images.length > 0) {
+      const idx = group.images.findIndex((img) => img.src === photo.src);
+      setModalState({
+        collection: group,
+        activeImageIndex: idx >= 0 ? idx : 0,
+      });
+    } else {
+      setModalState({
+        collection: {
+          brandKey: photo.brandKey || "design",
+          brandName: photo.caption,
+          categoryLabel: "Graphic Design Creative",
+          description: "Selected graphic design artwork.",
+          images: [
+            {
+              src: photo.src,
+              alt: photo.caption,
+              title: photo.caption,
+            },
+          ],
+        },
+        activeImageIndex: 0,
+      });
+    }
+  };
+
+  const handleCloseModal = () => {
+    setModalState(null);
+    const trigger = lastTriggerRef.current;
+    if (trigger) {
+      setTimeout(() => trigger.focus({ preventScroll: true }), 20);
+    }
+  };
 
   return (
-    <section className="w-full relative px-0 py-0 select-none">
+    <section id="graphic-design-wall" className="w-full relative px-0 py-0 select-none">
+      <div className="mb-4">
+        <SectionTitle
+          title={snapshotsContent.title}
+          subtitle={snapshotsContent.subtitle}
+        />
+        {snapshotsContent.description && (
+          <p className="px-4 mt-2 font-archivo text-xs sm:text-sm text-body max-w-2xl leading-relaxed">
+            {snapshotsContent.description}
+          </p>
+        )}
+      </div>
+
       <div className="skh-lines w-full">
         <div
           ref={containerRef}
@@ -288,12 +337,17 @@ export function Snapshots() {
           }}
           onMouseDown={(e) => {
             setIsDragging(true);
+            downXRef.current = e.clientX;
             lastXRef.current = e.clientX;
+            dragMovedRef.current = false;
             lastTimeRef.current = performance.now();
             inertiaRef.current = 0;
           }}
           onMouseMove={(e) => {
             if (!isDragging) return;
+            if (Math.abs(e.clientX - downXRef.current) > 6) {
+              dragMovedRef.current = true;
+            }
             const now = performance.now();
             const dt = Math.max(1, now - lastTimeRef.current);
             const dx = 0.012 * (e.clientX - lastXRef.current);
@@ -307,16 +361,21 @@ export function Snapshots() {
           onTouchStart={(e) => {
             if (e.touches.length === 1) {
               setIsDragging(true);
+              downXRef.current = e.touches[0].clientX;
               lastXRef.current = e.touches[0].clientX;
+              dragMovedRef.current = false;
               lastTimeRef.current = performance.now();
               inertiaRef.current = 0;
             }
           }}
           onTouchMove={(e) => {
             if (!isDragging || e.touches.length !== 1) return;
+            const cx = e.touches[0].clientX;
+            if (Math.abs(cx - downXRef.current) > 6) {
+              dragMovedRef.current = true;
+            }
             const now = performance.now();
             const dt = Math.max(1, now - lastTimeRef.current);
-            const cx = e.touches[0].clientX;
             const dx = 0.024 * (cx - lastXRef.current);
             inertiaRef.current = (dx / dt) * 16;
             horizVelocityRef.current = 25 * dx;
@@ -340,9 +399,9 @@ export function Snapshots() {
             +
           </span>
 
-          <div className="absolute top-3 left-4 sm:top-5 sm:left-6 md:top-6 md:left-8 z-30 pointer-events-none select-none transform -rotate-[16deg]">
+          <div className="absolute top-3 left-4 sm:top-5 sm:left-6 md:top-6 md:left-8 z-30 pointer-events-none select-none transform -rotate-[14deg]">
             <span className="font-sketch text-2xl sm:text-3xl md:text-4xl text-neutral-800 tracking-wide block">
-              Snapshots
+              {snapshotsContent.wallBadgeTop}
             </span>
             <svg
               viewBox="0 0 100 14"
@@ -366,10 +425,10 @@ export function Snapshots() {
 
           <div className="absolute bottom-3 right-4 sm:bottom-5 sm:right-6 md:bottom-6 md:right-8 z-30 pointer-events-none select-none transform -rotate-[14deg] text-right">
             <span className="font-sketch text-xl sm:text-2xl md:text-3xl text-neutral-700 tracking-wide block">
-              Collecting
+              {snapshotsContent.wallBadgeBottomTop}
             </span>
             <span className="font-sketch text-xl sm:text-2xl md:text-3xl text-neutral-700 tracking-wide block -mt-2">
-              moments
+              {snapshotsContent.wallBadgeBottomBottom}
             </span>
             <svg
               viewBox="0 0 90 14"
@@ -403,15 +462,41 @@ export function Snapshots() {
                   scrollVelocity={scrollVelocity}
                   horizontalVelocityRef={horizVelocityRef}
                   isInView={isInView}
+                  dragMovedRef={dragMovedRef}
+                  onSelectPhoto={handleSelectPhoto}
                 />
               ))}
             </motion.div>
           </div>
         </div>
-        <p className="text-center text-xs md:text-sm text-[var(--foreground-40)] font-archivo select-none py-2">
-          Click any photo card to send hearts ❤️
+        <p className="text-center text-xs md:text-sm text-[var(--foreground-40)] font-archivo select-none py-2 px-3">
+          {snapshotsContent.captionHint}
         </p>
       </div>
+
+      <MediaLightboxModal
+        isOpen={Boolean(modalState)}
+        items={
+          modalState?.collection.images.map((img) => ({
+            src: img.src,
+            alt: img.alt,
+            title: img.title,
+          })) || []
+        }
+        activeIndex={modalState?.activeImageIndex ?? 0}
+        title={modalState?.collection.brandName || ""}
+        eyebrow={modalState?.collection.categoryLabel}
+        description={modalState?.collection.description}
+        thumbnailsHeading={
+          modalState ? `More from ${modalState.collection.brandName}` : undefined
+        }
+        onClose={handleCloseModal}
+        onSelectIndex={(idx) =>
+          setModalState((prev) =>
+            prev ? { ...prev, activeImageIndex: idx } : null
+          )
+        }
+      />
     </section>
   );
 }

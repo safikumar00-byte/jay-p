@@ -1,90 +1,95 @@
 {
   "id": "project-03",
-  "slug": "better-devdocs",
-  "title": "Better DevDocs",
-  "description": "A platform for developer learning, study, interactive documentation, code practice, and hands-on software development.",
-  "category": "Web App",
+  "slug": "urban-sprouts",
+  "title": "Urban Sprouts",
+  "description": "Complete botanical brand identity and 9-page brand guidelines system featuring a custom U-leaf emblem, Harper Bold & Product Sans typography, seamless leaf pattern, and packaging lockups.",
+  "category": "Branding",
   "tags": [
-    "Web App",
-    "Developer Tools",
-    "Education"
+    "Branding",
+    "Brand Guidelines",
+    "Packaging"
   ],
-  "tag": "Dev Tools",
+  "tag": "Brand Manual",
   "featured": true,
   "order": 3,
-  "thumbnail": "/designs/Better%20DevDocs/Home.webp",
-  "coverImage": "/designs/Better%20DevDocs/Home.webp",
+  "thumbnail": "/mine/brand-gallery/urban-sprouts/urban-sprouts-application-web-overview-hero-01.jpg",
+  "coverImage": "/mine/brand-gallery/urban-sprouts/urban-sprouts-application-web-overview-hero-01.jpg",
   "images": [
-    "/designs/Better%20DevDocs/Home.webp",
-    "/designs/Better%20DevDocs/coding.webp",
-    "/designs/Better%20DevDocs/solution.webp",
-    "/designs/Better%20DevDocs/progress-map.webp",
-    "/designs/Better%20DevDocs/leaderboard.webp",
-    "/designs/Better%20DevDocs/analytics.webp"
+    "/mine/brand-gallery/urban-sprouts/urban-sprouts-application-web-overview-hero-01.jpg",
+    "/mine/brand-gallery/urban-sprouts/urban-sprouts-product-packaging-labels-4x-01.jpg",
+    "/mine/brand-gallery/urban-sprouts/urban-sprouts-identity-brandmark-emblem-4x-01.jpg",
+    "/mine/brand-gallery/urban-sprouts/urban-sprouts-identity-master-suite-spread-4x-01.jpg",
+    "/mine/brand-gallery/urban-sprouts/urban-sprouts-identity-construction-proportions-4x-01.jpg",
+    "/mine/brand-gallery/urban-sprouts/urban-sprouts-identity-color-typography-4x-01.jpg",
+    "/mine/brand-gallery/urban-sprouts/urban-sprouts-mockup-stationery-collateral-4x-01.jpg"
   ],
-  "role": "Full Stack Engineer & Designer",
-  "client": "Better DevDocs",
-  "year": "2025",
-  "challenge_title": "Building an interactive developer learning platform with live code practice and progress tracking.",
-  "challenge": "The challenge was building a unified developer ecosystem combining interactive code playgrounds, progress tracking, problem solutions, and clean, high-performance documentation. Designed with fluid dark/light interfaces, real-time analytics, and gamified progress maps to help developers master modern tech stacks.",
+  "role": "Brand Designer",
+  "client": "Urban Sprouts",
+  "year": "",
+  "challenge_title": "Designing a structured, scalable identity manual for fresh organic produce.",
+  "challenge": "Urban Sprouts combines custom leaf-inlaid letterforms with clear brand governance — defining primary (#245027), secondary (#72b844), and neutral (#FFFFFF) color rules, font pairing, circular badge lockups, and seamless vector patterns.",
   "technologies": [
-    "Dev Tools",
-    "Web App",
-    "Developer Tools",
-    "Education"
+    "Brand Guidelines",
+    "Illustrator",
+    "Vector Systems",
+    "Typography"
   ],
   "links": {
-    "live": "https://bdd.jaysinghchauhan.com",
+    "live": "https://www.behance.net/gallery/217229665/Urban-Sprouts",
     "github": null
   },
-  "link": "https://bdd.jaysinghchauhan.com",
+  "link": "https://www.behance.net/gallery/217229665/Urban-Sprouts",
   "sections": [
     {
       "id": "overview",
       "type": "text",
-      "heading": "Better DevDocs",
-      "content": "A platform for developer learning, study, interactive documentation, code practice, and hands-on software development."
+      "heading": "Urban Sprouts",
+      "content": "Complete botanical brand identity and 9-page brand guidelines system featuring a custom U-leaf emblem, Harper Bold & Product Sans typography, seamless leaf pattern, and packaging lockups."
     },
     {
       "id": "challenge",
       "type": "text",
-      "heading": "Building an interactive developer learning platform with live code practice and progress tracking.",
-      "content": "The challenge was building a unified developer ecosystem combining interactive code playgrounds, progress tracking, problem solutions, and clean, high-performance documentation. Designed with fluid dark/light interfaces, real-time analytics, and gamified progress maps to help developers master modern tech stacks."
+      "heading": "Designing a structured, scalable identity manual for fresh organic produce.",
+      "content": "Urban Sprouts combines custom leaf-inlaid letterforms with clear brand governance — defining primary (#245027), secondary (#72b844), and neutral (#FFFFFF) color rules, font pairing, circular badge lockups, and seamless vector patterns."
     },
     {
       "id": "gallery",
       "type": "gallery",
-      "heading": "Project Gallery",
+      "heading": "Brand Guidelines Gallery",
       "images": [
         {
-          "src": "/designs/Better%20DevDocs/Home.webp",
-          "alt": "Better DevDocs Screen 1"
+          "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-application-web-overview-hero-01.jpg",
+          "alt": "Urban Sprouts Identity Overview Banners"
         },
         {
-          "src": "/designs/Better%20DevDocs/coding.webp",
-          "alt": "Better DevDocs Screen 2"
+          "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-product-packaging-labels-4x-01.jpg",
+          "alt": "Urban Sprouts Circular Seal & Stacked Wordmark"
         },
         {
-          "src": "/designs/Better%20DevDocs/solution.webp",
-          "alt": "Better DevDocs Screen 3"
+          "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-identity-brandmark-emblem-4x-01.jpg",
+          "alt": "Urban Sprouts Horizontal Wordmark"
         },
         {
-          "src": "/designs/Better%20DevDocs/progress-map.webp",
-          "alt": "Better DevDocs Screen 4"
+          "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-identity-master-suite-spread-4x-01.jpg",
+          "alt": "Urban Sprouts Main and Secondary Icon"
         },
         {
-          "src": "/designs/Better%20DevDocs/leaderboard.webp",
-          "alt": "Better DevDocs Screen 5"
+          "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-identity-construction-proportions-4x-01.jpg",
+          "alt": "Urban Sprouts Brand Color System"
         },
         {
-          "src": "/designs/Better%20DevDocs/analytics.webp",
-          "alt": "Better DevDocs Screen 6"
+          "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-identity-color-typography-4x-01.jpg",
+          "alt": "Urban Sprouts Typography & Leaf Pattern"
+        },
+        {
+          "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-mockup-stationery-collateral-4x-01.jpg",
+          "alt": "Urban Sprouts Seamless Pattern Sheet"
         }
       ]
     }
   ],
   "seo": {
-    "title": "Better DevDocs | Jay Singh Chauhan",
-    "description": "A platform for developer learning, study, interactive documentation, code practice, and hands-on software development."
+    "title": "Urban Sprouts — Brand Identity | V Sunil Kumar Reddy",
+    "description": "Botanical brand identity, typography rules, color tokens, and guidelines manual for Urban Sprouts by V Sunil Kumar Reddy."
   }
 }

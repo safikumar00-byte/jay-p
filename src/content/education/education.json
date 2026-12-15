@@ -2,9 +2,36 @@
   "sectionTitle": "Education",
   "degrees": [
     {
-      "degree": "Bachelor's in Computer Applications (BCA)",
-      "period": null,
-      "institution": null
+      "degree": "Bachelor of Technology (B.Tech) – Electrical and Electronics Engineering",
+      "period": "2020 – 2023",
+      "institution": "Sanketika Institute of Technology and Management (SITAM), Visakhapatnam"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Visual Communication Design for Digital Media",
+      "issuer": "IIT Roorkee",
+      "date": "Oct 2024"
+    },
+    {
+      "title": "Introduction to Interaction Design",
+      "issuer": "IIT Roorkee",
+      "date": "Nov 2024"
+    },
+    {
+      "title": "Design & Implementation of Human-Computer Interfaces",
+      "issuer": "IIT Guwahati",
+      "date": "Nov 2024"
+    },
+    {
+      "title": "JavaScript Algorithms and Data Structures",
+      "issuer": "freeCodeCamp",
+      "date": "Mar 2023"
+    },
+    {
+      "title": "Responsive Web Design",
+      "issuer": "freeCodeCamp",
+      "date": "Jan 2023"
     }
   ]
 }

@@ -2,11 +2,9 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
-import { FaAws } from "react-icons/fa";
 import {
-  SiCplusplus,
+  SiBootstrap,
   SiCss,
-  SiElementor,
   SiExpress,
   SiFigma,
   SiFirebase,
@@ -14,21 +12,15 @@ import {
   SiGit,
   SiGithub,
   SiHtml5,
+  SiJavascript,
+  SiLottiefiles,
   SiMysql,
   SiNextdotjs,
   SiNodedotjs,
-  SiPhp,
-  SiPython,
   SiReact,
-  SiRedis,
-  SiRedux,
-  SiShopify,
   SiSupabase,
   SiTailwindcss,
   SiTypescript,
-  SiVercel,
-  SiWix,
-  SiWordpress,
 } from "react-icons/si";
 import { SectionTitle } from "@/components/shared";
 import { getExperienceContent } from "@/lib/content";
@@ -37,29 +29,21 @@ const TECH_ICON_MAP: Record<string, React.ReactNode> = {
   "Next.js": <SiNextdotjs className="w-4 h-4 text-title" />,
   React: <SiReact className="w-4 h-4 text-[#61DAFB]" />,
   TypeScript: <SiTypescript className="w-4 h-4 text-[#3178C6]" />,
+  JavaScript: <SiJavascript className="w-4 h-4 text-[#F7DF1E]" />,
   "Tailwind CSS": <SiTailwindcss className="w-4 h-4 text-[#06B6D4]" />,
+  Bootstrap: <SiBootstrap className="w-4 h-4 text-[#7952B3]" />,
   Supabase: <SiSupabase className="w-4 h-4 text-[#3ECF8E]" />,
-  Vercel: <SiVercel className="w-4 h-4 text-title" />,
   Figma: <SiFigma className="w-4 h-4 text-[#F24E1E]" />,
-  Redis: <SiRedis className="w-4 h-4 text-[#DC382C]" />,
-  Wix: <SiWix className="w-4 h-4 text-title" />,
-  Shopify: <SiShopify className="w-4 h-4 text-[#95BF47]" />,
-  AWS: <FaAws className="w-4 h-4 text-[#FF9900]" />,
+  Lottiefiles: <SiLottiefiles className="w-4 h-4 text-[#00DDB3]" />,
   Firebase: <SiFirebase className="w-4 h-4 text-[#FFCA28]" />,
   Framer: <SiFramer className="w-4 h-4 text-title" />,
-  Redux: <SiRedux className="w-4 h-4 text-[#764ABC]" />,
   "Node.js": <SiNodedotjs className="w-4 h-4 text-[#5FA04E]" />,
   Express: <SiExpress className="w-4 h-4 text-title" />,
   Git: <SiGit className="w-4 h-4 text-[#F05032]" />,
   GitHub: <SiGithub className="w-4 h-4 text-title" />,
-  Python: <SiPython className="w-4 h-4 text-[#3776AB]" />,
-  WordPress: <SiWordpress className="w-4 h-4 text-[#21759B]" />,
-  "Elementor / Divi": <SiElementor className="w-4 h-4 text-[#92003B]" />,
   HTML5: <SiHtml5 className="w-4 h-4 text-[#E34F26]" />,
   CSS3: <SiCss className="w-4 h-4 text-[#1572B6]" />,
-  PHP: <SiPhp className="w-4 h-4 text-[#777BB4]" />,
   MySQL: <SiMysql className="w-4 h-4 text-[#4479A1]" />,
-  "C++": <SiCplusplus className="w-4 h-4 text-[#00599C]" />,
 };
 
 const experienceContent = getExperienceContent();
@@ -152,7 +136,7 @@ export function Experience() {
 
             <div className="md:col-span-8 flex flex-col px-4 md:px-0">
               <div className="border border-border rounded-xs bg-background overflow-hidden flex flex-col shadow-2xs">
-                <ExperienceVideo videoSrc={exp.videoSrc} />
+                {exp.videoSrc && <ExperienceVideo videoSrc={exp.videoSrc} />}
                 <div className="p-4 sm:p-5 flex flex-col gap-2">
                   <h3 className="font-mona text-lg sm:text-xl font-medium text-title flex items-baseline gap-2 flex-wrap">
                     <span className="font-medium text-title">{exp.title}</span>
@@ -195,7 +179,11 @@ export function Experience() {
                       viewport={{ once: true, margin: "-20px" }}
                       className="inline-flex items-center justify-center p-1 rounded-xs transition-all duration-200 ease-out transform hover:scale-125 hover:-translate-y-0.5 hover:rotate-6 hover:brightness-110 active:scale-95 cursor-default origin-bottom-left"
                     >
-                      {item.icon}
+                      {item.icon || (
+                        <span className="px-2 py-0.5 rounded-xs bg-tinted border border-border/80 font-archivo text-[11px] font-medium text-title">
+                          {item.name}
+                        </span>
+                      )}
                     </motion.span>
                   ))}
                 </div>

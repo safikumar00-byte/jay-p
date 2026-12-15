@@ -1,10 +1,10 @@
 {
   "breadcrumbLabel": "Notes",
   "title": "Notes",
-  "subtitle": "Thoughts, write-ups & guides",
-  "detailSubtitle": "Article Detail",
+  "subtitle": "Design & engineering notes",
+  "detailSubtitle": "Note Detail",
   "backButtonLabel": "Back to all Notes",
-  "footerNoteSignoff": "- Written with genuine honesty & experience",
+  "footerNoteSignoff": "- V Sunil Kumar Reddy",
   "readNextHeading": "Read Next",
   "viewAllLabel": "View all notes"
 }

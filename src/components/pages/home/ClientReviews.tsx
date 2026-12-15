@@ -1,12 +1,10 @@
 "use client";
 
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
 import { CiGlobe } from "react-icons/ci";
-import { FaStar } from "react-icons/fa";
-import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { Button } from "@/components/shared";
+import { TestimonialCarouselTrack } from "@/components/shared/TestimonialCarousel";
 import { getHomeContent, getTestimonialsContent, type ReviewEntry } from "@/lib/content";
 
 const REVIEWS = getTestimonialsContent().reviews;
@@ -93,26 +91,40 @@ function ReviewReceiptCard({
   review: ReviewItem;
   uid: string;
 }) {
-  return (
+  const initials = review.name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((w) => w[0])
+    .join("")
+    .toUpperCase();
+
+  const cardInner = (
     <div className="group relative w-full p-3 sm:p-4 flex flex-col justify-between h-[420px] min-h-[420px] cursor-pointer">
       <ReceiptPaper maskId={`receiptMask-${uid}`} />
       <div className="relative z-10 flex flex-col justify-between h-full">
         <div className="flex items-center justify-between font-mono text-xs sm:text-sm text-foreground-40 tracking-wider">
           <span>{review.code}</span>
-          <span>CLIENT REVIEW</span>
+          <span>BRAND WORK</span>
         </div>
 
         <div className="mt-4 flex items-start gap-3">
-          <div className="relative w-10 h-10 rounded-full overflow-hidden border border-border/60 bg-white flex-shrink-0 flex items-center justify-center">
-            <Image
-              src={review.avatar}
-              alt={review.name}
-              fill
-              unoptimized
-              sizes="40px"
-              className="object-cover"
-            />
-          </div>
+          {!review.isLinkOnly && review.avatar ? (
+            <div className="relative w-10 h-10 rounded-full overflow-hidden border border-border/60 bg-white flex-shrink-0 flex items-center justify-center">
+              <Image
+                src={review.avatar}
+                alt={review.name}
+                fill
+                unoptimized
+                sizes="40px"
+                className="object-contain p-1"
+              />
+            </div>
+          ) : (
+            <div className="relative w-10 h-10 rounded-full border border-border/60 bg-tinted flex-shrink-0 flex items-center justify-center font-mono text-xs font-bold text-title">
+              {initials}
+            </div>
+          )}
           <div className="flex flex-col min-w-0">
             <span className="font-mono text-xs sm:text-sm font-semibold text-foreground-90 truncate tracking-wide">
               {review.name}
@@ -136,28 +148,26 @@ function ReviewReceiptCard({
         <div className="flex flex-col gap-1.5 font-mono text-xs sm:text-sm">
           <div className="flex items-center justify-between">
             <span className="text-foreground-40 text-[11px] sm:text-xs tracking-wider">
-              RATING
-            </span>
-            <div className="flex items-center gap-0.5 text-foreground-90">
-              {Array.from({ length: review.rating }).map((_, i) => (
-                <FaStar key={i} className="w-3 h-3 text-foreground-90" />
-              ))}
-            </div>
-          </div>
-          <div className="flex items-center justify-between">
-            <span className="text-foreground-40 text-[11px] sm:text-xs tracking-wider">
               SECTOR
             </span>
-            <span className="text-foreground-90 text-[11px] sm:text-xs font-semibold truncate max-w-[130px]">
+            <span className="text-foreground-90 text-[11px] sm:text-xs font-semibold truncate max-w-[140px]">
               {review.sector}
             </span>
           </div>
           <div className="flex items-center justify-between">
             <span className="text-foreground-40 text-[11px] sm:text-xs tracking-wider">
-              LOCATION
+              FORMAT
             </span>
-            <span className="text-foreground-90 text-[11px] sm:text-xs font-semibold truncate max-w-[130px]">
+            <span className="text-foreground-90 text-[11px] sm:text-xs font-semibold truncate max-w-[140px]">
               {review.location}
+            </span>
+          </div>
+          <div className="flex items-center justify-between">
+            <span className="text-foreground-40 text-[11px] sm:text-xs tracking-wider">
+              ARCHIVE
+            </span>
+            <span className="text-primary text-[11px] sm:text-xs font-semibold">
+              View on Behance →
             </span>
           </div>
         </div>
@@ -174,12 +184,26 @@ function ReviewReceiptCard({
             ))}
           </svg>
           <span className="font-mono text-[9px] sm:text-[10px] tracking-widest text-foreground-40 font-semibold uppercase">
-            THANK YOU FOR YOUR TRUST
+            BEHANCE SELECTED ARCHIVE
           </span>
         </div>
       </div>
     </div>
   );
+
+  if (review.href) {
+    return (
+      <a
+        href={review.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block no-underline"
+      >
+        {cardInner}
+      </a>
+    );
+  }
+  return cardInner;
 }
 
 const LOOPED_REVIEWS = [...REVIEWS, ...REVIEWS, ...REVIEWS];
@@ -193,7 +217,8 @@ export function ClientReviews({
   onPrev?: () => void;
   onNext?: () => void;
 }) {
-  const [internalIndex, setInternalIndex] = useState(4);
+  const total = REVIEWS.length || 1;
+  const [internalIndex, setInternalIndex] = useState(total);
   const [instant, setInstant] = useState(false);
   const [paused, setPaused] = useState(false);
   const [isDesktopTwoUp, setIsDesktopTwoUp] = useState(true);
@@ -231,8 +256,6 @@ export function ClientReviews({
     }, 5000);
     return () => clearInterval(id);
   }, [paused, handleNext]);
-
-  const touchStartXRef = useRef<number | null>(null);
 
   return (
     <div>
@@ -294,90 +317,46 @@ export function ClientReviews({
             </div>
 
             <div className="mt-6">
-              <Button href={ratingCard.ctaHref} variant="primary" className="w-full text-center">
+              <Button
+                href={ratingCard.ctaHref}
+                target={ratingCard.ctaHref.startsWith("http") ? "_blank" : undefined}
+                rel={ratingCard.ctaHref.startsWith("http") ? "noopener noreferrer" : undefined}
+                variant="primary"
+                className="w-full text-center"
+              >
                 {ratingCard.ctaLabel}
               </Button>
             </div>
           </div>
         </div>
 
-        <div
-          className="group/carousel relative md:col-span-8 skh-lines p-4 sm:p-5 overflow-hidden min-h-[440px] flex flex-col justify-center items-center touch-pan-y select-none"
-          onMouseEnter={() => setPaused(true)}
-          onMouseLeave={() => setPaused(false)}
-          onTouchStart={(e) => {
-            setPaused(true);
-            touchStartXRef.current = e.touches[0].clientX;
+        <TestimonialCarouselTrack
+          items={LOOPED_REVIEWS}
+          activeIndex={activeIndex}
+          instant={instant}
+          twoUpDesktop={isDesktopTwoUp}
+          onPrev={handlePrev}
+          onNext={handleNext}
+          onPauseChange={setPaused}
+          prevLabel="Previous review"
+          nextLabel="Next review"
+          containerClassName="md:col-span-8 skh-lines p-4 sm:p-5 overflow-hidden min-h-[440px] flex flex-col justify-center items-center"
+          onAnimationComplete={() => {
+            if (isControlled) return;
+            if (internalIndex >= total * 2) {
+              setInstant(true);
+              setInternalIndex(internalIndex - total);
+            } else if (internalIndex < total) {
+              setInstant(true);
+              setInternalIndex(internalIndex + total);
+            }
           }}
-          onTouchEnd={(e) => {
-            setPaused(false);
-            if (touchStartXRef.current === null) return;
-            const delta = e.changedTouches[0].clientX - touchStartXRef.current;
-            touchStartXRef.current = null;
-            if (delta > 35) handlePrev();
-            else if (delta < -35) handleNext();
-          }}
-        >
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              handlePrev();
-            }}
-            className="absolute left-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 rounded-full border border-border bg-white text-title hidden sm:flex items-center justify-center shadow-lg opacity-0 sm:group-hover/carousel:opacity-100 transition-opacity duration-200 hover:bg-gray-100 active:scale-95 cursor-pointer pointer-events-auto"
-            aria-label="Previous review"
-          >
-            <FiChevronLeft className="w-5 h-5 text-title pointer-events-none" />
-          </button>
-
-          <button
-            type="button"
-            onClick={(e) => {
-              e.stopPropagation();
-              handleNext();
-            }}
-            className="absolute right-2 top-1/2 -translate-y-1/2 z-30 w-9 h-9 rounded-full border border-border bg-white text-title hidden sm:flex items-center justify-center shadow-lg opacity-0 sm:group-hover/carousel:opacity-100 transition-opacity duration-200 hover:bg-gray-100 active:scale-95 cursor-pointer pointer-events-auto"
-            aria-label="Next review"
-          >
-            <FiChevronRight className="w-5 h-5 text-title pointer-events-none" />
-          </button>
-
-          <div className="w-full overflow-hidden flex items-center">
-            <motion.div
-              animate={{
-                x: isDesktopTwoUp
-                  ? `calc(-${activeIndex} * (50% + 8px))`
-                  : `calc(-${activeIndex} * (100% + 16px))`,
-              }}
-              transition={
-                instant
-                  ? { duration: 0 }
-                  : { duration: 0.45, ease: [0.25, 1, 0.5, 1] }
-              }
-              onAnimationComplete={() => {
-                if (isControlled) return;
-                if (internalIndex >= 8) {
-                  setInstant(true);
-                  setInternalIndex(internalIndex - 4);
-                } else if (internalIndex < 4) {
-                  setInstant(true);
-                  setInternalIndex(internalIndex + 4);
-                }
-              }}
-              className="flex gap-4 w-full items-stretch"
-            >
-              {LOOPED_REVIEWS.map((review, idx) => (
-                <div
-                  key={`${review.id}-${idx}`}
-                  aria-hidden={idx < 4 || idx >= 8 ? true : undefined}
-                  className="w-full sm:w-[calc(50%-8px)] flex-shrink-0"
-                >
-                  <ReviewReceiptCard review={review} uid={`${review.id}-${idx}`} />
-                </div>
-              ))}
-            </motion.div>
-          </div>
-        </div>
+          getKey={(review, idx) => `${review.id}-${idx}`}
+          isItemHidden={(idx) => idx < total || idx >= total * 2}
+          renderItem={(review, idx) => (
+            <ReviewReceiptCard review={review} uid={`${review.id}-${idx}`} />
+          )}
+        />
       </div>
     </div>
   );

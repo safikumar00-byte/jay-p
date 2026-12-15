@@ -2,7 +2,7 @@
   "stepLabels": [
     "Scope of project",
     "Contact details",
-    "Timeline & budget",
+    "Timeline & role",
     "Project brief",
     "Confirmation"
   ],
@@ -10,24 +10,24 @@
     "heading": "What is the project about?",
     "subheading": "Select the option that best fits your goals, or enter a custom request.",
     "projectTypes": [
-      { "label": "Web Design & UI/UX", "desc": "Crafting modern, aesthetic interfaces" },
-      { "label": "Full-Stack Web App", "desc": "End-to-end web applications & SaaS" },
-      { "label": "Landing Page / MVP", "desc": "High-converting launch pages" },
-      { "label": "E-Commerce / Shopify", "desc": "Stores, checkout flows & catalogs" },
-      { "label": "Mobile App Concept", "desc": "iOS & Android responsive apps" }
+      { "label": "UI/UX & Product Design", "desc": "User flows, wireframes & Figma systems" },
+      { "label": "Brand Identity & Guidelines", "desc": "Logos, visual systems & packaging" },
+      { "label": "Web & Mobile App Dev", "desc": "React, Next.js & React Native builds" },
+      { "label": "Campaign & Social Design", "desc": "Carousels, ads & promotional creatives" },
+      { "label": "Presentation & Pitch Decks", "desc": "Scalable slide systems & decks" }
     ],
     "customRequestLabel": "Custom Request",
-    "customInputPlaceholder": "e.g. Figma System, Consulting, Custom API...",
+    "customInputPlaceholder": "e.g. Design System, Landing Page, Consulting...",
     "continueLabel": "Continue"
   },
   "step2": {
     "heading": "How can I reach you?",
-    "subheading": "We need a valid email to reply to. Phone number is optional.",
+    "subheading": "Please share a valid email to reply to. Phone / WhatsApp is optional.",
     "emailLabel": "Email address",
     "emailPlaceholder": "you@company.com",
     "phoneLabel": "Phone / WhatsApp",
     "phoneOptionalLabel": "(Optional)",
-    "phonePlaceholder": "98765 43210",
+    "phonePlaceholder": "87905 49591",
     "countrySearchPlaceholder": "Search country...",
     "countryCodes": [
       { "code": "+91", "country": "IN", "name": "India" },
@@ -54,7 +54,7 @@
   },
   "step3": {
     "heading": "Timeline & role details",
-    "subheading": "Helps me plan availability around your schedule.",
+    "subheading": "Helps plan scope and delivery milestones around your schedule.",
     "timelineLabel": "Expected Timeline",
     "timelines": ["ASAP (1-2 weeks)", "1-2 Months", "3+ Months", "Flexible"],
     "roleLabel": "Your Role / Context",
@@ -70,16 +70,16 @@
   },
   "step4": {
     "heading": "Tell me about the project",
-    "subheading": "Share your goals, inspiration links, budget range, or any specific features you have in mind.",
-    "textareaPlaceholder": "What are we building together? Feel free to include links to existing sites, design inspiration, or target launch dates...",
-    "submitLabel": "Send Project Brief",
-    "submittingLabel": "Sending..."
+    "subheading": "Share your goals, references, budget range, or key features in mind.",
+    "textareaPlaceholder": "What are we designing or building together? Include links, inspiration, or target dates if helpful...",
+    "submitLabel": "Prepare Project Brief",
+    "submittingLabel": "Preparing..."
   },
   "confirmation": {
     "heading": "Project Brief Prepared!",
-    "notice": "Automated email delivery from the original backend is unavailable in this frontend-only build — send it directly via your email client or book a quick call below.",
-    "emailButtonLabel": "Send via Email App",
-    "callButtonLabel": "Book 15-min call",
+    "notice": "Automated form submission is disabled in this frontend build — send your brief directly to vsunilkumarvzg@gmail.com via your email app below.",
+    "emailButtonLabel": "Send to vsunilkumarvzg@gmail.com",
+    "callButtonLabel": "Open Email Client",
     "homeButtonLabel": "Back to Portfolio"
   },
   "validationMessages": {
@@ -88,6 +88,6 @@
     "emailInvalid": "Please enter a valid email address (e.g. name@company.com)"
   },
   "backLabel": "Back",
-  "privacyNote": "Your details are private and will only be used to discuss your project.",
+  "privacyNote": "Your details remain private on your device until you choose to send them by email.",
   "returnHomeLabel": "Return to Home"
 }

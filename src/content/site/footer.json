@@ -1,8 +1,8 @@
 {
   "sectionTitle": "Let's Connect",
   "goatAvatar": {
-    "defaultAvatar": "https://api.dicebear.com/10.x/voxel-art/svg?seed=man",
-    "ownerImage": "/footer-me.webp",
+    "defaultAvatar": "/avatar-default.svg",
+    "ownerImage": "/avatar-default.svg",
     "goatImage": "/Goat.webp",
     "title": "Click to mix!",
     "ariaLabel": "Mix into the GOAT"
@@ -15,23 +15,23 @@
     "maxImageSizeMb": 5,
     "presetChips": [
       "What are the easter eggs?",
-      "What tech stack do you specialize in?",
+      "What tech stack & design tools do you use?",
       "Tell me about your top projects",
-      "Are you available for freelance or hiring?",
+      "What is your work experience?",
       "How can I get in touch with you?"
     ],
     "proceedHintPrefix": "Press",
     "proceedHintKey": "Enter ↵",
     "proceedHintSuffix": "to proceed",
-    "bookCallLabel": "or you can book a call with me",
+    "bookCallLabel": "or send me an email directly",
     "faqResponses": {
-      "easterEggs": "Try clicking the Bone icon in the header to summon the Dog Cursor, clicking the avatar fusion in the footer to trigger the GOAT mix chime, dragging the 3D visitor pass lanyards, browsing Previous Portfolios v1-v3, or hovering the PixelShader portraits.",
-      "techStack": "Jay specializes in Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Python, Figma, Framer Motion, and Three.js / WebGL experiences.",
-      "projects": "Top highlighted projects include Aurora (Modern Fashion E-commerce), Focus Flow (local-first AI productivity OS), Better DevDocs, Monolith Web Design, ALMN, and Mevasa — all showcased on /projects.",
-      "availability": "Yes — Jay is open to freelance product engagements, UI/UX design systems, and full-stack Next.js engineering. You can start a brief on /start-project or book a 15-min call below.",
-      "contact": "You can reach Jay at work@jaysinghchauhan.com, complete the project intake on /start-project, or book a 15-minute intro call directly below.",
-      "imageFallback": "Image attached locally! Note: live AI image analysis requires the original external AI service (unavailable in this frontend reconstruction). You can still email your screenshot directly to work@jaysinghchauhan.com or book a call below.",
-      "defaultFallback": "Live external AI chat is unavailable in this frontend reconstruction, so I’m answering from verified portfolio details: explore case studies on /projects, read guides on /notes, start a brief on /start-project, or email work@jaysinghchauhan.com."
+      "easterEggs": "Try clicking the Bone icon in the header to summon the Dog Cursor, clicking the avatar fusion in the footer to trigger the GOAT mix chime, dragging the 3D visitor pass lanyards, testing the interactive mobile games & landing pages, or hovering the PixelShader hero.",
+      "techStack": "Sunil works across UI/UX & graphic design (Figma, FigJam, Adobe Creative Cloud, Framer, ProtoPie, Canva, Microsoft Office) and application development (React.js, Next.js, React Native, Expo, TypeScript, Tailwind CSS, ShadCN UI, GSAP, Framer Motion, Node.js, Supabase, Firebase, MongoDB, MySQL).",
+      "projects": "Selected projects include Bug Blooms, Volt Matrix, Urban Sprouts, and Siddarth Forex on /projects, alongside Core Volt Matrix HRMS, Visionicx (40+ mobile screens), Karyotica Labs, and interactive fintech campaigns at Intexm Media.",
+      "availability": "Currently Graphic Designer at TekWissen Software Pvt. Ltd. (Dec 2025 – Present), following 3+ years across UI/UX design and frontend engineering (including Intexm Media). Reach out at vsunilkumarvzg@gmail.com or visit /work-with-me and /start-project.",
+      "contact": "You can email Sunil at vsunilkumarvzg@gmail.com, call +91 8790549591, view Behance (behance.net/8fc59bee) or LinkedIn (linkedin.com/in/sunilkumarvzg), or start a brief on /start-project.",
+      "imageFallback": "Image attached locally! Note: automated AI image analysis is disabled in this frontend-only portfolio. You can still email your attachment directly to vsunilkumarvzg@gmail.com.",
+      "defaultFallback": "This interactive FAQ runs locally on verified portfolio data: explore branding & UI work on /projects, view credentials on /resume, send a brief on /start-project, or email vsunilkumarvzg@gmail.com."
     }
   },
   "columns": [
@@ -39,39 +39,44 @@
       "heading": "Are you an HR?",
       "links": [
         {
-          "label": "Linked in",
-          "href": "https://www.linkedin.com/in/jaysinghchauhanexe",
+          "label": "LinkedIn",
+          "href": "https://www.linkedin.com/in/sunilkumarvzg",
           "external": true
         },
         {
           "label": "Email",
-          "href": "mailto:work@jaysinghchauhan.com",
+          "href": "mailto:vsunilkumarvzg@gmail.com",
           "external": false
         },
         {
           "label": "Resume",
           "href": "/resume",
           "external": false
+        },
+        {
+          "label": "Download PDF",
+          "href": "/Sunil_Kumar_Reddy.pdf",
+          "external": true
         }
       ]
     },
     {
-      "heading": "Fellow developer?",
+      "heading": "Explore Work",
       "links": [
         {
-          "label": "Github",
-          "href": "https://github.com/jaysinghchauhanexe",
+          "label": "Behance",
+          "href": "https://www.behance.net/8fc59bee",
           "external": true
         },
         {
-          "label": "Dribbble",
-          "href": "https://dribbble.com/jaysinghchauhanexe",
-          "external": true
+          "label": "Projects",
+          "href": "/projects",
+          "external": false
         },
         {
-          "label": "Linked in",
-          "href": "https://www.linkedin.com/in/jaysinghchauhanexe",
-          "external": true
+          "label": "Work with me",
+          "href": "/work-with-me",
+          "external": false
         }
       ]
     },
@@ -79,26 +84,26 @@
       "heading": "Want to connect?",
       "links": [
         {
-          "label": "Instagram",
-          "href": "https://www.instagram.com/jaychauhan.exe",
-          "external": true
+          "label": "Start a Project",
+          "href": "/start-project",
+          "external": false
         },
         {
-          "label": "Twitter (X)",
-          "href": "https://x.com/jaychauhanexe1",
-          "external": true
+          "label": "+91 8790549591",
+          "href": "tel:+918790549591",
+          "external": false
         },
         {
-          "label": "Discord",
-          "href": "https://discord.com/users/851376020132200459",
-          "external": true
+          "label": "Email",
+          "href": "mailto:vsunilkumarvzg@gmail.com",
+          "external": false
         }
       ]
     }
   ],
   "bottomBar": {
-    "ownerLabel": "Jay Singh Chauhan",
+    "ownerLabel": "V Sunil Kumar Reddy",
     "statusPrefix": "Currently Building",
-    "statusBlurredText": "Nice Try!"
+    "statusBlurredText": "Design Systems"
   }
 }

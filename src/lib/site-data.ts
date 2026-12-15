@@ -13,7 +13,7 @@ export interface SocialLinkItem {
   handle: string;
 }
 
-export const socialLinks: Record<SocialLinkKey, SocialLinkItem> = rawLinks;
+export const socialLinks: Partial<Record<SocialLinkKey, SocialLinkItem>> = rawLinks;
 export const CONTACT_EMAIL = site.contactEmail;
 export const BOOK_CALL_URL = site.bookingUrl;
 

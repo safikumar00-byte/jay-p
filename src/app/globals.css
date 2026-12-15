@@ -436,6 +436,17 @@ section {
   animation: 9s ease-in-out infinite archWavyTop;
 }
 
+/* Hide default OS cursor over desktop fine-pointer eye-cursor interactive previews */
+@media (hover: hover) and (pointer: fine) {
+  [data-eye-cursor="true"] {
+    cursor: none !important;
+  }
+
+  [data-eye-cursor-ignore="true"] {
+    cursor: pointer;
+  }
+}
+
 /* Resume A4 print styling */
 @media print {
   body {

@@ -1,21 +1,21 @@
 {
   "hero": {
-    "bannerImage": "/about-me-banner.webp",
-    "bannerAlt": "Jay Singh Chauhan Workspace Banner — Software Engineer & Designer",
+    "bannerImage": "/mine/brand-gallery/bug-bloons/bug-bloons-application-vineyard-landscape-brand-lockup-01.jpg",
+    "bannerAlt": "Bug Blooms Brand Identity Landscape — Work by V Sunil Kumar Reddy",
     "breadcrumbLabel": "About",
     "title": "About Me",
-    "subtitle": "What I genuinely do",
-    "fallbackAge": "22.86546724",
+    "subtitle": "UI/UX, Brand Design & Dev",
+    "fallbackAge": "",
     "paragraphs": [
-      "I know this page doesn't make sense since I have everything on the Homepage, right? But I still added it since I didn't understand where should I place these information. I didn't wanna add them to homepage, that would have made it too long I believe. So, here I am! Dumping that information on this beloved page.",
-      "Over the past 5+ years, I have engineered custom digital products, interactive canvases, and web experiences across freelance, startup, and client environments. My workflow spans every layer of product creation — from early architectural strategy and wireframing in Figma, to high-performance frontend implementation, custom features, and scalable backend infrastructure."
+      "I’m V Sunil Kumar Reddy, a multidisciplinary UI/UX Designer, Graphic Designer, and Application Developer with 3+ years of hands-on experience bridging brand storytelling, interface systems, and production frontend engineering.",
+      "Across my roles at TekWissen Software Pvt. Ltd. and Intexm Media Private Limited — alongside earlier healthcare administration work at Sagara Durga Hospital and projects like Core Volt Matrix, Visionicx, Karyotica Labs, Urban Sprouts, and Bug Blooms — my focus has stayed consistent: clear communication, thoughtful visual craft, and reliable implementation across Figma, React, Next.js, and React Native."
     ]
   },
   "statistics": [
-    { "value": "5+", "label": "Years Experience" },
-    { "value": "25+", "label": "Production Projects Shipped" },
-    { "value": "100+", "label": "Design System Components" },
-    { "value": "15+", "label": "Technologies Mastered" }
+    { "value": "3+", "label": "Years Experience" },
+    { "value": "10+", "label": "Web & Mobile Projects" },
+    { "value": "40+", "label": "Visionicx Screens" },
+    { "value": "5", "label": "Verified Certifications" }
   ],
   "approach": {
     "title": "Approach",
@@ -93,27 +93,27 @@
     "subtitle": "Technologies & Tools"
   },
   "personalProjects": {
-    "title": "Personal Projects",
-    "subtitle": "Open source & featured tools",
+    "title": "Selected Engagements",
+    "subtitle": "Product & brand case highlights",
     "headers": ["#", "PROJECT", "DETAILS & LINK"],
     "items": [
       {
         "id": "proj-1",
         "number": "01",
-        "title": "Better DevDocs",
-        "summary": "Interactive developer documentation platform built for",
-        "highlight": "seamless technical search, study, and roadmap",
-        "linkLabel": "bdd.jaysinghchauhan.com",
-        "href": "https://bdd.jaysinghchauhan.com/"
+        "title": "Core Volt Matrix",
+        "summary": "Enterprise HRMS product design & React.js/Tailwind frontend (May–Oct 2025) with",
+        "highlight": "reusable design systems and workflow prototypes",
+        "linkLabel": "View on Behance",
+        "href": "https://www.behance.net/gallery/237577437/Core-Volt-Matrix"
       },
       {
         "id": "proj-2",
         "number": "02",
-        "title": "YouTube Feed Manager",
-        "summary": "A clean, distraction-free YouTube feed controller and dashboard built for",
-        "highlight": "curated video consumption and focus",
-        "linkLabel": "GitHub Repository",
-        "href": "https://github.com/jaysinghchauhanexe/youtube-feed-manager"
+        "title": "Urban Sprouts",
+        "summary": "Complete brand identity manual, typography rules, leaf pattern system, and packaging built for",
+        "highlight": "consistent sustainable brand expression",
+        "linkLabel": "View on Behance",
+        "href": "https://www.behance.net/gallery/217229665/Urban-Sprouts"
       }
     ]
   },
@@ -125,47 +125,43 @@
       {
         "id": "craft-1",
         "number": "01",
-        "title": "Full-Stack Architecture",
+        "title": "UI/UX & Design Systems",
         "segments": [
-          { "text": "Designing ", "highlight": false },
-          { "text": "robust, scalable web applications", "highlight": true },
-          { "text": " with React, Next.js, Node.js, and TypeScript. Engineering ", "highlight": false },
-          { "text": "clean data pipelines and API structures", "highlight": true },
-          { "text": ".", "highlight": false }
+          { "text": "Crafting ", "highlight": false },
+          { "text": "user-centered workflows, wireframes, and interactive prototypes", "highlight": true },
+          { "text": " backed by ", "highlight": false },
+          { "text": "accessible, reusable component systems", "highlight": true },
+          { "text": " in Figma, Framer, and ProtoPie.", "highlight": false }
         ]
       },
       {
         "id": "craft-2",
         "number": "02",
-        "title": "UI/UX & Design Systems",
+        "title": "Brand Identity & Visual Comms",
         "segments": [
-          { "text": "Crafting ", "highlight": false },
-          { "text": "intuitive user interfaces", "highlight": true },
-          { "text": ", custom typography hierarchy, micro-animations, and ", "highlight": false },
-          { "text": "reusable component libraries", "highlight": true },
-          { "text": " with obsessive attention to detail.", "highlight": false }
+          { "text": "Building cohesive ", "highlight": false },
+          { "text": "logo systems, brand manuals, packaging, campaign creatives, and enterprise pitch decks", "highlight": true },
+          { "text": " using Adobe Creative Cloud, Canva, and PowerPoint.", "highlight": false }
         ]
       },
       {
         "id": "craft-3",
         "number": "03",
-        "title": "Shaders & Interactive Canvas",
+        "title": "Web & Mobile Engineering",
         "segments": [
-          { "text": "Bringing digital interfaces to life with ", "highlight": false },
-          { "text": "interactive WebGL shaders", "highlight": true },
-          { "text": ", dither matrices, dot-matrix visualizers, and ", "highlight": false },
-          { "text": "hardware-accelerated animations", "highlight": true },
-          { "text": ".", "highlight": false }
+          { "text": "Developing responsive interfaces and cross-platform apps with ", "highlight": false },
+          { "text": "React.js, Next.js, React Native, Expo, TypeScript, and Tailwind CSS", "highlight": true },
+          { "text": " integrated with REST APIs, Supabase, and Firebase.", "highlight": false }
         ]
       },
       {
         "id": "craft-4",
         "number": "04",
-        "title": "End-to-End Product Ownership",
+        "title": "AI-Assisted & Cross-Functional Workflows",
         "segments": [
-          { "text": "Bridging strategy, design, and development to turn concepts into ", "highlight": false },
-          { "text": "shipped, high-performing digital products", "highlight": true },
-          { "text": " optimized for user delight.", "highlight": false }
+          { "text": "Combining ", "highlight": false },
+          { "text": "context engineering and agentic AI workflows", "highlight": true },
+          { "text": " with disciplined operational background in agile product teams and hospital administration.", "highlight": false }
         ]
       }
     ]

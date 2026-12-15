@@ -3,53 +3,67 @@
   "title": "Resume",
   "subtitle": "/ Background & CV",
   "downloadPdfLabel": "Download PDF",
-  "printableHtmlPath": "/jay_singh_chauhan_resume.html",
-  "name": "Jay Singh Chauhan",
-  "roleTitle": "Full Stack Developer & UI UX Designer",
-  "location": "New Delhi, India",
+  "printableHtmlPath": "/Sunil_Kumar_Reddy.pdf",
+  "name": "V Sunil Kumar Reddy",
+  "roleTitle": "UI/UX Designer | Graphic Designer | Application Developer",
+  "location": "Visakhapatnam, India · +91 8790549591",
   "contact": {
     "linkedin": {
-      "label": "linkedin.com/in/jaysinghchauhanexe",
-      "href": "https://www.linkedin.com/in/jaysinghchauhanexe/"
+      "label": "linkedin.com/in/sunilkumarvzg",
+      "href": "https://www.linkedin.com/in/sunilkumarvzg"
     },
     "github": {
-      "label": "github.com/jaysinghchauhanexe",
-      "href": "https://github.com/jaysinghchauhanexe"
+      "label": "behance.net/8fc59bee",
+      "href": "https://www.behance.net/8fc59bee"
     },
     "website": {
-      "label": "jaysinghchauhan.com",
-      "href": "https://jaysinghchauhan.com/"
+      "label": "+91 8790549591",
+      "href": "tel:+918790549591"
     },
     "email": {
-      "label": "work@jaysinghchauhan.com",
-      "href": "mailto:work@jaysinghchauhan.com"
+      "label": "vsunilkumarvzg@gmail.com",
+      "href": "mailto:vsunilkumarvzg@gmail.com"
     }
   },
   "sectionHeadings": {
     "summary": "Summary",
-    "skills": "Skills",
+    "skills": "Skills & Expertise",
     "experience": "Experience",
-    "projects": "Projects",
-    "education": "Education"
+    "projects": "Selected Projects",
+    "education": "Education & Certifications"
   },
-  "summary": "Freelance full-stack software engineer and UI/UX designer with 5+ years of experience and 120+ completed projects. Skilled across front-end and back-end development, with a strong focus on responsive design, intuitive UI/UX, and translating design intent into production-ready interfaces. Adept at delivering high-quality, user-centered products independently.",
+  "summary": "Multidisciplinary Design and Technology Professional with 3+ years of experience across graphic design, UI/UX product design, frontend application development, and digital products — complemented by 3 years of part-time hospital administration experience. Currently working as a Graphic Designer at TekWissen Software Pvt. Ltd. after building fintech interfaces, conversion campaigns, and React/Tailwind applications at Intexm Media Private Limited.",
   "projects": [
     {
-      "title": "Better Reports — Gen AI Business Reporting & Analytics Platform (SaaS)",
+      "title": "VisionariesAI Labs / Visionicx — Enterprise Mobile Application (Oct – Dec 2025 | React Native, Expo, NativeWind)",
       "bullets": [
-        "Developed a full-stack sales analytics platform managing 100,000+ invoices yearly, with advanced comparison reports and multi-filter analytics across products, customers, suppliers, invoice types, and date ranges",
-        "Built the complete frontend + backend architecture with a strong focus on modern UI/UX, performance optimization, scalable data handling, and efficient state management using Zustand, alongside AI-powered insights and real-time data visualizations"
+        "Designed and developed 40+ cross-platform mobile application screens covering inventory and tracking workflows within a 4-week timeline",
+        "Structured scalable mobile components and navigation patterns using React Native, Expo, and NativeWind"
       ]
     },
     {
-      "title": "Think File — Gen AI Retrieval-Augmented Generation (RAG) Application",
+      "title": "Core Volt Matrix — Enterprise HRMS Platform (May – Oct 2025 | Figma, React.js, Tailwind CSS)",
       "bullets": [
-        "Developed a modern file and document management platform with secure storage, fast access, and productivity-focused workflows",
-        "Built the complete frontend + backend with scalable architecture, responsive UI/UX, authentication, and optimized real-time file management"
+        "Designed enterprise HRMS workflows, wireframes, interactive prototypes, and a reusable component design system across core HR operations",
+        "Built modular frontend interfaces in React.js and Tailwind CSS focused on operational clarity and maintainability"
+      ]
+    },
+    {
+      "title": "Karyotica Labs — Brand Experience & Website Revamp (Branding, UI/UX, Next.js)",
+      "bullets": [
+        "Led visual website revamp, responsive product presentation, and information architecture for agricultural biotechnology products",
+        "Produced print-ready marketing collateral and technical visual documentation aligned with product packaging"
+      ]
+    },
+    {
+      "title": "Cross-Device Trade Signal Application (Product Design, Firebase, Supabase)",
+      "bullets": [
+        "Designed data-driven interfaces, real-time market information workflows, and interactive prototypes across devices",
+        "Integrated backend services using Firebase and Supabase to support responsive signal delivery workflows"
       ]
     }
   ],
-  "allProjectsNotePrefix": "View all projects — ",
-  "allProjectsLinkLabel": "jaysinghchauhan.com/projects",
+  "allProjectsNotePrefix": "View selected brand work — ",
+  "allProjectsLinkLabel": "/projects",
   "allProjectsHref": "/projects"
 }

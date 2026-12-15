@@ -40,5 +40,7 @@ export const resumeData = {
   education: education.degrees.map((d) => ({
     degree: d.degree,
     period: d.period || "",
+    institution: d.institution || "",
   })),
+  certifications: education.certifications || [],
 };

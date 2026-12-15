@@ -1,0 +1,2625 @@
+{
+  "sectionTitle": "Curated UI/UX Works",
+  "sectionSubtitle": "Mobile & enterprise Figma case studies",
+  "exploreLabel": "Explore Case Study",
+  "works": [
+    {
+      "id": "figma-credbuddha",
+      "slug": "credbuddha",
+      "title": "CredBuddha",
+      "subtitle": "Mobile Lending & Fintech App",
+      "badgeLabel": "Mobile Case Study",
+      "periodLabel": "Intexm Media",
+      "screenCountLabel": "17 Mobile Screens · 8 Flows",
+      "shortDescription": "End-to-end mobile lending experience covering OTP onboarding, loan discovery feeds, multi-step KYC application workflows, review tracking, and approval/decline outcomes.",
+      "overview": "Designed at Intexm Media Private Limited, CredBuddha streamlines personal loan discovery and application into clear, high-trust mobile steps — from phone OTP authentication and profile creation through offer comparison, KYC verification, and transparent status outcomes.",
+      "role": "UI/UX Designer",
+      "timeline": "June 2023 – April 2025 (Intexm Media)",
+      "platformLabel": "Mobile App (375×812 Portrait)",
+      "deviceType": "phone",
+      "sourceLinks": {
+        "figma": null,
+        "behance": null,
+        "prototype": "https://www.figma.com/proto/L03mwtiwKeLRPx8Ti7SF02/Credbuddha-v-2--Copy-?node-id=4800-2214&starting-point-node-id=3209%3A1361&t=sqvCogTfqOyBJiIm-1",
+        "prototypeLabel": "View Interactive Prototype",
+        "figmaEmbed": "https://embed.figma.com/design/L03mwtiwKeLRPx8Ti7SF02/Credbuddha-v-2--Copy-?node-id=19-1855&embed-host=share"
+      },
+      "thumbnail": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
+      "previewScreens": [
+        "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
+        "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
+        "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
+        "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg"
+      ],
+      "tools": [
+        "Figma",
+        "User Flows",
+        "Design Systems",
+        "Mobile UI"
+      ],
+      "focusAreas": [
+        "Low-friction OTP onboarding and profile registration",
+        "Transparent loan offer comparison and card discovery",
+        "Guided multi-step KYC and personal details collection",
+        "Clear pending, approved, and declined state feedback"
+      ],
+      "highlights": [
+        "17 verified mobile screens structured across 8 core user flows",
+        "Dedicated state designs for Pending Review, Approved, and Declined outcomes",
+        "Unified account profile, editing, and referral bonus hub"
+      ],
+      "userFlows": [
+        {
+          "id": "onboarding",
+          "step": "01",
+          "title": "Onboarding",
+          "description": "Welcome and product introduction flow for first-time borrowers.",
+          "categoryId": "onboarding",
+          "screenCount": 1
+        },
+        {
+          "id": "authentication",
+          "step": "02",
+          "title": "Authentication",
+          "description": "Mobile number login and OTP verification steps.",
+          "categoryId": "authentication",
+          "screenCount": 2
+        },
+        {
+          "id": "registration",
+          "step": "03",
+          "title": "Registration",
+          "description": "New borrower profile setup and registration confirmation.",
+          "categoryId": "registration",
+          "screenCount": 2
+        },
+        {
+          "id": "loan-discovery",
+          "step": "04",
+          "title": "Loan Discovery",
+          "description": "Borrower dashboard feed, tailored loan offers, and credit card promotions.",
+          "categoryId": "loan-discovery",
+          "screenCount": 3
+        },
+        {
+          "id": "loan-application",
+          "step": "05",
+          "title": "Loan Application",
+          "description": "Multi-step loan terms selection, personal details, and KYC verification.",
+          "categoryId": "loan-application",
+          "screenCount": 3
+        },
+        {
+          "id": "application-status",
+          "step": "06",
+          "title": "Application Status",
+          "description": "Real-time under-review and verification status tracking.",
+          "categoryId": "application-status",
+          "screenCount": 1
+        },
+        {
+          "id": "loan-outcomes",
+          "step": "07",
+          "title": "Loan Outcomes",
+          "description": "Clear approved and declined decision feedback screens.",
+          "categoryId": "loan-outcomes",
+          "screenCount": 2
+        },
+        {
+          "id": "account-management",
+          "step": "08",
+          "title": "Account Management",
+          "description": "Borrower profile overview, edit profile form, and referral hub.",
+          "categoryId": "account-management",
+          "screenCount": 3
+        }
+      ],
+      "stateFlows": [
+        {
+          "id": "cb-auth-flow",
+          "title": "Onboarding to Verified Sign-In",
+          "description": "Progressive phone-number verification transitioning from welcome intro into OTP entry and confirmed registration.",
+          "states": [
+            {
+              "label": "Welcome",
+              "caption": "Onboarding Intro",
+              "src": "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
+              "alt": "CredBuddha Welcome screen",
+              "device": "phone"
+            },
+            {
+              "label": "Phone Login",
+              "caption": "Number Entry",
+              "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
+              "alt": "CredBuddha Phone Login screen",
+              "device": "phone"
+            },
+            {
+              "label": "OTP Check",
+              "caption": "Code Verification",
+              "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
+              "alt": "CredBuddha OTP Verification screen",
+              "device": "phone"
+            },
+            {
+              "label": "Confirmed",
+              "caption": "Registration Complete",
+              "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
+              "alt": "CredBuddha Registration Success screen",
+              "device": "phone"
+            }
+          ]
+        },
+        {
+          "id": "cb-outcome-flow",
+          "title": "Application Review & Decision States",
+          "description": "Explicit visual hierarchy distinguishing pending underwriting checks from final loan approval or decline states.",
+          "states": [
+            {
+              "label": "In Review",
+              "caption": "Application Pending",
+              "src": "/mine/figma/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
+              "alt": "CredBuddha Application Pending screen",
+              "device": "phone"
+            },
+            {
+              "label": "Approved",
+              "caption": "Loan Approved",
+              "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
+              "alt": "CredBuddha Loan Approved screen",
+              "device": "phone"
+            },
+            {
+              "label": "Declined",
+              "caption": "Loan Declined",
+              "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
+              "alt": "CredBuddha Loan Declined screen",
+              "device": "phone"
+            }
+          ]
+        }
+      ],
+      "screenCategories": [
+        {
+          "id": "onboarding",
+          "label": "Onboarding",
+          "description": "Welcome and product introduction flow for first-time borrowers.",
+          "screens": [
+            {
+              "id": "onboarding-1",
+              "title": "Onboarding Welcome Default",
+              "description": "Onboarding screen: Onboarding Welcome Default",
+              "src": "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
+              "alt": "Onboarding Welcome Default (phone)",
+              "device": "phone",
+              "category": "onboarding"
+            }
+          ]
+        },
+        {
+          "id": "authentication",
+          "label": "Authentication",
+          "description": "Mobile number login and OTP verification steps.",
+          "screens": [
+            {
+              "id": "authentication-1",
+              "title": "Auth OTP Verification Default",
+              "description": "Authentication screen: Auth OTP Verification Default",
+              "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
+              "alt": "Auth OTP Verification Default (phone)",
+              "device": "phone",
+              "category": "authentication"
+            },
+            {
+              "id": "authentication-2",
+              "title": "Auth Phone Login Default",
+              "description": "Authentication screen: Auth Phone Login Default",
+              "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
+              "alt": "Auth Phone Login Default (phone)",
+              "device": "phone",
+              "category": "authentication"
+            }
+          ]
+        },
+        {
+          "id": "registration",
+          "label": "Registration",
+          "description": "New borrower profile setup and registration confirmation.",
+          "screens": [
+            {
+              "id": "registration-1",
+              "title": "Registration Profile Create Default",
+              "description": "Registration screen: Registration Profile Create Default",
+              "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-profile-create-default-01.jpg",
+              "alt": "Registration Profile Create Default (phone)",
+              "device": "phone",
+              "category": "registration"
+            },
+            {
+              "id": "registration-2",
+              "title": "Registration Success Confirmed",
+              "description": "Registration screen: Registration Success Confirmed",
+              "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
+              "alt": "Registration Success Confirmed (phone)",
+              "device": "phone",
+              "category": "registration"
+            }
+          ]
+        },
+        {
+          "id": "loan-discovery",
+          "label": "Loan Discovery",
+          "description": "Borrower dashboard feed, tailored loan offers, and credit card promotions.",
+          "screens": [
+            {
+              "id": "loan-discovery-1",
+              "title": "Loan Discovery Creditcard Promo Default",
+              "description": "Loan Discovery screen: Loan Discovery Creditcard Promo Default",
+              "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-creditcard-promo-default-03.jpg",
+              "alt": "Loan Discovery Creditcard Promo Default (phone)",
+              "device": "phone",
+              "category": "loan-discovery"
+            },
+            {
+              "id": "loan-discovery-2",
+              "title": "Loan Discovery Dashboard Feed Default",
+              "description": "Loan Discovery screen: Loan Discovery Dashboard Feed Default",
+              "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
+              "alt": "Loan Discovery Dashboard Feed Default (phone)",
+              "device": "phone",
+              "category": "loan-discovery"
+            },
+            {
+              "id": "loan-discovery-3",
+              "title": "Loan Discovery Offers Default",
+              "description": "Loan Discovery screen: Loan Discovery Offers Default",
+              "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-offers-default-02.jpg",
+              "alt": "Loan Discovery Offers Default (phone)",
+              "device": "phone",
+              "category": "loan-discovery"
+            }
+          ]
+        },
+        {
+          "id": "loan-application",
+          "label": "Loan Application",
+          "description": "Multi-step loan terms selection, personal details, and KYC verification.",
+          "screens": [
+            {
+              "id": "loan-application-1",
+              "title": "Loan Application KYC Verification Step",
+              "description": "Loan Application screen: Loan Application KYC Verification Step",
+              "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
+              "alt": "Loan Application KYC Verification Step (phone)",
+              "device": "phone",
+              "category": "loan-application"
+            },
+            {
+              "id": "loan-application-2",
+              "title": "Loan Application Personal Details Step",
+              "description": "Loan Application screen: Loan Application Personal Details Step",
+              "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-personal-details-step-02.jpg",
+              "alt": "Loan Application Personal Details Step (phone)",
+              "device": "phone",
+              "category": "loan-application"
+            },
+            {
+              "id": "loan-application-3",
+              "title": "Loan Application Terms Selection Default",
+              "description": "Loan Application screen: Loan Application Terms Selection Default",
+              "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-terms-selection-default-01.jpg",
+              "alt": "Loan Application Terms Selection Default (phone)",
+              "device": "phone",
+              "category": "loan-application"
+            }
+          ]
+        },
+        {
+          "id": "application-status",
+          "label": "Application Status",
+          "description": "Real-time under-review and verification status tracking.",
+          "screens": [
+            {
+              "id": "application-status-1",
+              "title": "Application Review Pending",
+              "description": "Application Status screen: Application Review Pending",
+              "src": "/mine/figma/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
+              "alt": "Application Review Pending (phone)",
+              "device": "phone",
+              "category": "application-status"
+            }
+          ]
+        },
+        {
+          "id": "loan-outcomes",
+          "label": "Loan Outcomes",
+          "description": "Clear approved and declined decision feedback screens.",
+          "screens": [
+            {
+              "id": "loan-outcomes-1",
+              "title": "Loan Outcome Approved",
+              "description": "Loan Outcomes screen: Loan Outcome Approved",
+              "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
+              "alt": "Loan Outcome Approved (phone)",
+              "device": "phone",
+              "category": "loan-outcomes"
+            },
+            {
+              "id": "loan-outcomes-2",
+              "title": "Loan Outcome Declined",
+              "description": "Loan Outcomes screen: Loan Outcome Declined",
+              "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
+              "alt": "Loan Outcome Declined (phone)",
+              "device": "phone",
+              "category": "loan-outcomes"
+            }
+          ]
+        },
+        {
+          "id": "account-management",
+          "label": "Account Management",
+          "description": "Borrower profile overview, edit profile form, and referral hub.",
+          "screens": [
+            {
+              "id": "account-management-1",
+              "title": "Account Management Edit Profile Form",
+              "description": "Account Management screen: Account Management Edit Profile Form",
+              "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-edit-profile-form-02.jpg",
+              "alt": "Account Management Edit Profile Form (phone)",
+              "device": "phone",
+              "category": "account-management"
+            },
+            {
+              "id": "account-management-2",
+              "title": "Account Management Profile Overview Default",
+              "description": "Account Management screen: Account Management Profile Overview Default",
+              "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-profile-overview-default-01.jpg",
+              "alt": "Account Management Profile Overview Default (phone)",
+              "device": "phone",
+              "category": "account-management"
+            },
+            {
+              "id": "account-management-3",
+              "title": "Account Management Referral Bonus Hub",
+              "description": "Account Management screen: Account Management Referral Bonus Hub",
+              "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-referral-bonus-hub-03.jpg",
+              "alt": "Account Management Referral Bonus Hub (phone)",
+              "device": "phone",
+              "category": "account-management"
+            }
+          ]
+        }
+      ],
+      "interactiveScreens": [
+        {
+          "id": "onboarding-1",
+          "title": "Onboarding Welcome Default",
+          "description": "Onboarding screen: Onboarding Welcome Default",
+          "src": "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
+          "alt": "Onboarding Welcome Default (phone)",
+          "device": "phone",
+          "category": "onboarding"
+        },
+        {
+          "id": "authentication-1",
+          "title": "Auth OTP Verification Default",
+          "description": "Authentication screen: Auth OTP Verification Default",
+          "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
+          "alt": "Auth OTP Verification Default (phone)",
+          "device": "phone",
+          "category": "authentication"
+        },
+        {
+          "id": "authentication-2",
+          "title": "Auth Phone Login Default",
+          "description": "Authentication screen: Auth Phone Login Default",
+          "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
+          "alt": "Auth Phone Login Default (phone)",
+          "device": "phone",
+          "category": "authentication"
+        },
+        {
+          "id": "registration-1",
+          "title": "Registration Profile Create Default",
+          "description": "Registration screen: Registration Profile Create Default",
+          "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-profile-create-default-01.jpg",
+          "alt": "Registration Profile Create Default (phone)",
+          "device": "phone",
+          "category": "registration"
+        },
+        {
+          "id": "registration-2",
+          "title": "Registration Success Confirmed",
+          "description": "Registration screen: Registration Success Confirmed",
+          "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
+          "alt": "Registration Success Confirmed (phone)",
+          "device": "phone",
+          "category": "registration"
+        },
+        {
+          "id": "loan-discovery-1",
+          "title": "Loan Discovery Creditcard Promo Default",
+          "description": "Loan Discovery screen: Loan Discovery Creditcard Promo Default",
+          "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-creditcard-promo-default-03.jpg",
+          "alt": "Loan Discovery Creditcard Promo Default (phone)",
+          "device": "phone",
+          "category": "loan-discovery"
+        },
+        {
+          "id": "loan-discovery-2",
+          "title": "Loan Discovery Dashboard Feed Default",
+          "description": "Loan Discovery screen: Loan Discovery Dashboard Feed Default",
+          "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
+          "alt": "Loan Discovery Dashboard Feed Default (phone)",
+          "device": "phone",
+          "category": "loan-discovery"
+        },
+        {
+          "id": "loan-discovery-3",
+          "title": "Loan Discovery Offers Default",
+          "description": "Loan Discovery screen: Loan Discovery Offers Default",
+          "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-offers-default-02.jpg",
+          "alt": "Loan Discovery Offers Default (phone)",
+          "device": "phone",
+          "category": "loan-discovery"
+        },
+        {
+          "id": "loan-application-1",
+          "title": "Loan Application KYC Verification Step",
+          "description": "Loan Application screen: Loan Application KYC Verification Step",
+          "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
+          "alt": "Loan Application KYC Verification Step (phone)",
+          "device": "phone",
+          "category": "loan-application"
+        },
+        {
+          "id": "loan-application-2",
+          "title": "Loan Application Personal Details Step",
+          "description": "Loan Application screen: Loan Application Personal Details Step",
+          "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-personal-details-step-02.jpg",
+          "alt": "Loan Application Personal Details Step (phone)",
+          "device": "phone",
+          "category": "loan-application"
+        },
+        {
+          "id": "loan-application-3",
+          "title": "Loan Application Terms Selection Default",
+          "description": "Loan Application screen: Loan Application Terms Selection Default",
+          "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-terms-selection-default-01.jpg",
+          "alt": "Loan Application Terms Selection Default (phone)",
+          "device": "phone",
+          "category": "loan-application"
+        },
+        {
+          "id": "application-status-1",
+          "title": "Application Review Pending",
+          "description": "Application Status screen: Application Review Pending",
+          "src": "/mine/figma/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
+          "alt": "Application Review Pending (phone)",
+          "device": "phone",
+          "category": "application-status"
+        },
+        {
+          "id": "loan-outcomes-1",
+          "title": "Loan Outcome Approved",
+          "description": "Loan Outcomes screen: Loan Outcome Approved",
+          "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
+          "alt": "Loan Outcome Approved (phone)",
+          "device": "phone",
+          "category": "loan-outcomes"
+        },
+        {
+          "id": "loan-outcomes-2",
+          "title": "Loan Outcome Declined",
+          "description": "Loan Outcomes screen: Loan Outcome Declined",
+          "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
+          "alt": "Loan Outcome Declined (phone)",
+          "device": "phone",
+          "category": "loan-outcomes"
+        },
+        {
+          "id": "account-management-1",
+          "title": "Account Management Edit Profile Form",
+          "description": "Account Management screen: Account Management Edit Profile Form",
+          "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-edit-profile-form-02.jpg",
+          "alt": "Account Management Edit Profile Form (phone)",
+          "device": "phone",
+          "category": "account-management"
+        },
+        {
+          "id": "account-management-2",
+          "title": "Account Management Profile Overview Default",
+          "description": "Account Management screen: Account Management Profile Overview Default",
+          "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-profile-overview-default-01.jpg",
+          "alt": "Account Management Profile Overview Default (phone)",
+          "device": "phone",
+          "category": "account-management"
+        },
+        {
+          "id": "account-management-3",
+          "title": "Account Management Referral Bonus Hub",
+          "description": "Account Management screen: Account Management Referral Bonus Hub",
+          "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-referral-bonus-hub-03.jpg",
+          "alt": "Account Management Referral Bonus Hub (phone)",
+          "device": "phone",
+          "category": "account-management"
+        }
+      ],
+      "missingAssetsNote": null,
+      "missingMobileNotice": null,
+      "seo": {
+        "title": "CredBuddha Mobile UI/UX Case Study | V Sunil Kumar Reddy",
+        "description": "17 mobile fintech screens across 8 borrower flows including onboarding, loan discovery, KYC application, and decision state outcomes."
+      }
+    },
+    {
+      "id": "figma-turbopaisa",
+      "slug": "turbopaisa",
+      "title": "TurboPaisa",
+      "subtitle": "Gamified Fintech & Rewards App",
+      "badgeLabel": "Mobile Case Study",
+      "periodLabel": "Intexm Media",
+      "screenCountLabel": "18 Mobile Screens · 12 Flows",
+      "shortDescription": "Gamified fintech and rewards mobile UI designed with multilingual onboarding, daily challenge loops, scratch cards, prize spin wheels, referral journeys, and payout wallet flows.",
+      "overview": "Designed at Intexm Media Private Limited, TurboPaisa combines engagement mechanics — weekly challenges, scratch cards, and spin-the-wheel rewards — with straightforward wallet balances, transaction history, and guided payout workflows.",
+      "role": "UI/UX Designer",
+      "timeline": "June 2023 – April 2025 (Intexm Media)",
+      "platformLabel": "Mobile App (iOS/Android Portrait)",
+      "deviceType": "phone",
+      "sourceLinks": {
+        "figma": null,
+        "behance": null,
+        "prototype": "https://www.figma.com/proto/HvtFw171Xxz7oVaqDQHIGC/TurboPaisa-Mobile-App--Copy-?node-id=6184-22012&t=TpodZaIcTiYLcK4H-1&scaling=min-zoom&content-scaling=fixed&page-id=6184%3A7417&starting-point-node-id=6184%3A22012",
+        "prototypeLabel": "View Interactive Prototype",
+        "figmaEmbed": "https://embed.figma.com/design/HvtFw171Xxz7oVaqDQHIGC/TurboPaisa-Mobile-App--Copy-?node-id=6184-22012&embed-host=share"
+      },
+      "thumbnail": "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+      "previewScreens": [
+        "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
+        "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+        "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
+        "/mine/figma/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg"
+      ],
+      "tools": [
+        "Figma",
+        "Gamification UX",
+        "Prototyping",
+        "Mobile UI"
+      ],
+      "focusAreas": [
+        "Multilingual onboarding and referral-assisted signup",
+        "Engaging micro-loops: spin wheel, scratch cards, weekly challenges",
+        "Clear wallet ledger and step-by-step withdrawal confirmation",
+        "WhatsApp referral sharing guidance for organic growth"
+      ],
+      "highlights": [
+        "18 verified mobile screens spanning 12 product modules",
+        "Complete spin-wheel interactive & celebration state transitions",
+        "Dedicated withdrawal processing, ledger, and update dialog states"
+      ],
+      "userFlows": [
+        {
+          "id": "onboarding",
+          "step": "01",
+          "title": "Onboarding",
+          "description": "Splash entry, promotional feature carousel, and language picker.",
+          "categoryId": "onboarding",
+          "screenCount": 3
+        },
+        {
+          "id": "authentication",
+          "step": "02",
+          "title": "Authentication",
+          "description": "Phone login and referral-enabled account signup flows.",
+          "categoryId": "authentication",
+          "screenCount": 2
+        },
+        {
+          "id": "home-dashboard",
+          "step": "03",
+          "title": "Rewards Home",
+          "description": "Central rewards dashboard surfacing daily earning tasks and quick actions.",
+          "categoryId": "home-dashboard",
+          "screenCount": 1
+        },
+        {
+          "id": "challenges",
+          "step": "04",
+          "title": "Challenges",
+          "description": "Weekly milestone challenges with progress indicators.",
+          "categoryId": "challenges",
+          "screenCount": 1
+        },
+        {
+          "id": "scratch-cards",
+          "step": "05",
+          "title": "Scratch Cards",
+          "description": "Interactive scratch-card reward reveal state.",
+          "categoryId": "scratch-cards",
+          "screenCount": 1
+        },
+        {
+          "id": "spin-wheel",
+          "step": "06",
+          "title": "Spin Wheel",
+          "description": "Gamified lucky spin wheel and reward celebration modal.",
+          "categoryId": "spin-wheel",
+          "screenCount": 2
+        },
+        {
+          "id": "referrals",
+          "step": "07",
+          "title": "Referrals",
+          "description": "Invite hub and WhatsApp referral sharing walkthrough.",
+          "categoryId": "referrals",
+          "screenCount": 2
+        },
+        {
+          "id": "wallet",
+          "step": "08",
+          "title": "Wallet",
+          "description": "Unified cash & coin balance wallet view.",
+          "categoryId": "wallet",
+          "screenCount": 1
+        },
+        {
+          "id": "transactions",
+          "step": "09",
+          "title": "Transactions",
+          "description": "Itemized earning and redemption ledger history.",
+          "categoryId": "transactions",
+          "screenCount": 1
+        },
+        {
+          "id": "withdrawals",
+          "step": "10",
+          "title": "Withdrawals",
+          "description": "Payout request details and pending withdrawal tracking.",
+          "categoryId": "withdrawals",
+          "screenCount": 2
+        },
+        {
+          "id": "account",
+          "step": "11",
+          "title": "Account",
+          "description": "User profile and app settings overview.",
+          "categoryId": "account",
+          "screenCount": 1
+        },
+        {
+          "id": "system",
+          "step": "12",
+          "title": "System States",
+          "description": "In-app update dialog and system prompts.",
+          "categoryId": "system",
+          "screenCount": 1
+        }
+      ],
+      "stateFlows": [
+        {
+          "id": "tp-spin-loop",
+          "title": "Spin Wheel & Reward Loop",
+          "description": "Interactive reward progression from ready spin wheel into celebration feedback.",
+          "states": [
+            {
+              "label": "Home Hub",
+              "caption": "Rewards Dashboard",
+              "src": "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+              "alt": "TurboPaisa Home Rewards Dashboard",
+              "device": "phone"
+            },
+            {
+              "label": "Spin Ready",
+              "caption": "Wheel Default State",
+              "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
+              "alt": "TurboPaisa Spin Wheel Default",
+              "device": "phone"
+            },
+            {
+              "label": "Winner",
+              "caption": "Result Celebration",
+              "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
+              "alt": "TurboPaisa Spin Result Celebration",
+              "device": "phone"
+            }
+          ]
+        },
+        {
+          "id": "tp-payout-flow",
+          "title": "Wallet to Withdrawal Processing",
+          "description": "Transparent financial progression from balance overview to withdrawal details and pending payout status.",
+          "states": [
+            {
+              "label": "Wallet",
+              "caption": "Balance Overview",
+              "src": "/mine/figma/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
+              "alt": "TurboPaisa Wallet Balance",
+              "device": "phone"
+            },
+            {
+              "label": "Payout",
+              "caption": "Withdrawal Details",
+              "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
+              "alt": "TurboPaisa Withdrawal Details",
+              "device": "phone"
+            },
+            {
+              "label": "Pending",
+              "caption": "Processing Status",
+              "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
+              "alt": "TurboPaisa Withdrawal Processing Pending",
+              "device": "phone"
+            }
+          ]
+        }
+      ],
+      "screenCategories": [
+        {
+          "id": "onboarding",
+          "label": "Onboarding",
+          "description": "Splash entry, promotional feature carousel, and language picker.",
+          "screens": [
+            {
+              "id": "onboarding-1",
+              "title": "Onboarding Language Picker Selection",
+              "description": "Onboarding screen: Onboarding Language Picker Selection",
+              "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-language-picker-selection-03.jpg",
+              "alt": "Onboarding Language Picker Selection (phone)",
+              "device": "phone",
+              "category": "onboarding"
+            },
+            {
+              "id": "onboarding-2",
+              "title": "Onboarding Promo Carousel Hero",
+              "description": "Onboarding screen: Onboarding Promo Carousel Hero",
+              "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
+              "alt": "Onboarding Promo Carousel Hero (phone)",
+              "device": "phone",
+              "category": "onboarding"
+            },
+            {
+              "id": "onboarding-3",
+              "title": "Onboarding Splash Default",
+              "description": "Onboarding screen: Onboarding Splash Default",
+              "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-splash-default-01.jpg",
+              "alt": "Onboarding Splash Default (phone)",
+              "device": "phone",
+              "category": "onboarding"
+            }
+          ]
+        },
+        {
+          "id": "authentication",
+          "label": "Authentication",
+          "description": "Phone login and referral-enabled account signup flows.",
+          "screens": [
+            {
+              "id": "authentication-1",
+              "title": "Auth Login Default",
+              "description": "Authentication screen: Auth Login Default",
+              "src": "/mine/figma/turbopaisa/screens/authentication/turbopaisa-auth-login-default-01.jpg",
+              "alt": "Auth Login Default (phone)",
+              "device": "phone",
+              "category": "authentication"
+            },
+            {
+              "id": "authentication-2",
+              "title": "Auth Signup Referral Form",
+              "description": "Authentication screen: Auth Signup Referral Form",
+              "src": "/mine/figma/turbopaisa/screens/authentication/turbopaisa-auth-signup-referral-form-02.jpg",
+              "alt": "Auth Signup Referral Form (phone)",
+              "device": "phone",
+              "category": "authentication"
+            }
+          ]
+        },
+        {
+          "id": "home-dashboard",
+          "label": "Rewards Home",
+          "description": "Central rewards dashboard surfacing daily earning tasks and quick actions.",
+          "screens": [
+            {
+              "id": "home-dashboard-1",
+              "title": "Home Rewards Dashboard Default",
+              "description": "Rewards Home screen: Home Rewards Dashboard Default",
+              "src": "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+              "alt": "Home Rewards Dashboard Default (phone)",
+              "device": "phone",
+              "category": "home-dashboard"
+            }
+          ]
+        },
+        {
+          "id": "challenges",
+          "label": "Challenges",
+          "description": "Weekly milestone challenges with progress indicators.",
+          "screens": [
+            {
+              "id": "challenges-1",
+              "title": "Challenges Weekly Milestones Progress",
+              "description": "Challenges screen: Challenges Weekly Milestones Progress",
+              "src": "/mine/figma/turbopaisa/screens/challenges/turbopaisa-challenges-weekly-milestones-progress-01.jpg",
+              "alt": "Challenges Weekly Milestones Progress (phone)",
+              "device": "phone",
+              "category": "challenges"
+            }
+          ]
+        },
+        {
+          "id": "scratch-cards",
+          "label": "Scratch Cards",
+          "description": "Interactive scratch-card reward reveal state.",
+          "screens": [
+            {
+              "id": "scratch-cards-1",
+              "title": "Tasks Scratch Card Ready",
+              "description": "Scratch Cards screen: Tasks Scratch Card Ready",
+              "src": "/mine/figma/turbopaisa/screens/scratch-cards/turbopaisa-tasks-scratch-card-ready-01.jpg",
+              "alt": "Tasks Scratch Card Ready (phone)",
+              "device": "phone",
+              "category": "scratch-cards"
+            }
+          ]
+        },
+        {
+          "id": "spin-wheel",
+          "label": "Spin Wheel",
+          "description": "Gamified lucky spin wheel and reward celebration modal.",
+          "screens": [
+            {
+              "id": "spin-wheel-1",
+              "title": "Games Spin Result Celebration",
+              "description": "Spin Wheel screen: Games Spin Result Celebration",
+              "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
+              "alt": "Games Spin Result Celebration (phone)",
+              "device": "phone",
+              "category": "spin-wheel"
+            },
+            {
+              "id": "spin-wheel-2",
+              "title": "Games Spin Wheel Default",
+              "description": "Spin Wheel screen: Games Spin Wheel Default",
+              "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
+              "alt": "Games Spin Wheel Default (phone)",
+              "device": "phone",
+              "category": "spin-wheel"
+            }
+          ]
+        },
+        {
+          "id": "referrals",
+          "label": "Referrals",
+          "description": "Invite hub and WhatsApp referral sharing walkthrough.",
+          "screens": [
+            {
+              "id": "referrals-1",
+              "title": "Referrals Invite Hub Default",
+              "description": "Referrals screen: Referrals Invite Hub Default",
+              "src": "/mine/figma/turbopaisa/screens/referrals/turbopaisa-referrals-invite-hub-default-01.jpg",
+              "alt": "Referrals Invite Hub Default (phone)",
+              "device": "phone",
+              "category": "referrals"
+            },
+            {
+              "id": "referrals-2",
+              "title": "Referrals Whatsapp Share Tutorial",
+              "description": "Referrals screen: Referrals Whatsapp Share Tutorial",
+              "src": "/mine/figma/turbopaisa/screens/referrals/turbopaisa-referrals-whatsapp-share-tutorial-02.jpg",
+              "alt": "Referrals Whatsapp Share Tutorial (phone)",
+              "device": "phone",
+              "category": "referrals"
+            }
+          ]
+        },
+        {
+          "id": "wallet",
+          "label": "Wallet",
+          "description": "Unified cash & coin balance wallet view.",
+          "screens": [
+            {
+              "id": "wallet-1",
+              "title": "Wallet Balance Default",
+              "description": "Wallet screen: Wallet Balance Default",
+              "src": "/mine/figma/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
+              "alt": "Wallet Balance Default (phone)",
+              "device": "phone",
+              "category": "wallet"
+            }
+          ]
+        },
+        {
+          "id": "transactions",
+          "label": "Transactions",
+          "description": "Itemized earning and redemption ledger history.",
+          "screens": [
+            {
+              "id": "transactions-1",
+              "title": "Wallet Transaction History Ledger",
+              "description": "Transactions screen: Wallet Transaction History Ledger",
+              "src": "/mine/figma/turbopaisa/screens/transactions/turbopaisa-wallet-transaction-history-ledger-01.jpg",
+              "alt": "Wallet Transaction History Ledger (phone)",
+              "device": "phone",
+              "category": "transactions"
+            }
+          ]
+        },
+        {
+          "id": "withdrawals",
+          "label": "Withdrawals",
+          "description": "Payout request details and pending withdrawal tracking.",
+          "screens": [
+            {
+              "id": "withdrawals-1",
+              "title": "Wallet Withdrawal Details Payout",
+              "description": "Withdrawals screen: Wallet Withdrawal Details Payout",
+              "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
+              "alt": "Wallet Withdrawal Details Payout (phone)",
+              "device": "phone",
+              "category": "withdrawals"
+            },
+            {
+              "id": "withdrawals-2",
+              "title": "Wallet Withdrawal Processing Pending",
+              "description": "Withdrawals screen: Wallet Withdrawal Processing Pending",
+              "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
+              "alt": "Wallet Withdrawal Processing Pending (phone)",
+              "device": "phone",
+              "category": "withdrawals"
+            }
+          ]
+        },
+        {
+          "id": "account",
+          "label": "Account",
+          "description": "User profile and app settings overview.",
+          "screens": [
+            {
+              "id": "account-1",
+              "title": "Account Profile Settings Overview",
+              "description": "Account screen: Account Profile Settings Overview",
+              "src": "/mine/figma/turbopaisa/screens/account/turbopaisa-account-profile-settings-overview-01.jpg",
+              "alt": "Account Profile Settings Overview (phone)",
+              "device": "phone",
+              "category": "account"
+            }
+          ]
+        },
+        {
+          "id": "system",
+          "label": "System States",
+          "description": "In-app update dialog and system prompts.",
+          "screens": [
+            {
+              "id": "system-1",
+              "title": "System App Update Dialog Prompt",
+              "description": "System States screen: System App Update Dialog Prompt",
+              "src": "/mine/figma/turbopaisa/screens/system/turbopaisa-system-app-update-dialog-prompt-01.jpg",
+              "alt": "System App Update Dialog Prompt (phone)",
+              "device": "phone",
+              "category": "system"
+            }
+          ]
+        }
+      ],
+      "interactiveScreens": [
+        {
+          "id": "onboarding-1",
+          "title": "Onboarding Language Picker Selection",
+          "description": "Onboarding screen: Onboarding Language Picker Selection",
+          "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-language-picker-selection-03.jpg",
+          "alt": "Onboarding Language Picker Selection (phone)",
+          "device": "phone",
+          "category": "onboarding"
+        },
+        {
+          "id": "onboarding-2",
+          "title": "Onboarding Promo Carousel Hero",
+          "description": "Onboarding screen: Onboarding Promo Carousel Hero",
+          "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
+          "alt": "Onboarding Promo Carousel Hero (phone)",
+          "device": "phone",
+          "category": "onboarding"
+        },
+        {
+          "id": "onboarding-3",
+          "title": "Onboarding Splash Default",
+          "description": "Onboarding screen: Onboarding Splash Default",
+          "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-splash-default-01.jpg",
+          "alt": "Onboarding Splash Default (phone)",
+          "device": "phone",
+          "category": "onboarding"
+        },
+        {
+          "id": "authentication-1",
+          "title": "Auth Login Default",
+          "description": "Authentication screen: Auth Login Default",
+          "src": "/mine/figma/turbopaisa/screens/authentication/turbopaisa-auth-login-default-01.jpg",
+          "alt": "Auth Login Default (phone)",
+          "device": "phone",
+          "category": "authentication"
+        },
+        {
+          "id": "authentication-2",
+          "title": "Auth Signup Referral Form",
+          "description": "Authentication screen: Auth Signup Referral Form",
+          "src": "/mine/figma/turbopaisa/screens/authentication/turbopaisa-auth-signup-referral-form-02.jpg",
+          "alt": "Auth Signup Referral Form (phone)",
+          "device": "phone",
+          "category": "authentication"
+        },
+        {
+          "id": "home-dashboard-1",
+          "title": "Home Rewards Dashboard Default",
+          "description": "Rewards Home screen: Home Rewards Dashboard Default",
+          "src": "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+          "alt": "Home Rewards Dashboard Default (phone)",
+          "device": "phone",
+          "category": "home-dashboard"
+        },
+        {
+          "id": "challenges-1",
+          "title": "Challenges Weekly Milestones Progress",
+          "description": "Challenges screen: Challenges Weekly Milestones Progress",
+          "src": "/mine/figma/turbopaisa/screens/challenges/turbopaisa-challenges-weekly-milestones-progress-01.jpg",
+          "alt": "Challenges Weekly Milestones Progress (phone)",
+          "device": "phone",
+          "category": "challenges"
+        },
+        {
+          "id": "scratch-cards-1",
+          "title": "Tasks Scratch Card Ready",
+          "description": "Scratch Cards screen: Tasks Scratch Card Ready",
+          "src": "/mine/figma/turbopaisa/screens/scratch-cards/turbopaisa-tasks-scratch-card-ready-01.jpg",
+          "alt": "Tasks Scratch Card Ready (phone)",
+          "device": "phone",
+          "category": "scratch-cards"
+        },
+        {
+          "id": "spin-wheel-1",
+          "title": "Games Spin Result Celebration",
+          "description": "Spin Wheel screen: Games Spin Result Celebration",
+          "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
+          "alt": "Games Spin Result Celebration (phone)",
+          "device": "phone",
+          "category": "spin-wheel"
+        },
+        {
+          "id": "spin-wheel-2",
+          "title": "Games Spin Wheel Default",
+          "description": "Spin Wheel screen: Games Spin Wheel Default",
+          "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
+          "alt": "Games Spin Wheel Default (phone)",
+          "device": "phone",
+          "category": "spin-wheel"
+        },
+        {
+          "id": "referrals-1",
+          "title": "Referrals Invite Hub Default",
+          "description": "Referrals screen: Referrals Invite Hub Default",
+          "src": "/mine/figma/turbopaisa/screens/referrals/turbopaisa-referrals-invite-hub-default-01.jpg",
+          "alt": "Referrals Invite Hub Default (phone)",
+          "device": "phone",
+          "category": "referrals"
+        },
+        {
+          "id": "referrals-2",
+          "title": "Referrals Whatsapp Share Tutorial",
+          "description": "Referrals screen: Referrals Whatsapp Share Tutorial",
+          "src": "/mine/figma/turbopaisa/screens/referrals/turbopaisa-referrals-whatsapp-share-tutorial-02.jpg",
+          "alt": "Referrals Whatsapp Share Tutorial (phone)",
+          "device": "phone",
+          "category": "referrals"
+        },
+        {
+          "id": "wallet-1",
+          "title": "Wallet Balance Default",
+          "description": "Wallet screen: Wallet Balance Default",
+          "src": "/mine/figma/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
+          "alt": "Wallet Balance Default (phone)",
+          "device": "phone",
+          "category": "wallet"
+        },
+        {
+          "id": "transactions-1",
+          "title": "Wallet Transaction History Ledger",
+          "description": "Transactions screen: Wallet Transaction History Ledger",
+          "src": "/mine/figma/turbopaisa/screens/transactions/turbopaisa-wallet-transaction-history-ledger-01.jpg",
+          "alt": "Wallet Transaction History Ledger (phone)",
+          "device": "phone",
+          "category": "transactions"
+        },
+        {
+          "id": "withdrawals-1",
+          "title": "Wallet Withdrawal Details Payout",
+          "description": "Withdrawals screen: Wallet Withdrawal Details Payout",
+          "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
+          "alt": "Wallet Withdrawal Details Payout (phone)",
+          "device": "phone",
+          "category": "withdrawals"
+        },
+        {
+          "id": "withdrawals-2",
+          "title": "Wallet Withdrawal Processing Pending",
+          "description": "Withdrawals screen: Wallet Withdrawal Processing Pending",
+          "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
+          "alt": "Wallet Withdrawal Processing Pending (phone)",
+          "device": "phone",
+          "category": "withdrawals"
+        },
+        {
+          "id": "account-1",
+          "title": "Account Profile Settings Overview",
+          "description": "Account screen: Account Profile Settings Overview",
+          "src": "/mine/figma/turbopaisa/screens/account/turbopaisa-account-profile-settings-overview-01.jpg",
+          "alt": "Account Profile Settings Overview (phone)",
+          "device": "phone",
+          "category": "account"
+        },
+        {
+          "id": "system-1",
+          "title": "System App Update Dialog Prompt",
+          "description": "System States screen: System App Update Dialog Prompt",
+          "src": "/mine/figma/turbopaisa/screens/system/turbopaisa-system-app-update-dialog-prompt-01.jpg",
+          "alt": "System App Update Dialog Prompt (phone)",
+          "device": "phone",
+          "category": "system"
+        }
+      ],
+      "missingAssetsNote": null,
+      "missingMobileNotice": null,
+      "seo": {
+        "title": "TurboPaisa Mobile UI/UX Case Study | V Sunil Kumar Reddy",
+        "description": "18 verified mobile fintech & rewards screens across 12 modules including onboarding, challenges, scratch cards, spin wheel, wallet, and withdrawals."
+      }
+    },
+    {
+      "id": "figma-cvm-hrm",
+      "slug": "cvm-hrm",
+      "title": "Core Volt Matrix (CVM HRMS)",
+      "subtitle": "Enterprise HRMS Web Platform",
+      "badgeLabel": "Enterprise UI/UX",
+      "periodLabel": "May – Oct 2025",
+      "screenCountLabel": "28 Desktop Assets · 10 Modules",
+      "shortDescription": "Enterprise HRMS workflows, interactive Figma prototypes, and React.js + Tailwind CSS interfaces spanning onboarding cohorts, timesheets, leave approvals, attendance, and asset registries.",
+      "overview": "Designed and built between May and October 2025, Core Volt Matrix (CVM HRMS) unifies HR operations into a clean desktop platform — covering company broadcasts, cohort onboarding trackers, attendance calendars, timesheet inspection modals, leave approval queues, and IT asset management.",
+      "role": "UI/UX Designer & Frontend Developer",
+      "timeline": "May – October 2025",
+      "platformLabel": "Desktop Web Application (1440px)",
+      "deviceType": "desktop",
+      "sourceLinks": {
+        "figma": null,
+        "behance": null,
+        "liveApp": "https://hrm-1-omega.vercel.app/v1/home",
+        "liveAppLabel": "View Live Application",
+        "prototype": "https://www.figma.com/proto/QHz9fHEgbZqwUJKJR6N8ab/CVM-HRM?node-id=39-10478&p=f&t=GdpHX1yfnAUrG7ac-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=39%3A10478",
+        "prototypeLabel": "Explore Prototype",
+        "figmaEmbed": "https://embed.figma.com/design/QHz9fHEgbZqwUJKJR6N8ab/CVM-HRM?node-id=0-1&embed-host=share"
+      },
+      "thumbnail": "/mine/figma/cvm-hrms/cvm-thumbnail.jpg",
+      "previewScreens": [
+        "/mine/figma/cvm-hrms/cvm-thumbnail.jpg",
+        "/mine/figma/cvm-hrms/screens/dashboard/cvm-hrms-dashboard-overview-default-01.jpg",
+        "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-onboarding-cohort-dashboard-default-01.jpg",
+        "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-balances-dashboard-default-01.jpg"
+      ],
+      "tools": [
+        "Figma",
+        "React.js",
+        "Tailwind CSS",
+        "Design Systems"
+      ],
+      "focusAreas": [
+        "Reusable HR component design system and data tables",
+        "Multi-step employee onboarding cohorts and milestone tracking",
+        "Modal-driven inspection for timesheets, profiles, and leave approvals",
+        "Centralized approvals and asset lifecycle governance"
+      ],
+      "highlights": [
+        "28 verified desktop screens & hero thumbnail across 10 HR modules",
+        "Explicit review, inspection, approval, and rejection modal states",
+        "Modular React.js & Tailwind CSS frontend architecture"
+      ],
+      "userFlows": [
+        {
+          "id": "dashboard",
+          "step": "01",
+          "title": "Overview Dashboard",
+          "description": "Main enterprise HR workspace summarizing workforce metrics and actions.",
+          "categoryId": "dashboard",
+          "screenCount": 1
+        },
+        {
+          "id": "company-management",
+          "step": "02",
+          "title": "Company & Calendar",
+          "description": "Announcements broadcast, company events scheduler, and holidays editor.",
+          "categoryId": "company-management",
+          "screenCount": 3
+        },
+        {
+          "id": "employee-onboarding",
+          "step": "03",
+          "title": "Employee Onboarding",
+          "description": "Directory onboarding cohort tracker, checklists, and add-employee modal.",
+          "categoryId": "employee-onboarding",
+          "screenCount": 5
+        },
+        {
+          "id": "employee-management",
+          "step": "04",
+          "title": "Department Directory",
+          "description": "Structured team and department roster directory.",
+          "categoryId": "employee-management",
+          "screenCount": 1
+        },
+        {
+          "id": "employee-profile",
+          "step": "05",
+          "title": "Employee Profile",
+          "description": "Detailed employee overview, address/contact records, and profile editor modal.",
+          "categoryId": "employee-profile",
+          "screenCount": 3
+        },
+        {
+          "id": "attendance",
+          "step": "06",
+          "title": "Attendance Calendar",
+          "description": "Monthly attendance overview and status calendar.",
+          "categoryId": "attendance",
+          "screenCount": 1
+        },
+        {
+          "id": "timesheets",
+          "step": "07",
+          "title": "Timesheets & Review",
+          "description": "Timesheet table, review queue, inspection drawer/modal, and rejection reason dialog.",
+          "categoryId": "timesheets",
+          "screenCount": 4
+        },
+        {
+          "id": "leave-management",
+          "step": "08",
+          "title": "Leave Management",
+          "description": "Leave balances dashboard, pending approvals queue, apply modal, and confirmation dialog.",
+          "categoryId": "leave-management",
+          "screenCount": 4
+        },
+        {
+          "id": "approvals",
+          "step": "09",
+          "title": "Central Approvals",
+          "description": "Unified HR approval queue consolidating pending team requests.",
+          "categoryId": "approvals",
+          "screenCount": 1
+        },
+        {
+          "id": "asset-management",
+          "step": "10",
+          "title": "Asset Management",
+          "description": "IT/office asset dashboard, registry table, create modal, and pending review.",
+          "categoryId": "asset-management",
+          "screenCount": 4
+        }
+      ],
+      "stateFlows": [
+        {
+          "id": "cvm-timesheet-states",
+          "title": "Timesheet Review & Exception Flow",
+          "description": "Default ledger -> Pending queue -> Detailed inspection modal -> Structured rejection reason dialog.",
+          "states": [
+            {
+              "label": "Timesheet",
+              "caption": "Default Attendance View",
+              "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-timesheet-default-01.jpg",
+              "alt": "CVM HRMS Default Timesheet",
+              "device": "desktop"
+            },
+            {
+              "label": "Review Queue",
+              "caption": "Submitted Logs",
+              "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-review-queue-02.jpg",
+              "alt": "CVM HRMS Timesheet Review Queue",
+              "device": "desktop"
+            },
+            {
+              "label": "Inspect",
+              "caption": "Inspection Modal",
+              "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-timesheet-inspection-modal-details-03.jpg",
+              "alt": "CVM HRMS Timesheet Inspection Modal",
+              "device": "desktop"
+            },
+            {
+              "label": "Rejection",
+              "caption": "Reason Dialog",
+              "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-rejection-dialog-reason-04.jpg",
+              "alt": "CVM HRMS Rejection Reason Dialog",
+              "device": "desktop"
+            }
+          ]
+        },
+        {
+          "id": "cvm-leave-states",
+          "title": "Leave Request & Approval Workflow",
+          "description": "Balance overview -> Request modal -> Pending queue -> Final approval confirmation.",
+          "states": [
+            {
+              "label": "Balances",
+              "caption": "Leave Dashboard",
+              "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-balances-dashboard-default-01.jpg",
+              "alt": "CVM HRMS Leave Balances",
+              "device": "desktop"
+            },
+            {
+              "label": "Apply",
+              "caption": "Request Modal",
+              "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-apply-request-modal-03.jpg",
+              "alt": "CVM HRMS Apply Leave Modal",
+              "device": "desktop"
+            },
+            {
+              "label": "Queue",
+              "caption": "Pending Approvals",
+              "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-approval-pending-queue-02.jpg",
+              "alt": "CVM HRMS Leave Pending Queue",
+              "device": "desktop"
+            },
+            {
+              "label": "Confirm",
+              "caption": "Approval Confirmation",
+              "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-approval-confirmation-modal-04.jpg",
+              "alt": "CVM HRMS Leave Approval Confirmation",
+              "device": "desktop"
+            }
+          ]
+        }
+      ],
+      "screenCategories": [
+        {
+          "id": "dashboard",
+          "label": "Overview Dashboard",
+          "description": "Main enterprise HR workspace summarizing workforce metrics and actions.",
+          "screens": [
+            {
+              "id": "dashboard-1",
+              "title": "Dashboard Overview Default",
+              "description": "Overview Dashboard screen: Dashboard Overview Default",
+              "src": "/mine/figma/cvm-hrms/screens/dashboard/cvm-hrms-dashboard-overview-default-01.jpg",
+              "alt": "Dashboard Overview Default (desktop)",
+              "device": "desktop",
+              "category": "dashboard"
+            }
+          ]
+        },
+        {
+          "id": "company-management",
+          "label": "Company & Calendar",
+          "description": "Announcements broadcast, company events scheduler, and holidays editor.",
+          "screens": [
+            {
+              "id": "company-management-1",
+              "title": "Mgmt Announcements Broadcast Default",
+              "description": "Company & Calendar screen: Mgmt Announcements Broadcast Default",
+              "src": "/mine/figma/cvm-hrms/screens/company-management/cvm-hrms-mgmt-announcements-broadcast-default-01.jpg",
+              "alt": "Mgmt Announcements Broadcast Default (desktop)",
+              "device": "desktop",
+              "category": "company-management"
+            },
+            {
+              "id": "company-management-2",
+              "title": "Mgmt Events Scheduler Calendar",
+              "description": "Company & Calendar screen: Mgmt Events Scheduler Calendar",
+              "src": "/mine/figma/cvm-hrms/screens/company-management/cvm-hrms-mgmt-events-scheduler-calendar-02.jpg",
+              "alt": "Mgmt Events Scheduler Calendar (desktop)",
+              "device": "desktop",
+              "category": "company-management"
+            },
+            {
+              "id": "company-management-3",
+              "title": "Mgmt Holidays Calendar Editor",
+              "description": "Company & Calendar screen: Mgmt Holidays Calendar Editor",
+              "src": "/mine/figma/cvm-hrms/screens/company-management/cvm-hrms-mgmt-holidays-calendar-editor-03.jpg",
+              "alt": "Mgmt Holidays Calendar Editor (desktop)",
+              "device": "desktop",
+              "category": "company-management"
+            }
+          ]
+        },
+        {
+          "id": "employee-onboarding",
+          "label": "Employee Onboarding",
+          "description": "Directory onboarding cohort tracker, checklists, and add-employee modal.",
+          "screens": [
+            {
+              "id": "employee-onboarding-1",
+              "title": "Employees Add Dialog Open",
+              "description": "Employee Onboarding screen: Employees Add Dialog Open",
+              "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-employees-add-dialog-open-03.jpg",
+              "alt": "Employees Add Dialog Open (desktop)",
+              "device": "desktop",
+              "category": "employee-onboarding"
+            },
+            {
+              "id": "employee-onboarding-2",
+              "title": "Employees List Default",
+              "description": "Employee Onboarding screen: Employees List Default",
+              "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-employees-list-default-02.jpg",
+              "alt": "Employees List Default (desktop)",
+              "device": "desktop",
+              "category": "employee-onboarding"
+            },
+            {
+              "id": "employee-onboarding-3",
+              "title": "Onboarding Cohort Dashboard Default",
+              "description": "Employee Onboarding screen: Onboarding Cohort Dashboard Default",
+              "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-onboarding-cohort-dashboard-default-01.jpg",
+              "alt": "Onboarding Cohort Dashboard Default (desktop)",
+              "device": "desktop",
+              "category": "employee-onboarding"
+            },
+            {
+              "id": "employee-onboarding-4",
+              "title": "Onboarding Milestone Checklist Progress",
+              "description": "Employee Onboarding screen: Onboarding Milestone Checklist Progress",
+              "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-onboarding-milestone-checklist-progress-04.jpg",
+              "alt": "Onboarding Milestone Checklist Progress (desktop)",
+              "device": "desktop",
+              "category": "employee-onboarding"
+            },
+            {
+              "id": "employee-onboarding-5",
+              "title": "Onboarding Progress Tracker Details",
+              "description": "Employee Onboarding screen: Onboarding Progress Tracker Details",
+              "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-onboarding-progress-tracker-details-05.jpg",
+              "alt": "Onboarding Progress Tracker Details (desktop)",
+              "device": "desktop",
+              "category": "employee-onboarding"
+            }
+          ]
+        },
+        {
+          "id": "employee-management",
+          "label": "Department Directory",
+          "description": "Structured team and department roster directory.",
+          "screens": [
+            {
+              "id": "employee-management-1",
+              "title": "Team Department Roster Directory",
+              "description": "Department Directory screen: Team Department Roster Directory",
+              "src": "/mine/figma/cvm-hrms/screens/employee-management/cvm-hrms-team-department-roster-directory-01.jpg",
+              "alt": "Team Department Roster Directory (desktop)",
+              "device": "desktop",
+              "category": "employee-management"
+            }
+          ]
+        },
+        {
+          "id": "employee-profile",
+          "label": "Employee Profile",
+          "description": "Detailed employee overview, address/contact records, and profile editor modal.",
+          "screens": [
+            {
+              "id": "employee-profile-1",
+              "title": "Employee Profile Address Contact",
+              "description": "Employee Profile screen: Employee Profile Address Contact",
+              "src": "/mine/figma/cvm-hrms/screens/employee-profile/cvm-hrms-employee-profile-address-contact-02.jpg",
+              "alt": "Employee Profile Address Contact (desktop)",
+              "device": "desktop",
+              "category": "employee-profile"
+            },
+            {
+              "id": "employee-profile-2",
+              "title": "Employee Profile Edit Modal",
+              "description": "Employee Profile screen: Employee Profile Edit Modal",
+              "src": "/mine/figma/cvm-hrms/screens/employee-profile/cvm-hrms-employee-profile-edit-modal-03.jpg",
+              "alt": "Employee Profile Edit Modal (desktop)",
+              "device": "desktop",
+              "category": "employee-profile"
+            },
+            {
+              "id": "employee-profile-3",
+              "title": "Employee Profile Overview Default",
+              "description": "Employee Profile screen: Employee Profile Overview Default",
+              "src": "/mine/figma/cvm-hrms/screens/employee-profile/cvm-hrms-employee-profile-overview-default-01.jpg",
+              "alt": "Employee Profile Overview Default (desktop)",
+              "device": "desktop",
+              "category": "employee-profile"
+            }
+          ]
+        },
+        {
+          "id": "attendance",
+          "label": "Attendance Calendar",
+          "description": "Monthly attendance overview and status calendar.",
+          "screens": [
+            {
+              "id": "attendance-1",
+              "title": "Attendance Overview Calendar Default",
+              "description": "Attendance Calendar screen: Attendance Overview Calendar Default",
+              "src": "/mine/figma/cvm-hrms/screens/attendance/cvm-hrms-attendance-overview-calendar-default-01.jpg",
+              "alt": "Attendance Overview Calendar Default (desktop)",
+              "device": "desktop",
+              "category": "attendance"
+            }
+          ]
+        },
+        {
+          "id": "timesheets",
+          "label": "Timesheets & Review",
+          "description": "Timesheet table, review queue, inspection drawer/modal, and rejection reason dialog.",
+          "screens": [
+            {
+              "id": "timesheets-1",
+              "title": "Attendance Rejection Dialog Reason",
+              "description": "Timesheets & Review screen: Attendance Rejection Dialog Reason",
+              "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-rejection-dialog-reason-04.jpg",
+              "alt": "Attendance Rejection Dialog Reason (desktop)",
+              "device": "desktop",
+              "category": "timesheets"
+            },
+            {
+              "id": "timesheets-2",
+              "title": "Attendance Review Queue",
+              "description": "Timesheets & Review screen: Attendance Review Queue",
+              "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-review-queue-02.jpg",
+              "alt": "Attendance Review Queue (desktop)",
+              "device": "desktop",
+              "category": "timesheets"
+            },
+            {
+              "id": "timesheets-3",
+              "title": "Attendance Timesheet Default",
+              "description": "Timesheets & Review screen: Attendance Timesheet Default",
+              "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-timesheet-default-01.jpg",
+              "alt": "Attendance Timesheet Default (desktop)",
+              "device": "desktop",
+              "category": "timesheets"
+            },
+            {
+              "id": "timesheets-4",
+              "title": "Timesheet Inspection Modal Details",
+              "description": "Timesheets & Review screen: Timesheet Inspection Modal Details",
+              "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-timesheet-inspection-modal-details-03.jpg",
+              "alt": "Timesheet Inspection Modal Details (desktop)",
+              "device": "desktop",
+              "category": "timesheets"
+            }
+          ]
+        },
+        {
+          "id": "leave-management",
+          "label": "Leave Management",
+          "description": "Leave balances dashboard, pending approvals queue, apply modal, and confirmation dialog.",
+          "screens": [
+            {
+              "id": "leave-management-1",
+              "title": "Leave Apply Request Modal",
+              "description": "Leave Management screen: Leave Apply Request Modal",
+              "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-apply-request-modal-03.jpg",
+              "alt": "Leave Apply Request Modal (desktop)",
+              "device": "desktop",
+              "category": "leave-management"
+            },
+            {
+              "id": "leave-management-2",
+              "title": "Leave Approval Confirmation Modal",
+              "description": "Leave Management screen: Leave Approval Confirmation Modal",
+              "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-approval-confirmation-modal-04.jpg",
+              "alt": "Leave Approval Confirmation Modal (desktop)",
+              "device": "desktop",
+              "category": "leave-management"
+            },
+            {
+              "id": "leave-management-3",
+              "title": "Leave Approval Pending Queue",
+              "description": "Leave Management screen: Leave Approval Pending Queue",
+              "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-approval-pending-queue-02.jpg",
+              "alt": "Leave Approval Pending Queue (desktop)",
+              "device": "desktop",
+              "category": "leave-management"
+            },
+            {
+              "id": "leave-management-4",
+              "title": "Leave Balances Dashboard Default",
+              "description": "Leave Management screen: Leave Balances Dashboard Default",
+              "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-balances-dashboard-default-01.jpg",
+              "alt": "Leave Balances Dashboard Default (desktop)",
+              "device": "desktop",
+              "category": "leave-management"
+            }
+          ]
+        },
+        {
+          "id": "approvals",
+          "label": "Central Approvals",
+          "description": "Unified HR approval queue consolidating pending team requests.",
+          "screens": [
+            {
+              "id": "approvals-1",
+              "title": "Approvals Central HR Queue",
+              "description": "Central Approvals screen: Approvals Central HR Queue",
+              "src": "/mine/figma/cvm-hrms/screens/approvals/cvm-hrms-approvals-central-hr-queue-01.jpg",
+              "alt": "Approvals Central HR Queue (desktop)",
+              "device": "desktop",
+              "category": "approvals"
+            }
+          ]
+        },
+        {
+          "id": "asset-management",
+          "label": "Asset Management",
+          "description": "IT/office asset dashboard, registry table, create modal, and pending review.",
+          "screens": [
+            {
+              "id": "asset-management-1",
+              "title": "Assets Create Modal Form",
+              "description": "Asset Management screen: Assets Create Modal Form",
+              "src": "/mine/figma/cvm-hrms/screens/asset-management/cvm-hrms-assets-create-modal-form-03.jpg",
+              "alt": "Assets Create Modal Form (desktop)",
+              "device": "desktop",
+              "category": "asset-management"
+            },
+            {
+              "id": "asset-management-2",
+              "title": "Assets Management Dashboard",
+              "description": "Asset Management screen: Assets Management Dashboard",
+              "src": "/mine/figma/cvm-hrms/screens/asset-management/cvm-hrms-assets-management-dashboard-01.jpg",
+              "alt": "Assets Management Dashboard (desktop)",
+              "device": "desktop",
+              "category": "asset-management"
+            },
+            {
+              "id": "asset-management-3",
+              "title": "Assets Registry Table Default",
+              "description": "Asset Management screen: Assets Registry Table Default",
+              "src": "/mine/figma/cvm-hrms/screens/asset-management/cvm-hrms-assets-registry-table-default-02.jpg",
+              "alt": "Assets Registry Table Default (desktop)",
+              "device": "desktop",
+              "category": "asset-management"
+            },
+            {
+              "id": "asset-management-4",
+              "title": "Assets Request Pending Review",
+              "description": "Asset Management screen: Assets Request Pending Review",
+              "src": "/mine/figma/cvm-hrms/screens/asset-management/cvm-hrms-assets-request-pending-review-04.jpg",
+              "alt": "Assets Request Pending Review (desktop)",
+              "device": "desktop",
+              "category": "asset-management"
+            }
+          ]
+        }
+      ],
+      "interactiveScreens": [
+        {
+          "id": "dashboard-1",
+          "title": "Dashboard Overview Default",
+          "description": "Overview Dashboard screen: Dashboard Overview Default",
+          "src": "/mine/figma/cvm-hrms/screens/dashboard/cvm-hrms-dashboard-overview-default-01.jpg",
+          "alt": "Dashboard Overview Default (desktop)",
+          "device": "desktop",
+          "category": "dashboard"
+        },
+        {
+          "id": "company-management-1",
+          "title": "Mgmt Announcements Broadcast Default",
+          "description": "Company & Calendar screen: Mgmt Announcements Broadcast Default",
+          "src": "/mine/figma/cvm-hrms/screens/company-management/cvm-hrms-mgmt-announcements-broadcast-default-01.jpg",
+          "alt": "Mgmt Announcements Broadcast Default (desktop)",
+          "device": "desktop",
+          "category": "company-management"
+        },
+        {
+          "id": "company-management-2",
+          "title": "Mgmt Events Scheduler Calendar",
+          "description": "Company & Calendar screen: Mgmt Events Scheduler Calendar",
+          "src": "/mine/figma/cvm-hrms/screens/company-management/cvm-hrms-mgmt-events-scheduler-calendar-02.jpg",
+          "alt": "Mgmt Events Scheduler Calendar (desktop)",
+          "device": "desktop",
+          "category": "company-management"
+        },
+        {
+          "id": "company-management-3",
+          "title": "Mgmt Holidays Calendar Editor",
+          "description": "Company & Calendar screen: Mgmt Holidays Calendar Editor",
+          "src": "/mine/figma/cvm-hrms/screens/company-management/cvm-hrms-mgmt-holidays-calendar-editor-03.jpg",
+          "alt": "Mgmt Holidays Calendar Editor (desktop)",
+          "device": "desktop",
+          "category": "company-management"
+        },
+        {
+          "id": "employee-onboarding-1",
+          "title": "Employees Add Dialog Open",
+          "description": "Employee Onboarding screen: Employees Add Dialog Open",
+          "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-employees-add-dialog-open-03.jpg",
+          "alt": "Employees Add Dialog Open (desktop)",
+          "device": "desktop",
+          "category": "employee-onboarding"
+        },
+        {
+          "id": "employee-onboarding-2",
+          "title": "Employees List Default",
+          "description": "Employee Onboarding screen: Employees List Default",
+          "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-employees-list-default-02.jpg",
+          "alt": "Employees List Default (desktop)",
+          "device": "desktop",
+          "category": "employee-onboarding"
+        },
+        {
+          "id": "employee-onboarding-3",
+          "title": "Onboarding Cohort Dashboard Default",
+          "description": "Employee Onboarding screen: Onboarding Cohort Dashboard Default",
+          "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-onboarding-cohort-dashboard-default-01.jpg",
+          "alt": "Onboarding Cohort Dashboard Default (desktop)",
+          "device": "desktop",
+          "category": "employee-onboarding"
+        },
+        {
+          "id": "employee-onboarding-4",
+          "title": "Onboarding Milestone Checklist Progress",
+          "description": "Employee Onboarding screen: Onboarding Milestone Checklist Progress",
+          "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-onboarding-milestone-checklist-progress-04.jpg",
+          "alt": "Onboarding Milestone Checklist Progress (desktop)",
+          "device": "desktop",
+          "category": "employee-onboarding"
+        },
+        {
+          "id": "employee-onboarding-5",
+          "title": "Onboarding Progress Tracker Details",
+          "description": "Employee Onboarding screen: Onboarding Progress Tracker Details",
+          "src": "/mine/figma/cvm-hrms/screens/employee-onboarding/cvm-hrms-onboarding-progress-tracker-details-05.jpg",
+          "alt": "Onboarding Progress Tracker Details (desktop)",
+          "device": "desktop",
+          "category": "employee-onboarding"
+        },
+        {
+          "id": "employee-management-1",
+          "title": "Team Department Roster Directory",
+          "description": "Department Directory screen: Team Department Roster Directory",
+          "src": "/mine/figma/cvm-hrms/screens/employee-management/cvm-hrms-team-department-roster-directory-01.jpg",
+          "alt": "Team Department Roster Directory (desktop)",
+          "device": "desktop",
+          "category": "employee-management"
+        },
+        {
+          "id": "employee-profile-1",
+          "title": "Employee Profile Address Contact",
+          "description": "Employee Profile screen: Employee Profile Address Contact",
+          "src": "/mine/figma/cvm-hrms/screens/employee-profile/cvm-hrms-employee-profile-address-contact-02.jpg",
+          "alt": "Employee Profile Address Contact (desktop)",
+          "device": "desktop",
+          "category": "employee-profile"
+        },
+        {
+          "id": "employee-profile-2",
+          "title": "Employee Profile Edit Modal",
+          "description": "Employee Profile screen: Employee Profile Edit Modal",
+          "src": "/mine/figma/cvm-hrms/screens/employee-profile/cvm-hrms-employee-profile-edit-modal-03.jpg",
+          "alt": "Employee Profile Edit Modal (desktop)",
+          "device": "desktop",
+          "category": "employee-profile"
+        },
+        {
+          "id": "employee-profile-3",
+          "title": "Employee Profile Overview Default",
+          "description": "Employee Profile screen: Employee Profile Overview Default",
+          "src": "/mine/figma/cvm-hrms/screens/employee-profile/cvm-hrms-employee-profile-overview-default-01.jpg",
+          "alt": "Employee Profile Overview Default (desktop)",
+          "device": "desktop",
+          "category": "employee-profile"
+        },
+        {
+          "id": "attendance-1",
+          "title": "Attendance Overview Calendar Default",
+          "description": "Attendance Calendar screen: Attendance Overview Calendar Default",
+          "src": "/mine/figma/cvm-hrms/screens/attendance/cvm-hrms-attendance-overview-calendar-default-01.jpg",
+          "alt": "Attendance Overview Calendar Default (desktop)",
+          "device": "desktop",
+          "category": "attendance"
+        },
+        {
+          "id": "timesheets-1",
+          "title": "Attendance Rejection Dialog Reason",
+          "description": "Timesheets & Review screen: Attendance Rejection Dialog Reason",
+          "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-rejection-dialog-reason-04.jpg",
+          "alt": "Attendance Rejection Dialog Reason (desktop)",
+          "device": "desktop",
+          "category": "timesheets"
+        },
+        {
+          "id": "timesheets-2",
+          "title": "Attendance Review Queue",
+          "description": "Timesheets & Review screen: Attendance Review Queue",
+          "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-review-queue-02.jpg",
+          "alt": "Attendance Review Queue (desktop)",
+          "device": "desktop",
+          "category": "timesheets"
+        },
+        {
+          "id": "timesheets-3",
+          "title": "Attendance Timesheet Default",
+          "description": "Timesheets & Review screen: Attendance Timesheet Default",
+          "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-attendance-timesheet-default-01.jpg",
+          "alt": "Attendance Timesheet Default (desktop)",
+          "device": "desktop",
+          "category": "timesheets"
+        },
+        {
+          "id": "timesheets-4",
+          "title": "Timesheet Inspection Modal Details",
+          "description": "Timesheets & Review screen: Timesheet Inspection Modal Details",
+          "src": "/mine/figma/cvm-hrms/screens/timesheets/cvm-hrms-timesheet-inspection-modal-details-03.jpg",
+          "alt": "Timesheet Inspection Modal Details (desktop)",
+          "device": "desktop",
+          "category": "timesheets"
+        },
+        {
+          "id": "leave-management-1",
+          "title": "Leave Apply Request Modal",
+          "description": "Leave Management screen: Leave Apply Request Modal",
+          "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-apply-request-modal-03.jpg",
+          "alt": "Leave Apply Request Modal (desktop)",
+          "device": "desktop",
+          "category": "leave-management"
+        },
+        {
+          "id": "leave-management-2",
+          "title": "Leave Approval Confirmation Modal",
+          "description": "Leave Management screen: Leave Approval Confirmation Modal",
+          "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-approval-confirmation-modal-04.jpg",
+          "alt": "Leave Approval Confirmation Modal (desktop)",
+          "device": "desktop",
+          "category": "leave-management"
+        },
+        {
+          "id": "leave-management-3",
+          "title": "Leave Approval Pending Queue",
+          "description": "Leave Management screen: Leave Approval Pending Queue",
+          "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-approval-pending-queue-02.jpg",
+          "alt": "Leave Approval Pending Queue (desktop)",
+          "device": "desktop",
+          "category": "leave-management"
+        },
+        {
+          "id": "leave-management-4",
+          "title": "Leave Balances Dashboard Default",
+          "description": "Leave Management screen: Leave Balances Dashboard Default",
+          "src": "/mine/figma/cvm-hrms/screens/leave-management/cvm-hrms-leave-balances-dashboard-default-01.jpg",
+          "alt": "Leave Balances Dashboard Default (desktop)",
+          "device": "desktop",
+          "category": "leave-management"
+        },
+        {
+          "id": "approvals-1",
+          "title": "Approvals Central HR Queue",
+          "description": "Central Approvals screen: Approvals Central HR Queue",
+          "src": "/mine/figma/cvm-hrms/screens/approvals/cvm-hrms-approvals-central-hr-queue-01.jpg",
+          "alt": "Approvals Central HR Queue (desktop)",
+          "device": "desktop",
+          "category": "approvals"
+        },
+        {
+          "id": "asset-management-1",
+          "title": "Assets Create Modal Form",
+          "description": "Asset Management screen: Assets Create Modal Form",
+          "src": "/mine/figma/cvm-hrms/screens/asset-management/cvm-hrms-assets-create-modal-form-03.jpg",
+          "alt": "Assets Create Modal Form (desktop)",
+          "device": "desktop",
+          "category": "asset-management"
+        },
+        {
+          "id": "asset-management-2",
+          "title": "Assets Management Dashboard",
+          "description": "Asset Management screen: Assets Management Dashboard",
+          "src": "/mine/figma/cvm-hrms/screens/asset-management/cvm-hrms-assets-management-dashboard-01.jpg",
+          "alt": "Assets Management Dashboard (desktop)",
+          "device": "desktop",
+          "category": "asset-management"
+        },
+        {
+          "id": "asset-management-3",
+          "title": "Assets Registry Table Default",
+          "description": "Asset Management screen: Assets Registry Table Default",
+          "src": "/mine/figma/cvm-hrms/screens/asset-management/cvm-hrms-assets-registry-table-default-02.jpg",
+          "alt": "Assets Registry Table Default (desktop)",
+          "device": "desktop",
+          "category": "asset-management"
+        },
+        {
+          "id": "asset-management-4",
+          "title": "Assets Request Pending Review",
+          "description": "Asset Management screen: Assets Request Pending Review",
+          "src": "/mine/figma/cvm-hrms/screens/asset-management/cvm-hrms-assets-request-pending-review-04.jpg",
+          "alt": "Assets Request Pending Review (desktop)",
+          "device": "desktop",
+          "category": "asset-management"
+        }
+      ],
+      "missingAssetsNote": null,
+      "missingMobileNotice": "No verified mobile mockup or mobile screen assets exist for Core Volt Matrix in public/mine/figma/cvm-hrms/ (all 28 files are 1600x967 or 1440px-wide desktop screens). Keeping authentic desktop presentation until genuine mobile mockups are provided.",
+      "seo": {
+        "title": "Core Volt Matrix (CVM HRMS) UI/UX Case Study | V Sunil Kumar Reddy",
+        "description": "28 verified enterprise HRMS desktop screens spanning dashboards, employee onboarding, attendance, timesheets, leave management, approvals, and assets."
+      }
+    },
+    {
+      "id": "figma-school-management-system",
+      "slug": "school-management-system",
+      "title": "School Management System",
+      "subtitle": "Mobile Application Interface Screens",
+      "badgeLabel": "UI Case Study",
+      "periodLabel": "",
+      "screenCountLabel": "64 Screens · 7 Modules",
+      "shortDescription": "Built the interface screens for a School Management System designed to connect with the client's existing database.",
+      "overview": "I built the interface screens for a School Management System designed to connect with the client's existing database. The screens organize role-based access, academic scheduling, attendance tracking, examinations, fee ledgers, payroll, inventory, tasks, and campus operations across unified mobile workflows.",
+      "role": "",
+      "timeline": "",
+      "platformLabel": "Mobile Application Screens",
+      "deviceType": "phone",
+      "sourceLinks": {
+        "figma": null,
+        "behance": null,
+        "liveApp": null,
+        "prototype": null,
+        "figmaEmbed": null
+      },
+      "thumbnail": "/mine/school-management-system/screen_01_dashboard.png",
+      "previewScreens": [
+        "/mine/school-management-system/00_login_screen_role_selector.png",
+        "/mine/school-management-system/screen_01_dashboard.png",
+        "/mine/school-management-system/screen_11_analytics_dashboard.png",
+        "/mine/school-management-system/screen_33_staff_salary_templates.png"
+      ],
+      "tools": [],
+      "focusAreas": [],
+      "highlights": [],
+      "userFlows": [],
+      "stateFlows": [],
+      "screenCategories": [
+        {
+          "id": "onboarding-auth-nav",
+          "label": "Onboarding, Auth & Navigation",
+          "description": "Welcome splash, sign-in with role selector, Route Explorer permissions index, and role navigation drawers.",
+          "screens": [
+            {
+              "id": "sms-onboarding-auth-nav-2",
+              "title": "Sign-In & Role Selector",
+              "description": "Onboarding, Auth & Navigation: Sign-In & Role Selector",
+              "src": "/mine/school-management-system/00_login_screen_role_selector.png",
+              "alt": "School Management System — Sign-In & Role Selector",
+              "device": "phone",
+              "category": "onboarding-auth-nav"
+            },
+            {
+              "id": "sms-onboarding-auth-nav-3",
+              "title": "Route Explorer Modal",
+              "description": "Onboarding, Auth & Navigation: Route Explorer Modal",
+              "src": "/mine/school-management-system/00_login_route_explorer_modal.png",
+              "alt": "School Management System — Route Explorer Modal",
+              "device": "phone",
+              "category": "onboarding-auth-nav"
+            },
+            {
+              "id": "sms-onboarding-auth-nav-4",
+              "title": "Admin Navigation Drawer",
+              "description": "Onboarding, Auth & Navigation: Admin Navigation Drawer",
+              "src": "/mine/school-management-system/sidebar_admin.png",
+              "alt": "School Management System — Admin Navigation Drawer",
+              "device": "phone",
+              "category": "onboarding-auth-nav"
+            },
+            {
+              "id": "sms-onboarding-auth-nav-5",
+              "title": "Teacher Navigation Drawer",
+              "description": "Onboarding, Auth & Navigation: Teacher Navigation Drawer",
+              "src": "/mine/school-management-system/sidebar_teacher.png",
+              "alt": "School Management System — Teacher Navigation Drawer",
+              "device": "phone",
+              "category": "onboarding-auth-nav"
+            },
+            {
+              "id": "sms-onboarding-auth-nav-6",
+              "title": "Accountant Navigation Drawer",
+              "description": "Onboarding, Auth & Navigation: Accountant Navigation Drawer",
+              "src": "/mine/school-management-system/sidebar_accountant.png",
+              "alt": "School Management System — Accountant Navigation Drawer",
+              "device": "phone",
+              "category": "onboarding-auth-nav"
+            },
+            {
+              "id": "sms-onboarding-auth-nav-7",
+              "title": "Branch Admin Navigation Drawer",
+              "description": "Onboarding, Auth & Navigation: Branch Admin Navigation Drawer",
+              "src": "/mine/school-management-system/sidebar_branch_admin.png",
+              "alt": "School Management System — Branch Admin Navigation Drawer",
+              "device": "phone",
+              "category": "onboarding-auth-nav"
+            },
+            {
+              "id": "sms-onboarding-auth-nav-8",
+              "title": "Org Admin Navigation Drawer",
+              "description": "Onboarding, Auth & Navigation: Org Admin Navigation Drawer",
+              "src": "/mine/school-management-system/sidebar_org_b_admin.png",
+              "alt": "School Management System — Org Admin Navigation Drawer",
+              "device": "phone",
+              "category": "onboarding-auth-nav"
+            },
+            {
+              "id": "sms-onboarding-auth-nav-1",
+              "title": "Welcome Splash Onboarding",
+              "description": "Onboarding, Auth & Navigation: Welcome Splash Onboarding",
+              "src": "/mine/school-management-system/current_dashboard_state.png",
+              "alt": "School Management System — Welcome Splash Onboarding",
+              "device": "desktop",
+              "category": "onboarding-auth-nav"
+            }
+          ]
+        },
+        {
+          "id": "role-dashboards",
+          "label": "Role-Specific Dashboards & Feeds",
+          "description": "Dashboards and quick actions scoped across Admin, Branch Admin, Org Admin, Teacher, Accountant, Student, Notifications, and Settings.",
+          "screens": [
+            {
+              "id": "sms-role-dashboards-1",
+              "title": "Main Dashboard Overview",
+              "description": "Role-Specific Dashboards & Feeds: Main Dashboard Overview",
+              "src": "/mine/school-management-system/screen_01_dashboard.png",
+              "alt": "School Management System — Main Dashboard Overview",
+              "device": "phone",
+              "category": "role-dashboards"
+            },
+            {
+              "id": "sms-role-dashboards-2",
+              "title": "Admin Dashboard View",
+              "description": "Role-Specific Dashboards & Feeds: Admin Dashboard View",
+              "src": "/mine/school-management-system/00_role_landing_admin.png",
+              "alt": "School Management System — Admin Dashboard View",
+              "device": "phone",
+              "category": "role-dashboards"
+            },
+            {
+              "id": "sms-role-dashboards-3",
+              "title": "Branch Admin Dashboard View",
+              "description": "Role-Specific Dashboards & Feeds: Branch Admin Dashboard View",
+              "src": "/mine/school-management-system/00_role_landing_branch_admin.png",
+              "alt": "School Management System — Branch Admin Dashboard View",
+              "device": "phone",
+              "category": "role-dashboards"
+            },
+            {
+              "id": "sms-role-dashboards-4",
+              "title": "Org Admin Dashboard View",
+              "description": "Role-Specific Dashboards & Feeds: Org Admin Dashboard View",
+              "src": "/mine/school-management-system/00_role_landing_org_b_admin.png",
+              "alt": "School Management System — Org Admin Dashboard View",
+              "device": "phone",
+              "category": "role-dashboards"
+            },
+            {
+              "id": "sms-role-dashboards-5",
+              "title": "Teacher Timetable Landing View",
+              "description": "Role-Specific Dashboards & Feeds: Teacher Timetable Landing View",
+              "src": "/mine/school-management-system/00_role_landing_teacher.png",
+              "alt": "School Management System — Teacher Timetable Landing View",
+              "device": "phone",
+              "category": "role-dashboards"
+            },
+            {
+              "id": "sms-role-dashboards-6",
+              "title": "Accountant Dashboard View",
+              "description": "Role-Specific Dashboards & Feeds: Accountant Dashboard View",
+              "src": "/mine/school-management-system/00_role_landing_accountant.png",
+              "alt": "School Management System — Accountant Dashboard View",
+              "device": "phone",
+              "category": "role-dashboards"
+            },
+            {
+              "id": "sms-role-dashboards-7",
+              "title": "Student Dashboard View",
+              "description": "Role-Specific Dashboards & Feeds: Student Dashboard View",
+              "src": "/mine/school-management-system/dashboard_student.png",
+              "alt": "School Management System — Student Dashboard View",
+              "device": "phone",
+              "category": "role-dashboards"
+            },
+            {
+              "id": "sms-role-dashboards-8",
+              "title": "Notifications Feed",
+              "description": "Role-Specific Dashboards & Feeds: Notifications Feed",
+              "src": "/mine/school-management-system/screen_08_notifications_feed.png",
+              "alt": "School Management System — Notifications Feed",
+              "device": "phone",
+              "category": "role-dashboards"
+            },
+            {
+              "id": "sms-role-dashboards-9",
+              "title": "Settings & Theme Preferences",
+              "description": "Role-Specific Dashboards & Feeds: Settings & Theme Preferences",
+              "src": "/mine/school-management-system/screen_09_settings___theme.png",
+              "alt": "School Management System — Settings & Theme Preferences",
+              "device": "phone",
+              "category": "role-dashboards"
+            }
+          ]
+        },
+        {
+          "id": "academics-timetables",
+          "label": "Academics, Classes & Timetables",
+          "description": "Class sections, academic departments, classroom views, online classes, and teacher/class timetables.",
+          "screens": [
+            {
+              "id": "sms-academics-timetables-1",
+              "title": "Classes & Sections",
+              "description": "Academics, Classes & Timetables: Classes & Sections",
+              "src": "/mine/school-management-system/screen_02_classes___sections.png",
+              "alt": "School Management System — Classes & Sections",
+              "device": "phone",
+              "category": "academics-timetables"
+            },
+            {
+              "id": "sms-academics-timetables-2",
+              "title": "Academic Departments",
+              "description": "Academics, Classes & Timetables: Academic Departments",
+              "src": "/mine/school-management-system/screen_03_departments.png",
+              "alt": "School Management System — Academic Departments",
+              "device": "phone",
+              "category": "academics-timetables"
+            },
+            {
+              "id": "sms-academics-timetables-3",
+              "title": "Staff Timetable",
+              "description": "Academics, Classes & Timetables: Staff Timetable",
+              "src": "/mine/school-management-system/screen_15_staff_timetable.png",
+              "alt": "School Management System — Staff Timetable",
+              "device": "phone",
+              "category": "academics-timetables"
+            },
+            {
+              "id": "sms-academics-timetables-4",
+              "title": "Class Timetable",
+              "description": "Academics, Classes & Timetables: Class Timetable",
+              "src": "/mine/school-management-system/screen_16_class_timetable.png",
+              "alt": "School Management System — Class Timetable",
+              "device": "phone",
+              "category": "academics-timetables"
+            },
+            {
+              "id": "sms-academics-timetables-5",
+              "title": "Classroom Management",
+              "description": "Academics, Classes & Timetables: Classroom Management",
+              "src": "/mine/school-management-system/screen_17_classroom.png",
+              "alt": "School Management System — Classroom Management",
+              "device": "phone",
+              "category": "academics-timetables"
+            },
+            {
+              "id": "sms-academics-timetables-6",
+              "title": "Online Classes",
+              "description": "Academics, Classes & Timetables: Online Classes",
+              "src": "/mine/school-management-system/screen_18_online_classes.png",
+              "alt": "School Management System — Online Classes",
+              "device": "phone",
+              "category": "academics-timetables"
+            }
+          ]
+        },
+        {
+          "id": "attendance-leave-calendar",
+          "label": "Attendance, Leave & Calendar",
+          "description": "Campus events calendar, attendance dashboard, student attendance marking, leave approvals, quotas, and holiday calendar.",
+          "screens": [
+            {
+              "id": "sms-attendance-leave-calendar-1",
+              "title": "Events Calendar",
+              "description": "Attendance, Leave & Calendar: Events Calendar",
+              "src": "/mine/school-management-system/screen_04_events_calendar.png",
+              "alt": "School Management System — Events Calendar",
+              "device": "phone",
+              "category": "attendance-leave-calendar"
+            },
+            {
+              "id": "sms-attendance-leave-calendar-2",
+              "title": "Attendance Analytics Dashboard",
+              "description": "Attendance, Leave & Calendar: Attendance Analytics Dashboard",
+              "src": "/mine/school-management-system/screen_12_attendance_dashboard.png",
+              "alt": "School Management System — Attendance Analytics Dashboard",
+              "device": "phone",
+              "category": "attendance-leave-calendar"
+            },
+            {
+              "id": "sms-attendance-leave-calendar-3",
+              "title": "Student Attendance Marking",
+              "description": "Attendance, Leave & Calendar: Student Attendance Marking",
+              "src": "/mine/school-management-system/screen_13_student_attendance_marking.png",
+              "alt": "School Management System — Student Attendance Marking",
+              "device": "phone",
+              "category": "attendance-leave-calendar"
+            },
+            {
+              "id": "sms-attendance-leave-calendar-4",
+              "title": "Leave Requests & Approvals",
+              "description": "Attendance, Leave & Calendar: Leave Requests & Approvals",
+              "src": "/mine/school-management-system/screen_36_leave_requests___approvals.png",
+              "alt": "School Management System — Leave Requests & Approvals",
+              "device": "phone",
+              "category": "attendance-leave-calendar"
+            },
+            {
+              "id": "sms-attendance-leave-calendar-5",
+              "title": "Annual Leave Quota",
+              "description": "Attendance, Leave & Calendar: Annual Leave Quota",
+              "src": "/mine/school-management-system/screen_37_annual_leave_quota.png",
+              "alt": "School Management System — Annual Leave Quota",
+              "device": "phone",
+              "category": "attendance-leave-calendar"
+            },
+            {
+              "id": "sms-attendance-leave-calendar-6",
+              "title": "Academic Holiday Calendar",
+              "description": "Attendance, Leave & Calendar: Academic Holiday Calendar",
+              "src": "/mine/school-management-system/screen_38_academic_holiday_calendar.png",
+              "alt": "School Management System — Academic Holiday Calendar",
+              "device": "phone",
+              "category": "attendance-leave-calendar"
+            }
+          ]
+        },
+        {
+          "id": "exams-marks-analytics",
+          "label": "Exams, Marks & Analytics",
+          "description": "School performance analytics, exam schedules, question bank creation, student marks entry, and gradebook views.",
+          "screens": [
+            {
+              "id": "sms-exams-marks-analytics-1",
+              "title": "Analytics Dashboard",
+              "description": "Exams, Marks & Analytics: Analytics Dashboard",
+              "src": "/mine/school-management-system/screen_11_analytics_dashboard.png",
+              "alt": "School Management System — Analytics Dashboard",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            },
+            {
+              "id": "sms-exams-marks-analytics-2",
+              "title": "Student Marks List",
+              "description": "Exams, Marks & Analytics: Student Marks List",
+              "src": "/mine/school-management-system/screen_19_student_marks.png",
+              "alt": "School Management System — Student Marks List",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            },
+            {
+              "id": "sms-exams-marks-analytics-3",
+              "title": "Student Academic Performance",
+              "description": "Exams, Marks & Analytics: Student Academic Performance",
+              "src": "/mine/school-management-system/screen_20_student_academic_performance.png",
+              "alt": "School Management System — Student Academic Performance",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            },
+            {
+              "id": "sms-exams-marks-analytics-4",
+              "title": "Teacher Performance Analytics",
+              "description": "Exams, Marks & Analytics: Teacher Performance Analytics",
+              "src": "/mine/school-management-system/screen_21_teacher_performance_analytics.png",
+              "alt": "School Management System — Teacher Performance Analytics",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            },
+            {
+              "id": "sms-exams-marks-analytics-5",
+              "title": "Exam Scheduling",
+              "description": "Exams, Marks & Analytics: Exam Scheduling",
+              "src": "/mine/school-management-system/screen_22_exam_scheduling.png",
+              "alt": "School Management System — Exam Scheduling",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            },
+            {
+              "id": "sms-exams-marks-analytics-6",
+              "title": "Question Bank Creator",
+              "description": "Exams, Marks & Analytics: Question Bank Creator",
+              "src": "/mine/school-management-system/screen_23_question_bank_creator.png",
+              "alt": "School Management System — Question Bank Creator",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            },
+            {
+              "id": "sms-exams-marks-analytics-7",
+              "title": "Student Exam Timetable",
+              "description": "Exams, Marks & Analytics: Student Exam Timetable",
+              "src": "/mine/school-management-system/screen_24_student_exam_timetable.png",
+              "alt": "School Management System — Student Exam Timetable",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            },
+            {
+              "id": "sms-exams-marks-analytics-8",
+              "title": "Student Marks Analytics",
+              "description": "Exams, Marks & Analytics: Student Marks Analytics",
+              "src": "/mine/school-management-system/screen_25_student_marks_analytics.png",
+              "alt": "School Management System — Student Marks Analytics",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            },
+            {
+              "id": "sms-exams-marks-analytics-9",
+              "title": "Student Marks Table",
+              "description": "Exams, Marks & Analytics: Student Marks Table",
+              "src": "/mine/school-management-system/screen_26_student_marks_gradebook.png",
+              "alt": "School Management System — Student Marks Table",
+              "device": "phone",
+              "category": "exams-marks-analytics"
+            }
+          ]
+        },
+        {
+          "id": "finance-fees-payroll",
+          "label": "Finance, Fees, Wallet & Payroll",
+          "description": "Income and expense analytics, student fee ledger, fee details, fee structure plans, wallet balance, salary templates, expenditure log, and payroll.",
+          "screens": [
+            {
+              "id": "sms-finance-fees-payroll-1",
+              "title": "Expenses Analytics Dashboard",
+              "description": "Finance, Fees, Wallet & Payroll: Expenses Analytics Dashboard",
+              "src": "/mine/school-management-system/screen_27_expenses_analytics_dashboard.png",
+              "alt": "School Management System — Expenses Analytics Dashboard",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-2",
+              "title": "Income Analytics Dashboard",
+              "description": "Finance, Fees, Wallet & Payroll: Income Analytics Dashboard",
+              "src": "/mine/school-management-system/screen_28_income_analytics_dashboard.png",
+              "alt": "School Management System — Income Analytics Dashboard",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-3",
+              "title": "Student Fee Analytics",
+              "description": "Finance, Fees, Wallet & Payroll: Student Fee Analytics",
+              "src": "/mine/school-management-system/screen_29_student_fee_analytics.png",
+              "alt": "School Management System — Student Fee Analytics",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-4",
+              "title": "Student Fee Ledger",
+              "description": "Finance, Fees, Wallet & Payroll: Student Fee Ledger",
+              "src": "/mine/school-management-system/screen_30_student_fee_ledger___dues.png",
+              "alt": "School Management System — Student Fee Ledger",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-5",
+              "title": "Student Fee Details",
+              "description": "Finance, Fees, Wallet & Payroll: Student Fee Details",
+              "src": "/mine/school-management-system/screen_31_student_fee_details.png",
+              "alt": "School Management System — Student Fee Details",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-6",
+              "title": "Fee Structure Plan",
+              "description": "Finance, Fees, Wallet & Payroll: Fee Structure Plan",
+              "src": "/mine/school-management-system/screen_32_student_fee_structure_plan.png",
+              "alt": "School Management System — Fee Structure Plan",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-7",
+              "title": "Student Wallet & Transactions",
+              "description": "Finance, Fees, Wallet & Payroll: Student Wallet & Transactions",
+              "src": "/mine/school-management-system/screen_10_student_wallet.png",
+              "alt": "School Management System — Student Wallet & Transactions",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-8",
+              "title": "Staff Salary Templates",
+              "description": "Finance, Fees, Wallet & Payroll: Staff Salary Templates",
+              "src": "/mine/school-management-system/screen_33_staff_salary_templates.png",
+              "alt": "School Management System — Staff Salary Templates",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-9",
+              "title": "School Expenditure Log",
+              "description": "Finance, Fees, Wallet & Payroll: School Expenditure Log",
+              "src": "/mine/school-management-system/screen_34_school_expenditure_log.png",
+              "alt": "School Management System — School Expenditure Log",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            },
+            {
+              "id": "sms-finance-fees-payroll-10",
+              "title": "Staff Payroll Ledger",
+              "description": "Finance, Fees, Wallet & Payroll: Staff Payroll Ledger",
+              "src": "/mine/school-management-system/screen_35_staff_payroll_ledger.png",
+              "alt": "School Management System — Staff Payroll Ledger",
+              "device": "phone",
+              "category": "finance-fees-payroll"
+            }
+          ]
+        },
+        {
+          "id": "tasks-inventory-campus",
+          "label": "Tasks, Inventory & Campus Operations",
+          "description": "Inventory dashboard and catalog, task board and review forms, employee KPIs, user directory, chat, canteen, hostel rooms, transport fleet, sports, and helpdesk support.",
+          "screens": [
+            {
+              "id": "sms-tasks-inventory-campus-1",
+              "title": "Inventory Analytics Dashboard",
+              "description": "Tasks, Inventory & Campus Operations: Inventory Analytics Dashboard",
+              "src": "/mine/school-management-system/screen_39_inventory_analytics_dashboard.png",
+              "alt": "School Management System — Inventory Analytics Dashboard",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-2",
+              "title": "Inventory Item Catalog",
+              "description": "Tasks, Inventory & Campus Operations: Inventory Item Catalog",
+              "src": "/mine/school-management-system/screen_40_inventory_item_catalog.png",
+              "alt": "School Management System — Inventory Item Catalog",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-3",
+              "title": "Task Board & Management",
+              "description": "Tasks, Inventory & Campus Operations: Task Board & Management",
+              "src": "/mine/school-management-system/screen_41_task_board___management.png",
+              "alt": "School Management System — Task Board & Management",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-4",
+              "title": "Add / Edit Task Form",
+              "description": "Tasks, Inventory & Campus Operations: Add / Edit Task Form",
+              "src": "/mine/school-management-system/screen_42_add_edit_task_form.png",
+              "alt": "School Management System — Add / Edit Task Form",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-5",
+              "title": "Task Submissions Review",
+              "description": "Tasks, Inventory & Campus Operations: Task Submissions Review",
+              "src": "/mine/school-management-system/screen_43_task_submissions_review.png",
+              "alt": "School Management System — Task Submissions Review",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-6",
+              "title": "My Personal Tasks",
+              "description": "Tasks, Inventory & Campus Operations: My Personal Tasks",
+              "src": "/mine/school-management-system/screen_44_my_personal_tasks.png",
+              "alt": "School Management System — My Personal Tasks",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-7",
+              "title": "Rewards & Leaderboard",
+              "description": "Tasks, Inventory & Campus Operations: Rewards & Leaderboard",
+              "src": "/mine/school-management-system/screen_45_my_rewards___leaderboard.png",
+              "alt": "School Management System — Rewards & Leaderboard",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-8",
+              "title": "Employee KPI Performance",
+              "description": "Tasks, Inventory & Campus Operations: Employee KPI Performance",
+              "src": "/mine/school-management-system/screen_47_employee_kpi_performance.png",
+              "alt": "School Management System — Employee KPI Performance",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-9",
+              "title": "Task Completion Performance",
+              "description": "Tasks, Inventory & Campus Operations: Task Completion Performance",
+              "src": "/mine/school-management-system/screen_48_task_completion_performance.png",
+              "alt": "School Management System — Task Completion Performance",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-10",
+              "title": "User Directory & Roles",
+              "description": "Tasks, Inventory & Campus Operations: User Directory & Roles",
+              "src": "/mine/school-management-system/screen_49_user_directory___roles.png",
+              "alt": "School Management System — User Directory & Roles",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-11",
+              "title": "Messaging & Chat",
+              "description": "Tasks, Inventory & Campus Operations: Messaging & Chat",
+              "src": "/mine/school-management-system/screen_50_messaging___chat.png",
+              "alt": "School Management System — Messaging & Chat",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-12",
+              "title": "Food Court & Canteen",
+              "description": "Tasks, Inventory & Campus Operations: Food Court & Canteen",
+              "src": "/mine/school-management-system/screen_07_food_court___canteen.png",
+              "alt": "School Management System — Food Court & Canteen",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-13",
+              "title": "Hostel Rooms Allocation",
+              "description": "Tasks, Inventory & Campus Operations: Hostel Rooms Allocation",
+              "src": "/mine/school-management-system/screen_51_hostel_rooms_allocation.png",
+              "alt": "School Management System — Hostel Rooms Allocation",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-14",
+              "title": "Transport Management & Fleet",
+              "description": "Tasks, Inventory & Campus Operations: Transport Management & Fleet",
+              "src": "/mine/school-management-system/screen_52_transport_fleet___routes.png",
+              "alt": "School Management System — Transport Management & Fleet",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-15",
+              "title": "Sports & Tournaments",
+              "description": "Tasks, Inventory & Campus Operations: Sports & Tournaments",
+              "src": "/mine/school-management-system/screen_53_sports_tournaments___teams.png",
+              "alt": "School Management System — Sports & Tournaments",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            },
+            {
+              "id": "sms-tasks-inventory-campus-16",
+              "title": "Helpdesk & Support Tickets",
+              "description": "Tasks, Inventory & Campus Operations: Helpdesk & Support Tickets",
+              "src": "/mine/school-management-system/screen_54_helpdesk___support.png",
+              "alt": "School Management System — Helpdesk & Support Tickets",
+              "device": "phone",
+              "category": "tasks-inventory-campus"
+            }
+          ]
+        }
+      ],
+      "interactiveScreens": [],
+      "missingAssetsNote": null,
+      "missingMobileNotice": null,
+      "seo": {
+        "title": "School Management System Case Study | V Sunil Kumar Reddy",
+        "description": "Interface screens built for a School Management System designed to connect with the client's existing database."
+      }
+    }
+  ],
+  "externalApps": [
+    {
+      "id": "app-forex-sigma-signals",
+      "title": "Forex Sigma Signals",
+      "subtitle": "Mobile Application",
+      "badgeLabel": "Mobile App",
+      "categoryLabel": "Live Mobile Build",
+      "description": "Live mobile application accessible on Expo.",
+      "liveUrl": "https://forex-sigma-signals.expo.app/",
+      "actionLabel": "Open Mobile App",
+      "thumbnail": null
+    }
+  ]
+}

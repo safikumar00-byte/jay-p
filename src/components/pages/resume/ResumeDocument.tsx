@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { FaEnvelope, FaGithub, FaGlobe, FaLinkedin } from "react-icons/fa";
+import { FaBehance, FaEnvelope, FaLinkedin, FaPhoneAlt } from "react-icons/fa";
 import { resumeData } from "@/data/resume";
 import { getResumeContent } from "@/lib/content";
 
@@ -36,7 +36,7 @@ export function ResumeDocument() {
           <span className="text-[#d9d9d9] font-bold select-none">•</span>
 
           <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-            <FaGithub className="w-3 h-3 text-[#1a1a1a] shrink-0" aria-hidden="true" />
+            <FaBehance className="w-3 h-3 text-[#1a1a1a] shrink-0" aria-hidden="true" />
             <a
               target="_blank"
               rel="noopener noreferrer"
@@ -50,10 +50,8 @@ export function ResumeDocument() {
           <span className="text-[#d9d9d9] font-bold select-none">•</span>
 
           <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-            <FaGlobe className="w-3 h-3 text-[#1a1a1a] shrink-0" aria-hidden="true" />
+            <FaPhoneAlt className="w-2.5 h-2.5 text-[#1a1a1a] shrink-0" aria-hidden="true" />
             <a
-              target="_blank"
-              rel="noopener noreferrer"
               href={resumeData.contact.website.href}
               className="border-b border-[#1a1a1a] pb-0.5 hover:text-primary hover:border-primary transition-colors"
             >
@@ -203,18 +201,32 @@ export function ResumeDocument() {
           {resumeCopy.sectionHeadings.education}
         </h2>
         {resumeData.education.map((edu) => (
-          <div
-            key={edu.degree}
-            className="flex justify-between items-baseline flex-wrap gap-x-3 gap-y-0.5"
-          >
-            <span className="font-bold text-[12.5px] text-[#1a1a1a]">
-              {edu.degree}
-            </span>
-            <span className="font-bold text-[10.5px] text-[#4a4a4a] whitespace-nowrap">
-              {edu.period}
-            </span>
+          <div key={edu.degree} className="mb-2">
+            <div className="flex justify-between items-baseline flex-wrap gap-x-3 gap-y-0.5">
+              <span className="font-bold text-[12.5px] text-[#1a1a1a]">
+                {edu.degree}
+              </span>
+              <span className="font-bold text-[10.5px] text-[#4a4a4a] whitespace-nowrap">
+                {edu.period}
+              </span>
+            </div>
+            {edu.institution && (
+              <p className="text-[11px] text-[#4a4a4a] mt-0.5">
+                {edu.institution}
+              </p>
+            )}
           </div>
         ))}
+        {resumeData.certifications && resumeData.certifications.length > 0 && (
+          <ul className="list-none m-0 p-0 text-[11px] leading-relaxed flex flex-col gap-0.5 mt-2">
+            {resumeData.certifications.map((cert) => (
+              <li key={cert.title} className="relative pl-3.5">
+                <span className="absolute left-0.5 font-bold">•</span>
+                <strong className="font-bold">{cert.title}</strong> — {cert.issuer} ({cert.date})
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
     </article>
   );

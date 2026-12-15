@@ -1,265 +1,1172 @@
 {
   "hero": {
-    "portrait": "/me.webp",
-    "portraitAlt": "Jay Singh Chauhan — Full-Stack Software Engineer & UI/UX Designer",
-    "title": "Jay Singh Chauhan",
-    "subtitle": "Software Engineer",
-    "bio": "A full stack software engineer and designer with experience across research, strategy, engineering and product design, focused on delivering well-designed digital products.",
+    "portrait": "/avatar-default.svg",
+    "portraitAlt": "V Sunil Kumar Reddy — UI/UX Designer, Graphic Designer & Application Developer",
+    "title": "V Sunil Kumar Reddy",
+    "subtitle": "UI/UX & Graphic Designer",
+    "bio": "Multidisciplinary designer and developer with 3+ years of experience across brand identity, UI/UX product systems, interactive campaigns, and React/Next.js & React Native development.",
     "introBullets": [
       {
         "id": "bullet-1",
-        "prefix": "",
-        "underlinedText": "Level 2 seller on",
-        "underlinedHrefKey": "fiverr",
-        "trailingLinkText": "fiverr",
-        "trailingLinkHrefKey": "fiverr",
-        "trailingLinkHoverColor": "#1DBF73",
+        "prefix": "3+ years in ",
+        "underlinedText": "UI/UX & graphic design",
+        "underlinedHrefKey": "linkedin",
         "badges": [
-          { "socialKey": "fiverr", "title": "Fiverr Profile", "bg": "#1DBF73" }
+          {
+            "socialKey": "linkedin",
+            "title": "LinkedIn Profile",
+            "bg": "#0A66C2"
+          }
         ]
       },
       {
         "id": "bullet-2",
-        "prefix": "Making web pages ",
-        "underlinedText": "since 8th grade",
+        "prefix": "Graphic Designer at ",
+        "underlinedText": "TekWissen Software",
         "underlinedHrefKey": null,
         "badges": []
       },
       {
         "id": "bullet-3",
-        "prefix": "Bachelor’s of ",
-        "underlinedText": "computer applications",
-        "underlinedHrefKey": "linkedin",
+        "prefix": "10+ web & app projects at ",
+        "underlinedText": "Intexm Media",
+        "underlinedHrefKey": null,
         "badges": []
       },
       {
         "id": "bullet-4",
-        "prefix": "",
-        "underlinedText": "60+ projects",
-        "underlinedHrefKey": "github",
-        "suffix": " (mostly pre-AI)",
+        "prefix": "Brand identity portfolio on ",
+        "underlinedText": "Behance",
+        "underlinedHrefKey": "behance",
         "badges": [
-          { "socialKey": "github", "title": "GitHub Profile", "bg": "#0F172A" }
+          {
+            "socialKey": "behance",
+            "title": "Behance Portfolio",
+            "bg": "#1769FF"
+          }
         ]
       },
       {
         "id": "bullet-5",
-        "prefix": "Viral shots on ",
-        "highlightLinkText": "dribbble",
-        "highlightLinkHrefKey": "dribbble",
-        "highlightLinkHoverColor": "#EA4C89",
-        "middleText": " with ",
-        "underlinedText": "20k+ views",
-        "underlinedHrefKey": "dribbble",
-        "badges": [
-          { "socialKey": "dribbble", "title": "Dribbble Profile", "bg": "#EA4C89" }
-        ]
+        "prefix": "40+ mobile screens for ",
+        "underlinedText": "Visionicx App",
+        "underlinedHrefKey": null,
+        "badges": []
       },
       {
         "id": "bullet-6",
-        "prefix": "",
-        "underlinedText": "Trying best to build",
+        "prefix": "B.Tech EEE graduate & ",
+        "underlinedText": "IIT certified",
         "underlinedHrefKey": "linkedin",
-        "badges": [
-          { "socialKey": "linkedin", "title": "LinkedIn Profile", "bg": "#0A66C2" },
-          { "socialKey": "instagram", "title": "Instagram Profile", "gradient": "from-[#f09433] via-[#e6683c] to-[#bc1888]" }
-        ]
+        "badges": []
       }
     ]
   },
   "featuredProjects": {
     "title": "Featured Projects",
-    "subtitle": "Selected work",
+    "subtitle": "Selected brand work",
     "ctaLabel": "View all projects",
     "ctaHref": "/projects",
-    "count": 2
+    "count": 4
   },
   "businesses": {
-    "title": "Businesses",
-    "subtitle": "I have worked with",
+    "title": "Selected Brand Work",
+    "subtitle": "Curated Behance archive",
     "logos": [
-      { "name": "Fiverr", "src": "/Client/logos/fiverr.webp" },
-      { "name": "St. Peters Pharmacy", "src": "/Client/logos/image 9.webp" },
-      { "name": "Mevasa", "src": "/Client/logos/image 11.webp" },
-      { "name": "Kangaroo Fight Gear", "src": "/Client/logos/image 12.webp" },
-      { "name": "Smart Tech", "src": "/Client/logos/image 13.webp" },
-      { "name": "Partner 18", "src": "/Client/logos/image 18.webp" },
-      { "name": "Partner 20", "src": "/Client/logos/image 20.webp" }
+      {
+        "name": "Bug Blooms",
+        "src": "/mine/brand-gallery/bug-bloons/bug-bloons-logo-symbol-organic-monogram-light-01.jpg"
+      },
+      {
+        "name": "Volt Matrix",
+        "src": "/mine/brand-gallery/volt-matrix/volt-matrix-identity-cloud-design-system-01.jpg"
+      },
+      {
+        "name": "Urban Sprouts",
+        "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-logo-horizontal-green-01.svg"
+      },
+      {
+        "name": "Siddarth Forex",
+        "src": "/mine/brand-gallery/sfx-forex/sfx-forex-logo-primary-horizontal-01.jpg"
+      }
     ],
     "ratingCard": {
-      "rating": "5.0",
-      "ratingScale": "/5",
-      "note": "not kidding even :)",
-      "summary": "55+ 5 star reviews from my clients on 86+ projects",
-      "clientsHeading": "My Clients",
+      "rating": "7",
+      "ratingScale": "projects",
+      "note": "Behance archive",
+      "summary": "Selected brand identity systems, visual manuals, and product design works — each linked directly to its approved Behance showcase.",
+      "clientsHeading": "Featured Archives",
       "avatars": [
-        { "src": "/Client/images/jordi.webp", "alt": "Jordi Bouman" },
-        { "src": "/Client/images/quintin.webp", "alt": "Quintin Gibbes" },
-        { "src": "/Client/images/lovish.webp", "alt": "Lovish Gulati" }
+        {
+          "src": "/mine/brand-gallery/bug-bloons/bug-bloons-logo-symbol-organic-monogram-light-01.jpg",
+          "alt": "Bug Blooms"
+        },
+        {
+          "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-logo-symbol-primary-duotone-01.svg",
+          "alt": "Urban Sprouts"
+        },
+        {
+          "src": "/mine/brand-gallery/sfx-forex/sfx-forex-logo-symbol-launcher-transparent-01.png",
+          "alt": "Siddarth Forex"
+        }
       ],
-      "extraCountLabel": "+33",
-      "clientsSubtitle": "Trusted clients worldwide",
-      "ctaLabel": "Start a project",
-      "ctaHref": "#ask-me"
+      "extraCountLabel": "+4",
+      "clientsSubtitle": "Behance brand identity collection",
+      "ctaLabel": "View Behance Archive",
+      "ctaHref": "https://www.behance.net/8fc59bee"
     }
   },
   "snapshots": {
-    "title": "Snapshots",
-    "subtitle": "Some random clicks",
+    "title": "My Graphic Design Wall",
+    "subtitle": "Brand creatives, posters, social media posts & carousels",
+    "description": "An interactive showcase of brand campaigns, social media posts, posters, company profiles, and carousel graphics crafted across client engagements.",
+    "wallBadgeTop": "Graphic Wall",
+    "wallBadgeBottomTop": "Brand",
+    "wallBadgeBottomBottom": "creatives",
+    "captionHint": "Drag the wall to explore · Click any design to open its full brand collection",
     "photos": [
       {
-        "src": "/Jay Pics/mee.webp",
-        "caption": "Just me!",
-        "emoji": "😃",
+        "src": "/mine/graphic_designs/tristoneCarouselBanners/webp/tristone_creations_1.webp",
+        "caption": "Tristone Brand",
+        "emoji": "✨",
         "rot": "-rotate-[5deg]",
         "offset": "translate-y-4 md:translate-y-6",
+        "brandKey": "tristoneCarouselBanners",
         "badge": {
-          "text": ["Good", "Memories", "Good", "Times"],
+          "text": [
+            "Brand",
+            "Campaign",
+            "Social"
+          ],
           "bgColor": "bg-[#cce5b1]",
           "textColor": "text-[#2e4d1a]"
         }
       },
       {
-        "src": "/Jay Pics/dont even ask.webp",
-        "caption": "Don't even ask",
-        "emoji": "🤫",
+        "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_1.webp",
+        "caption": "Singapore Tour",
+        "emoji": "✈️",
         "rot": "-rotate-[2deg]",
-        "offset": "-translate-y-4 md:-translate-y-5"
+        "offset": "-translate-y-4 md:-translate-y-5",
+        "brandKey": "travellersBridge"
       },
       {
-        "src": "/Jay Pics/pool day.webp",
-        "caption": "Pool day",
-        "emoji": "🏊‍♂️",
+        "src": "/mine/graphic_designs/ani_visa_services/webp/ani_1.webp",
+        "caption": "Europe & UK",
+        "emoji": "🛂",
         "rot": "rotate-[6deg]",
-        "offset": "translate-y-6 md:translate-y-8"
+        "offset": "translate-y-6 md:translate-y-8",
+        "brandKey": "ani_visa_services"
       },
       {
-        "src": "/Jay Pics/good food.webp",
-        "caption": "Food so Good !!",
-        "emoji": "🍝",
+        "src": "/mine/graphic_designs/studentCare/webp/studnet_care_1.webp",
+        "caption": "Study in UK",
+        "emoji": "🎓",
         "rot": "rotate-[4deg]",
         "offset": "-translate-y-2 md:-translate-y-3",
+        "brandKey": "studentCare",
         "badge": {
-          "text": ["Tasty", "Bites"],
+          "text": [
+            "Education",
+            "Poster"
+          ],
           "bgColor": "bg-[#bce6e6]",
           "textColor": "text-[#0a484d]"
         }
       },
       {
-        "src": "/Jay Pics/tea and bun maska.webp",
-        "caption": "Casual day",
-        "emoji": "☕",
+        "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_1.webp",
+        "caption": "Nortiqa Travel",
+        "emoji": "🏝️",
         "rot": "-rotate-[4deg]",
-        "offset": "translate-y-3 md:translate-y-5"
+        "offset": "translate-y-3 md:translate-y-5",
+        "brandKey": "nortiqa"
       },
       {
-        "src": "/Jay Pics/ux study.webp",
-        "caption": "UX Study",
-        "emoji": "🎨",
+        "src": "/mine/graphic_designs/QuantHexa/webp/quantHexa_1.webp",
+        "caption": "Agri-Drones",
+        "emoji": "🚁",
         "rot": "rotate-[3deg]",
         "offset": "-translate-y-5 md:-translate-y-6",
+        "brandKey": "QuantHexa",
         "badge": {
-          "text": ["Late", "Night", "Work"],
+          "text": [
+            "Product",
+            "Campaign"
+          ],
           "bgColor": "bg-[#ffe5b4]",
           "textColor": "text-[#6b3c00]"
         }
       },
       {
-        "src": "/Jay Pics/anime.webp",
-        "caption": "Anime mode",
-        "emoji": "⚔️",
+        "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_1.webp",
+        "caption": "Insights Slide",
+        "emoji": "📊",
+        "rot": "rotate-[3deg]",
+        "offset": "translate-y-4 md:translate-y-5",
+        "brandKey": "inights_carousel"
+      },
+      {
+        "src": "/mine/graphic_designs/tristoneCarouselBanners/webp/tristone_creations_2.webp",
+        "caption": "Ad Ecosystem",
+        "emoji": "🎯",
         "rot": "-rotate-[5deg]",
-        "offset": "translate-y-5 md:translate-y-7"
+        "offset": "translate-y-5 md:translate-y-7",
+        "brandKey": "tristoneCarouselBanners"
       },
       {
-        "src": "/Jay Pics/noodles.webp",
-        "caption": "Noodles time",
-        "emoji": "🍜",
+        "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_2.webp",
+        "caption": "Cruise Line",
+        "emoji": "🚢",
         "rot": "rotate-[4deg]",
-        "offset": "-translate-y-3 md:-translate-y-4"
+        "offset": "-translate-y-3 md:-translate-y-4",
+        "brandKey": "travellersBridge"
       },
       {
-        "src": "/Jay Pics/prayering.webp",
-        "caption": "Peace & prayers",
-        "emoji": "🙏",
+        "src": "/mine/graphic_designs/ani_visa_services/webp/ani_2.webp",
+        "caption": "Schengen Visa",
+        "emoji": "🌍",
         "rot": "rotate-[2deg]",
         "offset": "-translate-y-4 md:-translate-y-5",
+        "brandKey": "ani_visa_services",
         "badge": {
-          "text": ["Peaceful", "Vibes"],
+          "text": [
+            "Travel",
+            "Creatives"
+          ],
           "bgColor": "bg-[#e3d8f5]",
           "textColor": "text-[#462168]"
         }
       },
       {
-        "src": "/Jay Pics/water.webp",
-        "caption": "Water view",
-        "emoji": "🌊",
+        "src": "/mine/graphic_designs/studentCare/webp/studnet_care_2.webp",
+        "caption": "Bradford Intake",
+        "emoji": "📚",
         "rot": "-rotate-[5deg]",
-        "offset": "translate-y-5 md:translate-y-7"
+        "offset": "translate-y-5 md:translate-y-7",
+        "brandKey": "studentCare"
       },
       {
-        "src": "/Jay Pics/jay engraved.webp",
-        "caption": "Jay engraved",
-        "emoji": "✍️",
+        "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_2.webp",
+        "caption": "Company Profile",
+        "emoji": "📖",
         "rot": "rotate-[3deg]",
-        "offset": "-translate-y-3 md:-translate-y-4"
+        "offset": "-translate-y-3 md:-translate-y-4",
+        "brandKey": "nortiqa"
       },
       {
-        "src": "/Jay Pics/deer.webp",
-        "caption": "Nature & Deer",
-        "emoji": "🦌",
+        "src": "/mine/graphic_designs/QuantHexa/webp/quantHexa_2.webp",
+        "caption": "Precision Tech",
+        "emoji": "🌱",
         "rot": "-rotate-[4deg]",
-        "offset": "translate-y-3 md:translate-y-5"
+        "offset": "translate-y-3 md:translate-y-5",
+        "brandKey": "QuantHexa"
+      },
+      {
+        "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_2.webp",
+        "caption": "Carousel Series",
+        "emoji": "🧩",
+        "rot": "-rotate-[3deg]",
+        "offset": "-translate-y-4 md:-translate-y-5",
+        "brandKey": "inights_carousel"
       }
-    ]
+    ],
+    "brandCollections": {
+      "tristoneCarouselBanners": {
+        "brandKey": "tristoneCarouselBanners",
+        "brandName": "Tristone Creations",
+        "categoryLabel": "Brand & Carousel Campaigns",
+        "description": "Brand identity lockups, advertising ecosystem visuals, and social carousel banners for Tristone Creations.",
+        "images": [
+          {
+            "src": "/mine/graphic_designs/tristoneCarouselBanners/webp/tristone_creations_1.webp",
+            "title": "Tristone Creations — Creative 01",
+            "alt": "Tristone Creations Brand & Carousel Campaigns graphic 1"
+          },
+          {
+            "src": "/mine/graphic_designs/tristoneCarouselBanners/webp/tristone_creations_2.webp",
+            "title": "Tristone Creations — Creative 02",
+            "alt": "Tristone Creations Brand & Carousel Campaigns graphic 2"
+          },
+          {
+            "src": "/mine/graphic_designs/tristoneCarouselBanners/webp/tristone_creations_3.webp",
+            "title": "Tristone Creations — Creative 03",
+            "alt": "Tristone Creations Brand & Carousel Campaigns graphic 3"
+          },
+          {
+            "src": "/mine/graphic_designs/tristoneCarouselBanners/webp/tristone_creations_4.webp",
+            "title": "Tristone Creations — Creative 04",
+            "alt": "Tristone Creations Brand & Carousel Campaigns graphic 4"
+          },
+          {
+            "src": "/mine/graphic_designs/tristoneCarouselBanners/webp/tristone_creations_5.webp",
+            "title": "Tristone Creations — Creative 05",
+            "alt": "Tristone Creations Brand & Carousel Campaigns graphic 5"
+          }
+        ]
+      },
+      "travellersBridge": {
+        "brandKey": "travellersBridge",
+        "brandName": "Travellers Bridge",
+        "categoryLabel": "Travel Campaign Posters",
+        "description": "International tour packages, cruise itineraries, and destination marketing creatives for Travellers Bridge.",
+        "images": [
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_1.webp",
+            "title": "Travellers Bridge — Creative 01",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 1"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_2.webp",
+            "title": "Travellers Bridge — Creative 02",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 2"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_3.webp",
+            "title": "Travellers Bridge — Creative 03",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 3"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_4.webp",
+            "title": "Travellers Bridge — Creative 04",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 4"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_5.webp",
+            "title": "Travellers Bridge — Creative 05",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 5"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_6.webp",
+            "title": "Travellers Bridge — Creative 06",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 6"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_7.webp",
+            "title": "Travellers Bridge — Creative 07",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 7"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_8.webp",
+            "title": "Travellers Bridge — Creative 08",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 8"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_9.webp",
+            "title": "Travellers Bridge — Creative 09",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 9"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_10.webp",
+            "title": "Travellers Bridge — Creative 10",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 10"
+          },
+          {
+            "src": "/mine/graphic_designs/travellersBridge/webp/travellers_bridge_11.webp",
+            "title": "Travellers Bridge — Creative 11",
+            "alt": "Travellers Bridge Travel Campaign Posters graphic 11"
+          }
+        ]
+      },
+      "ani_visa_services": {
+        "brandKey": "ani_visa_services",
+        "brandName": "Ani Visa Services",
+        "categoryLabel": "Visa & Immigration Graphics",
+        "description": "Country-specific visa advisory cards, Europe/UK/Schengen campaign creatives, and consultation graphics.",
+        "images": [
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_1.webp",
+            "title": "Ani Visa Services — Creative 01",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 1"
+          },
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_2.webp",
+            "title": "Ani Visa Services — Creative 02",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 2"
+          },
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_3.webp",
+            "title": "Ani Visa Services — Creative 03",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 3"
+          },
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_4.webp",
+            "title": "Ani Visa Services — Creative 04",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 4"
+          },
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_5.webp",
+            "title": "Ani Visa Services — Creative 05",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 5"
+          },
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_6.webp",
+            "title": "Ani Visa Services — Creative 06",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 6"
+          },
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_7.webp",
+            "title": "Ani Visa Services — Creative 07",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 7"
+          },
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_8.webp",
+            "title": "Ani Visa Services — Creative 08",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 8"
+          },
+          {
+            "src": "/mine/graphic_designs/ani_visa_services/webp/ani_9.webp",
+            "title": "Ani Visa Services — Creative 09",
+            "alt": "Ani Visa Services Visa & Immigration Graphics graphic 9"
+          }
+        ]
+      },
+      "studentCare": {
+        "brandKey": "studentCare",
+        "brandName": "Student Care",
+        "categoryLabel": "Study Abroad Creatives",
+        "description": "Overseas university intake posters, UK & global study campaigns, and student counseling social graphics.",
+        "images": [
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_1.webp",
+            "title": "Student Care — Creative 01",
+            "alt": "Student Care Study Abroad Creatives graphic 1"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_2.webp",
+            "title": "Student Care — Creative 02",
+            "alt": "Student Care Study Abroad Creatives graphic 2"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_3.webp",
+            "title": "Student Care — Creative 03",
+            "alt": "Student Care Study Abroad Creatives graphic 3"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_4.webp",
+            "title": "Student Care — Creative 04",
+            "alt": "Student Care Study Abroad Creatives graphic 4"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_5.webp",
+            "title": "Student Care — Creative 05",
+            "alt": "Student Care Study Abroad Creatives graphic 5"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_6.webp",
+            "title": "Student Care — Creative 06",
+            "alt": "Student Care Study Abroad Creatives graphic 6"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_7.webp",
+            "title": "Student Care — Creative 07",
+            "alt": "Student Care Study Abroad Creatives graphic 7"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_8.webp",
+            "title": "Student Care — Creative 08",
+            "alt": "Student Care Study Abroad Creatives graphic 8"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_9.webp",
+            "title": "Student Care — Creative 09",
+            "alt": "Student Care Study Abroad Creatives graphic 9"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_10.webp",
+            "title": "Student Care — Creative 10",
+            "alt": "Student Care Study Abroad Creatives graphic 10"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_11.webp",
+            "title": "Student Care — Creative 11",
+            "alt": "Student Care Study Abroad Creatives graphic 11"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_12.webp",
+            "title": "Student Care — Creative 12",
+            "alt": "Student Care Study Abroad Creatives graphic 12"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_13.webp",
+            "title": "Student Care — Creative 13",
+            "alt": "Student Care Study Abroad Creatives graphic 13"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_14.webp",
+            "title": "Student Care — Creative 14",
+            "alt": "Student Care Study Abroad Creatives graphic 14"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_15.webp",
+            "title": "Student Care — Creative 15",
+            "alt": "Student Care Study Abroad Creatives graphic 15"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_16.webp",
+            "title": "Student Care — Creative 16",
+            "alt": "Student Care Study Abroad Creatives graphic 16"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_17.webp",
+            "title": "Student Care — Creative 17",
+            "alt": "Student Care Study Abroad Creatives graphic 17"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_18.webp",
+            "title": "Student Care — Creative 18",
+            "alt": "Student Care Study Abroad Creatives graphic 18"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_19.webp",
+            "title": "Student Care — Creative 19",
+            "alt": "Student Care Study Abroad Creatives graphic 19"
+          },
+          {
+            "src": "/mine/graphic_designs/studentCare/webp/studnet_care_20.webp",
+            "title": "Student Care — Creative 20",
+            "alt": "Student Care Study Abroad Creatives graphic 20"
+          }
+        ]
+      },
+      "nortiqa": {
+        "brandKey": "nortiqa",
+        "brandName": "Nortiqa",
+        "categoryLabel": "Company Profile & Editorial",
+        "description": "Multi-page corporate travel profile layouts, editorial brochure spreads, and destination service collateral.",
+        "images": [
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_1.webp",
+            "title": "Nortiqa — Creative 01",
+            "alt": "Nortiqa Company Profile & Editorial graphic 1"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_2.webp",
+            "title": "Nortiqa — Creative 02",
+            "alt": "Nortiqa Company Profile & Editorial graphic 2"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_3.webp",
+            "title": "Nortiqa — Creative 03",
+            "alt": "Nortiqa Company Profile & Editorial graphic 3"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_4.webp",
+            "title": "Nortiqa — Creative 04",
+            "alt": "Nortiqa Company Profile & Editorial graphic 4"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_5.webp",
+            "title": "Nortiqa — Creative 05",
+            "alt": "Nortiqa Company Profile & Editorial graphic 5"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_6.webp",
+            "title": "Nortiqa — Creative 06",
+            "alt": "Nortiqa Company Profile & Editorial graphic 6"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_7.webp",
+            "title": "Nortiqa — Creative 07",
+            "alt": "Nortiqa Company Profile & Editorial graphic 7"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_8.webp",
+            "title": "Nortiqa — Creative 08",
+            "alt": "Nortiqa Company Profile & Editorial graphic 8"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_9.webp",
+            "title": "Nortiqa — Creative 09",
+            "alt": "Nortiqa Company Profile & Editorial graphic 9"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_10.webp",
+            "title": "Nortiqa — Creative 10",
+            "alt": "Nortiqa Company Profile & Editorial graphic 10"
+          },
+          {
+            "src": "/mine/graphic_designs/nortiqa/webp/nortiqa_11.webp",
+            "title": "Nortiqa — Creative 11",
+            "alt": "Nortiqa Company Profile & Editorial graphic 11"
+          }
+        ]
+      },
+      "QuantHexa": {
+        "brandKey": "QuantHexa",
+        "brandName": "QuantHexa",
+        "categoryLabel": "Agri-Drone Technology Creatives",
+        "description": "Precision agriculture drone product launch graphics and technical promotional creatives for QuantHexa.",
+        "images": [
+          {
+            "src": "/mine/graphic_designs/QuantHexa/webp/quantHexa_1.webp",
+            "title": "QuantHexa — Creative 01",
+            "alt": "QuantHexa Agri-Drone Technology Creatives graphic 1"
+          },
+          {
+            "src": "/mine/graphic_designs/QuantHexa/webp/quantHexa_2.webp",
+            "title": "QuantHexa — Creative 02",
+            "alt": "QuantHexa Agri-Drone Technology Creatives graphic 2"
+          }
+        ]
+      },
+      "inights_carousel": {
+        "brandKey": "inights_carousel",
+        "brandName": "Insights Carousels",
+        "categoryLabel": "Editorial & Social Carousels",
+        "description": "Square social carousel educational slides and editorial visual storytelling graphics.",
+        "images": [
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_1.webp",
+            "title": "Insights Carousels — Creative 01",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 1"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_2.webp",
+            "title": "Insights Carousels — Creative 02",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 2"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_3.webp",
+            "title": "Insights Carousels — Creative 03",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 3"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_4.webp",
+            "title": "Insights Carousels — Creative 04",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 4"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_5.webp",
+            "title": "Insights Carousels — Creative 05",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 5"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_6.webp",
+            "title": "Insights Carousels — Creative 06",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 6"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_7.webp",
+            "title": "Insights Carousels — Creative 07",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 7"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_8.webp",
+            "title": "Insights Carousels — Creative 08",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 8"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_9.webp",
+            "title": "Insights Carousels — Creative 09",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 9"
+          },
+          {
+            "src": "/mine/graphic_designs/inights_carousel/webp/insights_carousel_10.webp",
+            "title": "Insights Carousels — Creative 10",
+            "alt": "Insights Carousels Editorial & Social Carousels graphic 10"
+          }
+        ]
+      }
+    }
   },
   "previousPortfolios": {
-    "title": "Previous Portfolios",
-    "subtitle": "Versions over the years",
+    "title": "Interactive Experiences",
+    "subtitle": "33 mobile landing, fintech & interactive game previews",
     "versions": [
       {
-        "id": "v1",
-        "version": "v 1.0",
-        "title": "Version 1.0",
-        "description": "First ever portfolio I designed and developed for myself.",
-        "url": "https://my-portfolio-three-phi-bktqkls5kv.vercel.app/",
-        "displayUrl": "my-portfolio-three-phi-bktqkls5kv.vercel.app",
-        "year": "2024",
+        "id": "exp-piramal",
+        "version": "Piramal LP",
+        "title": "Personal Loan Landing",
+        "description": "Responsive personal loan acquisition landing page built with Bootstrap layout rules and sticky conversion CTA.",
+        "url": "/mine/html-categories/fintech/pirmalfinance/piramalfinance.html",
+        "displayUrl": "/mine/html-categories/fintech/pirmalfinance/piramalfinance.html",
+        "year": "Fintech",
         "stats": {
-          "totalVisitors": "35",
-          "avgSessionTime": "20s",
-          "mostVisitedPage": "/projects",
-          "contactClicked": "8"
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Sticky CTA Funnel",
+          "contactClicked": "Bootstrap"
         }
       },
       {
-        "id": "v2",
-        "version": "v 2.0",
-        "title": "Version 2.0",
-        "description": "Second iteration focusing on minimalism and warm design",
-        "url": "https://dev-portfolio-rose-kappa.vercel.app/",
-        "displayUrl": "dev-portfolio-rose-kappa.vercel.app",
-        "year": "2025",
+        "id": "exp-gridmoney",
+        "version": "Grid Boxes",
+        "title": "Rotating Boxes",
+        "description": "Interactive orbital gift-box game that animates rotation into alignment, triggers reward popup, and runs a live countdown timer.",
+        "url": "/mine/html-categories/games/gridMoney/gridMoney.html",
+        "displayUrl": "/mine/html-categories/games/gridMoney/gridMoney.html",
+        "year": "Mini-Game",
         "stats": {
-          "totalVisitors": "1.2k",
-          "avgSessionTime": "45s",
-          "mostVisitedPage": "/work",
-          "contactClicked": "42"
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Reward Popup",
+          "contactClicked": "Vanilla JS"
         }
       },
       {
-        "id": "v3",
-        "version": "v 3.0",
-        "title": "Version 3.0",
-        "description": "Third iteration with interactive UI, and polished design.",
-        "url": "https://jaysinghchauhan.com",
-        "displayUrl": "jaysinghchauhan.com",
-        "year": "2026",
+        "id": "exp-spin-first",
+        "version": "Spin v1",
+        "title": "Spin & Win",
+        "description": "Interactive prize wheel flow with spin transition, wallet header, and HTML5 canvas confetti celebration overlay.",
+        "url": "/mine/html-categories/games/spins-all/first/first.html",
+        "displayUrl": "/mine/html-categories/games/spins-all/first/first.html",
+        "year": "Spin Wheel",
         "stats": {
-          "totalVisitors": "3.8k",
-          "avgSessionTime": "1m 15s",
-          "mostVisitedPage": "/home",
-          "contactClicked": "120"
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Prize Wheel",
+          "contactClicked": "HTML5"
+        }
+      },
+      {
+        "id": "exp-spin-sec",
+        "version": "Spin v2",
+        "title": "Lucky Spin Wheel",
+        "description": "Continuous rotating prize wheel variation with animated spin trigger button, winner modal, and confetti burst.",
+        "url": "/mine/html-categories/games/spins-all/sec/Spins.html",
+        "displayUrl": "/mine/html-categories/games/spins-all/sec/Spins.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Lucky Wheel",
+          "contactClicked": "HTML5"
+        }
+      },
+      {
+        "id": "exp-cbform1",
+        "version": "CredBuddha Form",
+        "title": "CredBuddha Loan Application",
+        "description": "Mobile loan application funnel with step prompts and benefit cards.",
+        "url": "/mine/html-categories/fintech/cbform1/CredbuddhaLandingPage.html",
+        "displayUrl": "/mine/html-categories/fintech/cbform1/CredbuddhaLandingPage.html",
+        "year": "Fintech",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Loan Funnel",
+          "contactClicked": "HTML5 & CSS"
+        }
+      },
+      {
+        "id": "exp-cblanding2",
+        "version": "CredBuddha App LP",
+        "title": "CredBuddha Mobile LP",
+        "description": "App-focused fintech landing page showcasing quick disbursal highlights.",
+        "url": "/mine/html-categories/fintech/cblanidngpage2/index.html",
+        "displayUrl": "/mine/html-categories/fintech/cblanidngpage2/index.html",
+        "year": "Fintech",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "App Showcase",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-fintech-l3",
+        "version": "Loan LP v3",
+        "title": "Personal Loan Funnel",
+        "description": "Compact mobile fintech form and instant eligibility layout.",
+        "url": "/mine/html-categories/fintech/landing3/Document.html",
+        "displayUrl": "/mine/html-categories/fintech/landing3/Document.html",
+        "year": "Fintech",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Quick Apply",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-lowcredit",
+        "version": "LowCredit Form",
+        "title": "LowCredit Application LP",
+        "description": "Low-credit borrower onboarding form with guided steps.",
+        "url": "/mine/html-categories/fintech/lowcredit/FormLandingPage.html",
+        "displayUrl": "/mine/html-categories/fintech/lowcredit/FormLandingPage.html",
+        "year": "Fintech",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Lead Capture",
+          "contactClicked": "HTML5 & CSS"
+        }
+      },
+      {
+        "id": "exp-piramal5",
+        "version": "Piramal v2",
+        "title": "Piramal Loan Showcase",
+        "description": "Multi-card personal loan benefits and eligibility overview page.",
+        "url": "/mine/html-categories/fintech/pirmalfinance5/PirmalFinance.html",
+        "displayUrl": "/mine/html-categories/fintech/pirmalfinance5/PirmalFinance.html",
+        "year": "Fintech",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Eligibility Guide",
+          "contactClicked": "Tailwind & JS"
+        }
+      },
+      {
+        "id": "exp-five",
+        "version": "Mega Spin",
+        "title": "Spin & Win Mega Bonus",
+        "description": "Interactive wheel spin experience with bonus reward triggers.",
+        "url": "/mine/html-categories/games/five/five.html",
+        "displayUrl": "/mine/html-categories/games/five/five.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Bonus Wheel",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-grid",
+        "version": "Grid Box",
+        "title": "Reward Grid Box",
+        "description": "Interactive grid reward selection experience with instant reveal.",
+        "url": "/mine/html-categories/games/grid/GridBox.html",
+        "displayUrl": "/mine/html-categories/games/grid/GridBox.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Tile Picker",
+          "contactClicked": "HTML5 & CSS"
+        }
+      },
+      {
+        "id": "exp-grid-box",
+        "version": "Grid Box v2",
+        "title": "Animated Grid Box",
+        "description": "Animated prize box grid with hand pointer cue and celebration modal.",
+        "url": "/mine/html-categories/games/grid-box/Grid-Box.html",
+        "displayUrl": "/mine/html-categories/games/grid-box/Grid-Box.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Animated Reveal",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-holi",
+        "version": "Holi Wheel",
+        "title": "Holi Festive Spin Wheel",
+        "description": "Festive-themed interactive prize spin wheel experience.",
+        "url": "/mine/html-categories/games/holi/holi.html",
+        "displayUrl": "/mine/html-categories/games/holi/holi.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Festive Theme",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-luckyspin",
+        "version": "Lucky Spin",
+        "title": "Lucky Spin Wheel Pro",
+        "description": "Interactive canvas-backed lucky wheel with instant reward popup.",
+        "url": "/mine/html-categories/games/lucky-spin/LuckySpinWheel.html",
+        "displayUrl": "/mine/html-categories/games/lucky-spin/LuckySpinWheel.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Canvas Wheel",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-memory",
+        "version": "Memory Game",
+        "title": "Card Memory Challenge",
+        "description": "Interactive flip-card matching game built for mobile web.",
+        "url": "/mine/html-categories/games/memory-game/MemoryGame.html",
+        "displayUrl": "/mine/html-categories/games/memory-game/MemoryGame.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Card Match",
+          "contactClicked": "Vanilla JS"
+        }
+      },
+      {
+        "id": "exp-memory-shuffle",
+        "version": "Memory Shuffle",
+        "title": "Shuffle Memory Game",
+        "description": "Memory card matching game with animated shuffle interactions.",
+        "url": "/mine/html-categories/games/memory-game-shuffle/MemoryGameShuffle.html",
+        "displayUrl": "/mine/html-categories/games/memory-game-shuffle/MemoryGameShuffle.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Shuffle Logic",
+          "contactClicked": "Vanilla JS"
+        }
+      },
+      {
+        "id": "exp-mystery-box",
+        "version": "Mystery Box",
+        "title": "Mystery Gift Box",
+        "description": "Tap-to-unbox interactive gift reveal with prize summary.",
+        "url": "/mine/html-categories/games/mystery_box/index.html",
+        "displayUrl": "/mine/html-categories/games/mystery_box/index.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Gift Reveal",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-scratch",
+        "version": "Scratch Card",
+        "title": "Scratch & Win Card",
+        "description": "Interactive scratch-to-reveal reward card mini-game.",
+        "url": "/mine/html-categories/games/royalityprogram/ScratchCard.html",
+        "displayUrl": "/mine/html-categories/games/royalityprogram/ScratchCard.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Scratch Reveal",
+          "contactClicked": "Canvas & JS"
+        }
+      },
+      {
+        "id": "exp-rummyculture",
+        "version": "Rummy Culture",
+        "title": "Rummy Culture Interactive",
+        "description": "Mobile promotional game experience for Rummy Culture.",
+        "url": "/mine/html-categories/games/rummyculture/RummyCulture.html",
+        "displayUrl": "/mine/html-categories/games/rummyculture/RummyCulture.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Promo Experience",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-rummytime",
+        "version": "Rummy Time",
+        "title": "Rummy Time Interactive",
+        "description": "Mobile interactive promo game designed for Rummy Time.",
+        "url": "/mine/html-categories/games/rummytime/RummyTime.html",
+        "displayUrl": "/mine/html-categories/games/rummytime/RummyTime.html",
+        "year": "Mini-Game",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Game Promo",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-spinwheel",
+        "version": "Bonus Wheel",
+        "title": "Bonus Prize Spin Wheel",
+        "description": "Interactive bonus prize wheel with pointer arrow and claim flow.",
+        "url": "/mine/html-categories/games/spin-wheel/Spin_Wheel.html",
+        "displayUrl": "/mine/html-categories/games/spin-wheel/Spin_Wheel.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Claim Flow",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-spin5",
+        "version": "Spin 5",
+        "title": "Royalty Win Spin",
+        "description": "Interactive wheel spin experience with live marker and reward card.",
+        "url": "/mine/html-categories/games/spin5/Spin5.html",
+        "displayUrl": "/mine/html-categories/games/spin5/Spin5.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Royalty Theme",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-spin6",
+        "version": "Spin 6",
+        "title": "Leaderboard Spin",
+        "description": "Gamified prize wheel with leaderboard and claim steps.",
+        "url": "/mine/html-categories/games/spin6/Spin6.html",
+        "displayUrl": "/mine/html-categories/games/spin6/Spin6.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Leaderboard",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-spins-eight",
+        "version": "Spin 8",
+        "title": "Multi-Tier Spin Wheel",
+        "description": "Interactive radial spin wheel with animated rings and claim CTA.",
+        "url": "/mine/html-categories/games/spins-all/eight/spins.html",
+        "displayUrl": "/mine/html-categories/games/spins-all/eight/spins.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Radial Rings",
+          "contactClicked": "Tailwind & JS"
+        }
+      },
+      {
+        "id": "exp-spins-six",
+        "version": "Spin 6 Alt",
+        "title": "Dual Wheel Experience",
+        "description": "Layered inner/outer wheel spin game with reward banners.",
+        "url": "/mine/html-categories/games/spins-all/six/six.html",
+        "displayUrl": "/mine/html-categories/games/spins-all/six/six.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Layered Wheel",
+          "contactClicked": "Tailwind & JS"
+        }
+      },
+      {
+        "id": "exp-spinwheel3",
+        "version": "Spin Wheel 3",
+        "title": "Earnings Balance Spin",
+        "description": "Spin wheel game with running earnings counter pill.",
+        "url": "/mine/html-categories/games/SpinWheel3/SpinWheel3.html",
+        "displayUrl": "/mine/html-categories/games/SpinWheel3/SpinWheel3.html",
+        "year": "Spin Wheel",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Balance HUD",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-lowcredit-offer",
+        "version": "LC Offer LP",
+        "title": "LowCredit Offer Page",
+        "description": "Rewards-led credit offer page with benefit highlights.",
+        "url": "/mine/html-categories/rewards/lowcreditoffer/Landingpage.html",
+        "displayUrl": "/mine/html-categories/rewards/lowcreditoffer/Landingpage.html",
+        "year": "Rewards",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Offer Cards",
+          "contactClicked": "Bootstrap"
+        }
+      },
+      {
+        "id": "exp-lowcredit-offers",
+        "version": "LC Offers",
+        "title": "LowCredit Partner Offers",
+        "description": "Partner card comparison view for approved credit offers.",
+        "url": "/mine/html-categories/rewards/LowCreditOffers/LowCreditOffers.html",
+        "displayUrl": "/mine/html-categories/rewards/LowCreditOffers/LowCreditOffers.html",
+        "year": "Rewards",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Offer Grid",
+          "contactClicked": "Bootstrap"
+        }
+      },
+      {
+        "id": "exp-lcrewards2",
+        "version": "Rewards v2",
+        "title": "LowCredit Rewards v2",
+        "description": "Gamified rewards showcase with quick action form.",
+        "url": "/mine/html-categories/rewards/lowcreditrewards2/index.html",
+        "displayUrl": "/mine/html-categories/rewards/lowcreditrewards2/index.html",
+        "year": "Rewards",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Reward CTA",
+          "contactClicked": "HTML5 & CSS"
+        }
+      },
+      {
+        "id": "exp-lcrewards3",
+        "version": "Rewards v3",
+        "title": "LowCredit Rewards v3",
+        "description": "Visual variant of the LowCredit rewards landing flow.",
+        "url": "/mine/html-categories/rewards/lowcreditrewards3/index.html",
+        "displayUrl": "/mine/html-categories/rewards/lowcreditrewards3/index.html",
+        "year": "Rewards",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Visual Variant",
+          "contactClicked": "HTML5 & CSS"
+        }
+      },
+      {
+        "id": "exp-loyalty-games",
+        "version": "Loyalty Games",
+        "title": "Rewards Games Hub",
+        "description": "Interactive arcade menu connecting spin, slot, and scratch games.",
+        "url": "/mine/html-categories/rewards/royalityprogram/games.html",
+        "displayUrl": "/mine/html-categories/rewards/royalityprogram/games.html",
+        "year": "Rewards",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Games Menu",
+          "contactClicked": "Bootstrap & JS"
+        }
+      },
+      {
+        "id": "exp-loyalty-home",
+        "version": "Loyalty Home",
+        "title": "Loyalty Program Portal",
+        "description": "Rewards program home screen with points summary and activities.",
+        "url": "/mine/html-categories/rewards/royalityprogram/index.html",
+        "displayUrl": "/mine/html-categories/rewards/royalityprogram/index.html",
+        "year": "Rewards",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Program Portal",
+          "contactClicked": "HTML5 & JS"
+        }
+      },
+      {
+        "id": "exp-snglanding",
+        "version": "Share & Gain",
+        "title": "Share and Gain Landing",
+        "description": "Referral rewards page highlighting share incentives and partner badges.",
+        "url": "/mine/html-categories/rewards/snglanding/index.html",
+        "displayUrl": "/mine/html-categories/rewards/snglanding/index.html",
+        "year": "Rewards",
+        "stats": {
+          "totalVisitors": "Mobile",
+          "avgSessionTime": "Interactive",
+          "mostVisitedPage": "Referral Flow",
+          "contactClicked": "Bootstrap"
         }
       }
     ]
@@ -277,12 +1184,12 @@
       {
         "id": "pass-01",
         "badgeNumber": "#PASS-108",
-        "firstName": "Rohan",
-        "lastName": "Sharma",
-        "role": "Visitor",
+        "firstName": "Kiran",
+        "lastName": "Kumar",
+        "role": "Designer",
         "country": "India",
         "countryCode": "IN",
-        "comment": "Amazing portfolio website dude!",
+        "comment": "Clean craft and interactive layout!",
         "frontImage": "/id-cards/card-front-1.webp",
         "backImage": "/id-cards/card-front-1.webp",
         "createdAt": 1734000000000
@@ -290,12 +1197,12 @@
       {
         "id": "pass-02",
         "badgeNumber": "#PASS-240",
-        "firstName": "Sarah",
-        "lastName": "Jenkins",
+        "firstName": "Ananya",
+        "lastName": "Rao",
         "role": "Visitor",
-        "country": "United States",
-        "countryCode": "US",
-        "comment": "Love from New York! Unreal craft ✨",
+        "country": "India",
+        "countryCode": "IN",
+        "comment": "Awesome attention to brand and UI detail!",
         "frontImage": "/id-cards/card-front-2.webp",
         "backImage": "/id-cards/card-front-2.webp",
         "createdAt": 1733900000000
@@ -303,12 +1210,12 @@
       {
         "id": "pass-03",
         "badgeNumber": "#PASS-772",
-        "firstName": "Aditya",
-        "lastName": "Verma",
-        "role": "Developer",
+        "firstName": "Sunil",
+        "lastName": "Reddy",
+        "role": "Host",
         "country": "India",
         "countryCode": "IN",
-        "comment": "Attention to physics, typography & micro-interactions is unreal!",
+        "comment": "Welcome to my interactive portfolio!",
         "frontImage": "/id-cards/card-front-3.webp",
         "backImage": "/id-cards/card-front-3.webp",
         "createdAt": 1733800000000
@@ -317,8 +1224,8 @@
   },
   "playlist": {
     "title": "Playlist",
-    "subtitle": "Songs I listen to",
-    "listPrefix": "Recently listened",
+    "subtitle": "Soundtrack for late-night design",
+    "listPrefix": "Featured tracks",
     "tracks": [
       {
         "id": "lf-1",

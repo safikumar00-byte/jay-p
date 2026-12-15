@@ -5,103 +5,86 @@
     {
       "id": "exp-1",
       "startDate": "Present",
-      "endDate": "Feb 2025",
-      "title": "Freelance",
-      "subtitle": "Software Engineer",
-      "description": "Building full-stack web applications and digital products across frontend, backend, UI, and product development.",
-      "videoSrc": "/Experience/present.webm",
+      "endDate": "Dec 2025",
+      "title": "TekWissen Software Pvt. Ltd.",
+      "subtitle": "Graphic Designer",
+      "description": "Designing visual communications, creative campaigns, and motion-based digital content in Visakhapatnam. Built scalable enterprise presentation systems and reusable master slide templates for client pitches while supporting cross-functional branding and AI-assisted creative workflows.",
+      "videoSrc": null,
       "technologies": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "Supabase",
-        "Vercel",
         "Figma",
-        "Redis"
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "After Effects",
+        "Canva",
+        "Microsoft PowerPoint"
       ]
     },
     {
       "id": "exp-2",
-      "startDate": "Feb 2025",
-      "endDate": "Nov 2024",
-      "title": "Insights Mafia",
-      "subtitle": "UI UX Designer",
-      "description": "Designing user interfaces and digital experiences, from research and wireframes to polished, production-ready designs.",
-      "videoSrc": "/Experience/insights mafia.webm",
+      "startDate": "Apr 2025",
+      "endDate": "Jun 2023",
+      "title": "Intexm Media Private Limited",
+      "subtitle": "UI/UX Designer & Developer",
+      "description": "Led end-to-end design strategy for fintech products (Turbo Paisa, CredBuddha, LowCredit, KeyToLoans, LendingInd), conversion-focused landing pages, interactive experiences, gamified engagement features, marketing creatives, and responsive React.js & Tailwind CSS interfaces across 10+ web and mobile app projects.",
+      "videoSrc": null,
       "technologies": [
         "Figma",
-        "Wix",
-        "Shopify",
-        "AWS",
-        "Firebase",
-        "Framer"
+        "React",
+        "Tailwind CSS",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "Lottiefiles"
       ]
     },
     {
       "id": "exp-3",
-      "startDate": "Nov 2024",
-      "endDate": "Jul 2023",
-      "title": "Freelance",
-      "subtitle": "UI Designer and Developer",
-      "description": "Designing and developing websites and web applications with a focus on clean UI, usability, and responsive experiences.",
-      "videoSrc": "/Experience/ui developer.webm",
+      "startDate": "Jun 2023",
+      "endDate": "Jan 2020",
+      "title": "Sagara Durga Hospital",
+      "subtitle": "Hospital Administration Assistant (Part-time)",
+      "description": "Managed patient data coordination, medical records workflows, insurance documentation, billing operations, and accounts administration during undergraduate engineering studies in Visakhapatnam.",
+      "videoSrc": null,
       "technologies": [
-        "Figma",
-        "React",
-        "Redux",
-        "Node.js",
-        "Express",
-        "Next.js",
-        "Git",
-        "GitHub",
-        "Python"
-      ]
-    },
-    {
-      "id": "exp-4",
-      "startDate": "Jul 2023",
-      "endDate": "Feb 2021",
-      "title": "Fiverr",
-      "subtitle": "WordPress Developer",
-      "description": "Building and customizing WordPress websites, from responsive layouts and UI implementation to performance and functionality.",
-      "videoSrc": "/Experience/wordpress.webm",
-      "technologies": [
-        "WordPress",
-        "Elementor / Divi",
-        "HTML5",
-        "CSS3",
-        "PHP",
-        "MySQL",
-        "C++"
+        "Microsoft Excel",
+        "Microsoft Word",
+        "SharePoint"
       ]
     }
   ],
   "resumeHistory": [
     {
-      "company": "Freelance Software Developer — Fiverr",
-      "period": "Jan 2020 – Present",
-      "role": "Full Stack Developer & UI UX Designer",
+      "company": "TekWissen Software Pvt. Ltd. — Visakhapatnam",
+      "period": "December 2025 – Present",
+      "role": "Graphic Designer",
       "bullets": [
-        "Worked with 60+ clients internationally, managing diverse projects and solving complex technical challenges end-to-end",
-        "Reached Level 2 Seller status on Fiverr through consistent delivery and client satisfaction"
+        "Craft visual communications, creative campaigns, and motion-based social and digital content across brand touchpoints",
+        "Built scalable enterprise presentation systems and reusable master slide templates for client pitches",
+        "Collaborate with cross-functional teams on branding alignment and AI-assisted creative workflows"
       ],
-      "subRoles": [
-        { "title": "WordPress Developer", "period": "Jan 2020 – Mar 2023" },
-        { "title": "React JS Developer", "period": "Mar 2023 – Present" },
-        { "title": "UI/UX Designer", "period": "Nov 2024 – Present" }
-      ],
-      "tech": "JavaScript, Node JS, React JS, Next JS, WordPress, Figma, Git, Vercel, AWS, Firebase, PostgreSQL"
+      "tech": "Figma, Adobe Creative Cloud, Photoshop, Illustrator, After Effects, Canva, PowerPoint"
     },
     {
-      "company": "Insights Mafia",
-      "period": "Nov 2024 – Mar 2025",
-      "role": "UI/UX Designer",
+      "company": "Intexm Media Private Limited — Visakhapatnam",
+      "period": "June 2023 – April 2025",
+      "role": "UI/UX Designer & Developer",
       "bullets": [
-        "Collaborated with 5+ agency clients to redesign existing websites and create modern web experiences, improving usability, responsiveness, and user engagement",
-        "Managed multiple concurrent client projects while improving communication, workflow efficiency, and on-time delivery across teams"
+        "Designed end-to-end UI/UX workflows for fintech platforms including Turbo Paisa, CredBuddha, LowCredit, KeyToLoans, and LendingInd",
+        "Built conversion-focused landing pages, interactive web experiences, and gamified user engagement features",
+        "Delivered marketing campaign creatives and responsive frontend interfaces using React.js and Tailwind CSS across 10+ web and mobile app projects"
       ],
-      "tech": "Figma, Adobe Photoshop, Adobe XD, Wix, Framer, HTML, CSS, JavaScript"
+      "tech": "Figma, React.js, Tailwind CSS, JavaScript, HTML5, CSS3, Bootstrap, Lottiefiles, Git"
+    },
+    {
+      "company": "Sagara Durga Hospital — Visakhapatnam (Part-time · During Academic Studies)",
+      "period": "January 2020 – June 2023",
+      "role": "Hospital Administration Assistant",
+      "bullets": [
+        "Coordinated patient data management, medical records workflows, and hospital administration records",
+        "Handled insurance documentation, patient billing operations, and general accounts administration"
+      ],
+      "tech": "Microsoft Word, Excel, PowerPoint, SharePoint"
     }
   ]
 }

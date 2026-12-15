@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 
-import { getFooterContent } from "@/lib/content";
+import { getFooterContent, getSiteConfig } from "@/lib/content";
 
 function playFusionSound() {
   try {
@@ -98,6 +98,7 @@ export function GoatFusionAvatar() {
   };
 
   const avatarCfg = getFooterContent().goatAvatar;
+  const ownerName = getSiteConfig().ownerName;
 
   return (
     <div className="relative inline-flex items-center select-none">
@@ -150,7 +151,7 @@ export function GoatFusionAvatar() {
           >
             <Image
               src={avatarCfg.ownerImage}
-              alt="Jay Singh Chauhan"
+              alt={ownerName}
               fill
               sizes="32px"
               className="object-cover"
