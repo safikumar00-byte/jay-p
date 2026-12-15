@@ -8,17 +8,22 @@
     "ariaLabel": "Mix into the GOAT"
   },
   "askMe": {
-    "heading": "Ask me your question",
+    "heading": "Ask me about",
+    "designTopics": [
+      "Figma case studies",
+      "brand identities",
+      "graphic design"
+    ],
     "backgroundImage": "/ask-me-bg.webp",
-    "inputPlaceholder": "Type your query or use your lovely voice",
+    "inputPlaceholder": "Ask about my design work or use your voice",
     "emailPlaceholder": "Enter your email address (e.g. name@domain.com)...",
     "maxImageSizeMb": 5,
     "presetChips": [
-      "What are the easter eggs?",
-      "What tech stack & design tools do you use?",
-      "Tell me about your top projects",
-      "What is your work experience?",
-      "How can I get in touch with you?"
+      "Show me your Figma case studies",
+      "How do you build brand identities?",
+      "Which graphic design projects stand out?",
+      "Walk me through your design process",
+      "Can you design a brand for my business?"
     ],
     "proceedHintPrefix": "Press",
     "proceedHintKey": "Enter ↵",
@@ -27,7 +32,11 @@
     "faqResponses": {
       "easterEggs": "Try clicking the Bone icon in the header to summon the Dog Cursor, clicking the avatar fusion in the footer to trigger the GOAT mix chime, testing the interactive mobile games & landing pages, or hovering the PixelShader hero.",
       "techStack": "Sunil works across UI/UX & graphic design (Figma, FigJam, Adobe Creative Cloud, Framer, ProtoPie, Canva, Microsoft Office) and application development (React.js, Next.js, React Native, Expo, TypeScript, Tailwind CSS, ShadCN UI, GSAP, Framer Motion, Node.js, Supabase, Firebase, MongoDB, MySQL).",
-      "projects": "Selected projects include Bug Blooms, Volt Matrix, Urban Sprouts, and Siddarth Forex on /projects, alongside Core Volt Matrix HRMS, Visionicx (40+ mobile screens), Karyotica Labs, and interactive fintech campaigns at Intexm Media.",
+      "figma": "The curated Figma work includes CredBuddha, TurboPaisa, Core Volt Matrix HRMS, and a School Management System. These case studies cover mobile lending flows, fintech journeys, enterprise HRMS workflows, reusable design systems, and interactive prototypes. Explore them on /projects.",
+      "branding": "Sunil's brand work spans Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, and Moon Safe Diagnostics. The work covers logo construction, visual identity systems, typography, colour governance, brand guidelines, packaging, stationery, signage, and real-world applications.",
+      "graphicDesign": "The graphic design portfolio includes campaign visuals, social media systems, brand collateral, presentation design, and high-impact digital assets created with Adobe Creative Cloud, Figma, Canva, and Microsoft Office. Featured identity work includes Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, and Moon Safe Diagnostics.",
+      "process": "Sunil's design process moves from discovery and content mapping to user flows, wireframes, visual direction, reusable component systems, and interactive prototypes. For brand work, it expands into strategy, logo exploration, typography and colour systems, guidelines, and practical collateral testing.",
+      "projects": "Selected work includes Figma case studies such as CredBuddha, TurboPaisa, and Core Volt Matrix HRMS, plus brand identities for Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, and Moon Safe Diagnostics. Explore the full collection on /projects.",
       "availability": "Currently Graphic Designer at TekWissen Software Pvt. Ltd. (Dec 2025 – Present), following 3+ years across UI/UX design and frontend engineering (including Intexm Media). Reach out at vsunilkumarvzg@gmail.com or visit /start-project.",
       "contact": "You can email Sunil at vsunilkumarvzg@gmail.com, call +91 8790549591, view Behance (behance.net/8fc59bee) or LinkedIn (linkedin.com/in/sunilkumarvzg), or start a brief on /start-project.",
       "imageFallback": "Image attached locally! Note: automated AI image analysis is disabled in this frontend-only portfolio. You can still email your attachment directly to vsunilkumarvzg@gmail.com.",

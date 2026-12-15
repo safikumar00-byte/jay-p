@@ -74,20 +74,32 @@
     "subtitle": "Selected client and brand work",
     "logos": [
       {
-        "name": "Bug Blooms",
-        "src": "/mine/brand-gallery/bug-bloons/bug-bloons-logo-symbol-organic-monogram-light-01.jpg"
+        "name": "Dream Ruppe",
+        "src": "/mine/brand-logos/dreamruppe.png"
       },
       {
-        "name": "Volt Matrix",
-        "src": "/mine/brand-gallery/volt-matrix/volt-matrix-identity-cloud-design-system-01.jpg"
+        "name": "Instant Credit",
+        "src": "/mine/brand-logos/instantcredit.png"
       },
       {
-        "name": "Urban Sprouts",
-        "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-logo-horizontal-green-01.svg"
+        "name": "Key to Loans",
+        "src": "/mine/brand-logos/keytoloans.png"
       },
       {
-        "name": "Siddarth Forex",
-        "src": "/mine/brand-gallery/sfx-forex/sfx-forex-logo-primary-horizontal-01.jpg"
+        "name": "Lending Ind",
+        "src": "/mine/brand-logos/lendingind.png"
+      },
+      {
+        "name": "Rummy Spark",
+        "src": "/mine/brand-logos/rummyspark.png"
+      },
+      {
+        "name": "Low Credit",
+        "src": "/mine/brand-logos/lowcredit.png"
+      },
+      {
+        "name": "Tejkun",
+        "src": "/mine/brand-logos/tejkun.png"
       }
     ],
     "ratingCard": {

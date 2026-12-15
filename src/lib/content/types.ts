@@ -82,6 +82,7 @@ export interface FooterContent {
   };
   askMe: {
     heading: string;
+    designTopics: string[];
     backgroundImage: string;
     inputPlaceholder: string;
     emailPlaceholder: string;
@@ -94,6 +95,10 @@ export interface FooterContent {
     faqResponses: {
       easterEggs: string;
       techStack: string;
+      figma: string;
+      branding: string;
+      graphicDesign: string;
+      process: string;
       projects: string;
       availability: string;
       contact: string;

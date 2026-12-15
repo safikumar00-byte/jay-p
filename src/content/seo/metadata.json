@@ -13,8 +13,8 @@
     "publisher": "V Sunil Kumar Reddy",
     "manifest": "/manifest.webmanifest",
     "icons": {
-      "icon": "/favicon.ico",
-      "shortcut": "/favicon.ico",
+      "icon": "/mine/icon.svg",
+      "shortcut": "/mine/icon.svg",
       "apple": "/avatar-default.svg"
     }
   },
