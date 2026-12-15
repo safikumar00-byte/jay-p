@@ -20,15 +20,651 @@
     "maxImageSizeMb": 5,
     "presetChips": [
       "Show me your Figma case studies",
-      "How do you build brand identities?",
-      "Which graphic design projects stand out?",
-      "Walk me through your design process",
-      "Can you design a brand for my business?"
+      "Has he built React Native apps?",
+      "Explore your fintech projects",
+      "Tell me about Forex Sigma Signals",
+      "What did you build for School Management?",
+      "Show me your HRMS experience",
+      "Which brands have you designed?",
+      "What technologies do you work with?",
+      "Tell me about your frontend development",
+      "Can you build from design to development?"
     ],
     "proceedHintPrefix": "Press",
     "proceedHintKey": "Enter ↵",
     "proceedHintSuffix": "to proceed",
     "bookCallLabel": "or send me an email directly",
+    "knowledgeBase": [
+      {
+        "id": "profile",
+        "aliases": [
+          "who is sunil",
+          "tell me about sunil",
+          "about sunil",
+          "what does he do",
+          "what is his profession",
+          "ui ux designer or developer",
+          "designer and developer"
+        ],
+        "response": "V Sunil Kumar Reddy is a multidisciplinary UI/UX Designer, Graphic Designer, and Application Developer based in Visakhapatnam, India. His work connects brand identity, product design systems, frontend development, and cross-platform mobile interfaces. His portfolio includes Figma case studies, published brand identities, graphic campaigns, interactive web experiences, and a resume with verified employment history."
+      },
+      {
+        "id": "experience",
+        "aliases": [
+          "years of experience",
+          "how many years",
+          "professional background",
+          "work experience",
+          "career history",
+          "where has he worked",
+          "industries"
+        ],
+        "response": "Sunil has 3+ years of experience across UI/UX, graphic design, frontend development, and digital products. He is currently a Graphic Designer at TekWissen Software Pvt. Ltd. (December 2025–Present), working on visual communications, campaigns, motion content, presentation systems, and branding. From June 2023 to April 2025, he worked at Intexm Media Private Limited as a UI/UX Designer & Developer on fintech interfaces, conversion-focused landing pages, campaigns, and responsive React.js/Tailwind CSS work. He also has earlier part-time hospital administration experience at Sagara Durga Hospital."
+      },
+      {
+        "id": "availability",
+        "aliases": [
+          "available",
+          "freelance",
+          "hire sunil",
+          "hiring",
+          "remote work",
+          "work remotely",
+          "open to work",
+          "current role"
+        ],
+        "response": "Sunil is currently employed as a Graphic Designer at TekWissen Software Pvt. Ltd. and can be contacted about suitable freelance, collaboration, or project opportunities. His listed project scope includes UI/UX and product design, brand identity and guidelines, web and mobile development, campaign and social design, and presentation systems. Use the [project enquiry form](/start-project) for a project brief or email vsunilkumarvzg@gmail.com."
+      },
+      {
+        "id": "react",
+        "aliases": [
+          "react",
+          "react js",
+          "react.js",
+          "does he know react",
+          "react experience"
+        ],
+        "response": "Yes. Sunil has used React.js for responsive frontend work at Intexm Media and for the Core Volt Matrix HRMS interface. His documented work includes modular components, dashboards, workflow interfaces, and Tailwind CSS layouts. The portfolio also uses React/Next.js for its current application."
+      },
+      {
+        "id": "react-native",
+        "aliases": [
+          "react native",
+          "rn",
+          "experience in rn",
+          "mobile apps",
+          "mobile development",
+          "cross platform mobile",
+          "expo",
+          "nativewind",
+          "build mobile applications"
+        ],
+        "response": "Yes. Sunil has hands-on React Native and Expo experience documented in the VisionariesAI Labs / Visionicx engagement (October–December 2025), where he designed and developed 40+ cross-platform mobile screens and structured reusable components and navigation with React Native, Expo, and NativeWind. He also has a live Expo build for Forex Sigma Signals and mobile interface work for the School Management System. The portfolio should not be read as claiming native backend ownership for every mobile project."
+      },
+      {
+        "id": "nextjs",
+        "aliases": [
+          "next js",
+          "next.js",
+          "does he know next",
+          "nextjs experience"
+        ],
+        "response": "Sunil has used Next.js for production-facing frontend work, including the Karyotica Labs brand experience and website revamp documented in his resume. This portfolio itself is also built with Next.js. His scope includes responsive presentation, information architecture, and visual implementation rather than an unsupported claim of full-stack ownership."
+      },
+      {
+        "id": "typescript",
+        "aliases": [
+          "typescript",
+          "ts",
+          "does he know typescript",
+          "typed javascript"
+        ],
+        "response": "Sunil lists TypeScript as a frontend and application-development skill and uses it in the current Next.js portfolio. His documented project evidence is strongest around React/Next.js component work; the portfolio does not claim TypeScript ownership for every archived project."
+      },
+      {
+        "id": "frontend",
+        "aliases": [
+          "frontend development",
+          "frontend",
+          "frontend technologies",
+          "what technologies",
+          "front end",
+          "responsive applications",
+          "responsive interfaces",
+          "convert figma to code",
+          "figma to frontend",
+          "html css javascript"
+        ],
+        "response": "Sunil has frontend experience with React.js, Next.js, TypeScript, JavaScript, HTML5, CSS/SCSS, Tailwind CSS, Bootstrap, ShadCN UI, GSAP, and Framer Motion. Verified examples include responsive interfaces at Intexm Media, the Core Volt Matrix HRMS frontend, the Karyotica Labs website revamp, and interactive HTML/JavaScript landing and rewards experiences."
+      },
+      {
+        "id": "backend",
+        "aliases": [
+          "backend",
+          "back end",
+          "node js",
+          "node.js",
+          "express",
+          "server development",
+          "full stack"
+        ],
+        "response": "Sunil lists Node.js, Express.js, REST APIs, Axios, Supabase, Firebase, MongoDB, and MySQL as skills, but his strongest verified project evidence is frontend and integration work. The resume documents Firebase and Supabase use in a cross-device trade-signal application; it does not verify full backend ownership for every listed technology."
+      },
+      {
+        "id": "api",
+        "aliases": [
+          "rest api",
+          "api integration",
+          "axios",
+          "postman",
+          "integrate apis",
+          "external api"
+        ],
+        "response": "Sunil has experience with REST API integration and lists Axios and Postman among his development tools. The most specific documented examples are API-backed mobile workflows in the Visionicx engagement and the cross-device trade-signal application using Firebase and Supabase. The exact endpoints and integrations for older archived demos are not fully documented."
+      },
+      {
+        "id": "databases",
+        "aliases": [
+          "database",
+          "databases",
+          "mongodb",
+          "mysql",
+          "supabase",
+          "firebase",
+          "data management"
+        ],
+        "response": "Sunil lists Supabase, Firebase, MongoDB, and MySQL as tools. The resume specifically documents Firebase and Supabase in the cross-device trade-signal application and notes that the School Management System interface was designed to connect with the client's existing database. No repository evidence supports claiming database architecture ownership for every listed technology."
+      },
+      {
+        "id": "git",
+        "aliases": [
+          "git",
+          "github",
+          "version control",
+          "source control"
+        ],
+        "response": "Git and GitHub are listed in Sunil's development workflow, and Git appears in his Intexm Media experience. His portfolio also uses structured project and asset organization for implementation handoff."
+      },
+      {
+        "id": "design-tools",
+        "aliases": [
+          "design tools",
+          "software",
+          "photoshop",
+          "illustrator",
+          "indesign",
+          "after effects",
+          "premiere pro",
+          "figjam",
+          "framer",
+          "protopie",
+          "canva",
+          "powerpoint",
+          "microsoft office"
+        ],
+        "response": "Verified design tools include Figma, FigJam, Adobe Photoshop, Illustrator, After Effects, Adobe XD, Framer, ProtoPie, Balsamiq, Canva, Lottiefiles, and Microsoft Office/PowerPoint. Adobe InDesign and Premiere Pro are not verified in the current resume or project records, so they are not presented as confirmed capabilities. The strongest evidence is in Figma UI/UX work, Adobe Creative Cloud brand and campaign work, and PowerPoint presentation systems."
+      },
+      {
+        "id": "figma",
+        "aliases": [
+          "figma",
+          "figma projects",
+          "figma case studies",
+          "ui ux case studies",
+          "design systems",
+          "interactive prototypes",
+          "wireframes",
+          "user flows"
+        ],
+        "response": "Figma is a primary design tool for Sunil. The published case studies are [CredBuddha](/projects/credbuddha), [TurboPaisa](/projects/turbopaisa), [Core Volt Matrix HRMS](/projects/cvm-hrm), and the [School Management System](/projects/school-management-system). His work covers mobile and enterprise flows, reusable components, design systems, wireframes, state designs, and interactive prototypes where links are available."
+      },
+      {
+        "id": "credbuddha",
+        "aliases": [
+          "credbuddha",
+          "cred buddha",
+          "loan application project",
+          "lending app",
+          "personal loan app",
+          "fintech loan"
+        ],
+        "response": "CredBuddha is a mobile lending and fintech experience designed at Intexm Media from June 2023 to April 2025. Sunil's role was UI/UX Designer. The 17-screen, 8-flow case study covers welcome and OTP onboarding, profile registration, loan discovery, offer comparison, KYC and personal details, review status, approved/declined outcomes, account editing, and referral rewards. Explore the [CredBuddha case study](/projects/credbuddha) or open the [interactive Figma prototype](https://www.figma.com/proto/L03mwtiwKeLRPx8Ti7SF02/Credbuddha-v-2--Copy-?node-id=4800-2214&starting-point-node-id=3209%3A1361)."
+      },
+      {
+        "id": "turbopaisa",
+        "aliases": [
+          "turbopaisa",
+          "turbo paisa",
+          "gamified fintech",
+          "rewards app",
+          "scratch cards",
+          "spin wheel app",
+          "wallet app"
+        ],
+        "response": "TurboPaisa is a gamified fintech and rewards mobile UI designed at Intexm Media from June 2023 to April 2025. Sunil's role was UI/UX Designer. The 18-screen, 12-flow case study includes multilingual onboarding, login and referral signup, challenges, scratch cards, spin-wheel rewards, wallet balances, transaction history, WhatsApp referral sharing, and withdrawal processing. Explore the [TurboPaisa case study](/projects/turbopaisa) or open the [interactive prototype](https://www.figma.com/proto/HvtFw171Xxz7oVaqDQHIGC/TurboPaisa-Mobile-App--Copy-?node-id=6184-22012)."
+      },
+      {
+        "id": "cvm-hrms",
+        "aliases": [
+          "core volt matrix",
+          "cvm hrms",
+          "cvm hrm",
+          "hrms",
+          "human resource management",
+          "enterprise hrms",
+          "employee onboarding",
+          "timesheets",
+          "leave management",
+          "asset management"
+        ],
+        "response": "Core Volt Matrix (CVM HRMS) is an enterprise HR platform designed and built by Sunil from May to October 2025. He served as UI/UX Designer and Frontend Developer, using Figma, React.js, and Tailwind CSS. The 28-asset case study covers dashboards, broadcasts, employee onboarding cohorts, attendance, timesheets, leave approvals, profiles, and IT asset lifecycle management. Explore the [CVM HRMS case study](/projects/cvm-hrm), [interactive prototype](https://www.figma.com/proto/QHz9fHEgbZqwUJKJR6N8ab/CVM-HRM?node-id=39-10478), or [live application](https://hrm-1-omega.vercel.app/v1/home)."
+      },
+      {
+        "id": "school-management",
+        "aliases": [
+          "school management",
+          "school management system",
+          "school app",
+          "education platform",
+          "attendance inventory",
+          "school attendance",
+          "school fees",
+          "school payroll"
+        ],
+        "response": "The School Management System case study contains 64 mobile interface screens across seven modules. Sunil built the interface screens to connect with the client's existing database. The screens cover role-based access, dashboards, timetables, attendance, examinations, fee ledgers, payroll, inventory, tasks, messaging, canteen, hostel, transport, sports, and support. The repository does not provide a production app link or Figma/prototype link. Explore the [School Management System case study](/projects/school-management-system)."
+      },
+      {
+        "id": "forex-signals",
+        "aliases": [
+          "forex signals",
+          "forex sigma",
+          "trade signals app",
+          "forex application",
+          "market signals",
+          "expo app"
+        ],
+        "response": "Forex Sigma Signals is a live mobile application exposed through Expo. The portfolio records it as a mobile app and presents screens for home, settings, loading/skeleton states, and trade history. The repository does not document the complete feature architecture, backend, or Sunil's exact implementation scope beyond the live build. [Open the Expo application](https://forex-sigma-signals.expo.app/)."
+      },
+      {
+        "id": "visionicx",
+        "aliases": [
+          "visionicx",
+          "visionariesai",
+          "visionaries ai",
+          "40 mobile screens",
+          "inventory tracking app"
+        ],
+        "response": "VisionariesAI Labs / Visionicx was an enterprise mobile application engagement from October to December 2025. Sunil designed and developed 40+ cross-platform screens for inventory and tracking workflows within four weeks, using React Native, Expo, and NativeWind to create scalable components and navigation patterns. A dedicated public case-study route is not currently available."
+      },
+      {
+        "id": "karyotica",
+        "aliases": [
+          "karyotica",
+          "karyotica labs",
+          "agricultural biotechnology",
+          "website revamp",
+          "next js brand website"
+        ],
+        "response": "Karyotica Labs was a brand experience and website revamp project documented in Sunil's resume. His scope included visual website redesign, responsive product presentation, information architecture, print-ready marketing collateral, and technical visual documentation aligned with product packaging. It used branding, UI/UX, and Next.js; no dedicated project route is currently published."
+      },
+      {
+        "id": "trade-signals",
+        "aliases": [
+          "cross device trade",
+          "trade signal application",
+          "firebase supabase",
+          "real time market",
+          "signal delivery"
+        ],
+        "response": "The resume documents a cross-device trade-signal application involving data-driven interfaces, real-time market-information workflows, interactive prototypes, and Firebase/Supabase-backed signal delivery. The repository does not include a dedicated route or detailed feature/specification record, so the answer remains limited to those verified resume claims."
+      },
+      {
+        "id": "branding",
+        "aliases": [
+          "branding",
+          "brands",
+          "brand identity",
+          "brand system",
+          "logo design",
+          "brand guidelines",
+          "complete brand",
+          "brand from scratch"
+        ],
+        "response": "Sunil has created brand identities spanning Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, Moon Safe Diagnostics, and Party Perfkt. The documented scope includes logo and monogram construction, typography, colour systems, brand guidelines, packaging, stationery, signage, apparel, clinical applications, and campaign collateral. Project-specific deliverables vary, so the portfolio does not claim the same scope for every brand."
+      },
+      {
+        "id": "party-perfkt",
+        "aliases": [
+          "party perfkt",
+          "party perfect",
+          "events branding",
+          "celebration branding"
+        ],
+        "response": "Party Perfkt is a verified events-and-celebration branding project presented as a link-only Behance archive. The available portfolio record confirms brand identity and promotional visual presentation but does not document a detailed deliverable inventory. View the [Party Perfkt Behance project](https://www.behance.net/gallery/198877865/Party-Perfkt)."
+      },
+      {
+        "id": "bug-blooms",
+        "aliases": [
+          "bug blooms",
+          "organic farming brand",
+          "eco friendly brand",
+          "agriculture brand"
+        ],
+        "response": "Bug Blooms is an eco-friendly farming identity built around a dual-leaf organic monogram, teal-and-mint palette, typography guidance, moodboards, highway signage, and social media templates. Sunil's role was Brand & Visual Designer. Explore the [Bug Blooms project](/projects/bug-blooms) or [Behance case study](https://www.behance.net/gallery/235525017/Bug-Blooms)."
+      },
+      {
+        "id": "volt-matrix",
+        "aliases": [
+          "volt matrix",
+          "electric brand",
+          "lightning logo",
+          "security badge brand"
+        ],
+        "response": "Volt Matrix is a high-contrast brand identity and visual guideline system featuring a circular lightning monogram, brand grid tokens, lanyard badges, office signage, business cards, and corporate stationery. Sunil's role was Brand Designer. Explore the [Volt Matrix project](/projects/volt-matrix) or [Behance case study](https://www.behance.net/gallery/235525379/Volt-Matrix)."
+      },
+      {
+        "id": "urban-sprouts",
+        "aliases": [
+          "urban sprouts",
+          "botanical brand",
+          "organic produce brand",
+          "leaf logo",
+          "brand manual"
+        ],
+        "response": "Urban Sprouts is a complete botanical identity and 9-page brand guidelines system. It includes a custom U-leaf emblem, Harper Bold and Product Sans typography, defined color rules, a seamless leaf pattern, circular badge lockups, packaging, and stationery. Sunil's role was Brand Designer. View the [Urban Sprouts Behance case study](https://www.behance.net/gallery/217229665/Urban-Sprouts)."
+      },
+      {
+        "id": "siddarth-forex",
+        "aliases": [
+          "siddarth forex",
+          "sfx forex",
+          "forex brand",
+          "trading logo",
+          "finance identity"
+        ],
+        "response": "Siddarth Forex is a metallic SFX monogram and digital brand identity for currency, commodities, and live-trading communication. The documented scope includes a bull-horn-inspired crest, horizontal lockups, dark-background treatments, and social avatars. Sunil's role was Brand Designer. Explore the [Siddarth Forex project](/projects/siddarth-forex) or [Behance case study](https://www.behance.net/gallery/237501437/Siddarth-Forex)."
+      },
+      {
+        "id": "lunex",
+        "aliases": [
+          "lunex",
+          "lunex wear",
+          "fashion brand",
+          "luxury fashion identity",
+          "gold monogram"
+        ],
+        "response": "Lunex is a luxury fashion identity for Lunex Wear, built around a geometric gold monogram, restrained burgundy palette, and coordinated logo, apparel labels, stationery, digital icons, and monochrome applications. Sunil's role was Brand Designer. Explore the [Lunex project](/projects/lunex)."
+      },
+      {
+        "id": "moon-safe",
+        "aliases": [
+          "moon safe",
+          "moon light diagnostics",
+          "diagnostic center",
+          "healthcare branding",
+          "medical brand"
+        ],
+        "response": "Moon Safe Diagnostics is a healthcare identity built around an orbital lens mark and structured blue-and-navy palette. The documented scope includes clinical stationery, facility signage, staff identification, medical equipment, and large-format applications. Sunil's role was Brand Designer. Explore the [Moon Safe project](/projects/moon-safe) or [Behance case study](https://www.behance.net/gallery/204659263/Moon-Light-Diagnostic-center-%28COPY%29)."
+      },
+      {
+        "id": "graphic-design",
+        "aliases": [
+          "graphic design",
+          "graphic designer",
+          "social media design",
+          "campaign creatives",
+          "marketing collateral",
+          "posters",
+          "infographics",
+          "editorial design",
+          "newsletter",
+          "digital advertising",
+          "presentation design",
+          "pitch deck"
+        ],
+        "response": "Sunil's graphic-design work includes social media systems, campaign creatives, marketing collateral, corporate presentations, infographics, posters, editorial and brand communication. The portfolio displays Tristone, Travellers Bridge, Ani Visa Services, Nortiqa, QuantHexa, StudentCare, and insight carousel collections, plus presentation systems created at TekWissen. Tools documented for this work include Figma, Adobe Creative Cloud, Canva, and Microsoft PowerPoint."
+      },
+      {
+        "id": "process",
+        "aliases": [
+          "design process",
+          "process",
+          "how do you work",
+          "approach",
+          "user research",
+          "wireframe",
+          "prototype",
+          "usability testing",
+          "responsive design",
+          "branding process",
+          "design to code",
+          "design to development",
+          "build from design to development"
+        ],
+        "response": "Sunil's process starts with research into the problem, audience, context, and existing solutions. He then structures flows and information architecture, sketches and wireframes, designs in Figma or visual tools, builds reusable systems, prototypes interactions, and validates the result. During development he keeps the implementation close to the approved design, tests responsive behavior, and refines details. Branding follows a similar evidence-led path: strategy, logo exploration, typography and color systems, guidelines, and practical application testing."
+      },
+      {
+        "id": "projects-overview",
+        "aliases": [
+          "all projects",
+          "portfolio projects",
+          "show me your work",
+          "selected projects",
+          "top projects",
+          "what have you built",
+          "project list"
+        ],
+        "response": "The published portfolio includes four Figma case studies—[CredBuddha](/projects/credbuddha), [TurboPaisa](/projects/turbopaisa), [Core Volt Matrix HRMS](/projects/cvm-hrm), and the [School Management System](/projects/school-management-system)—plus six published brand projects: [Bug Blooms](/projects/bug-blooms), [Volt Matrix](/projects/volt-matrix), [Urban Sprouts](/projects/urban-sprouts), [Siddarth Forex](/projects/siddarth-forex), [Lunex](/projects/lunex), and [Moon Safe Diagnostics](/projects/moon-safe). It also contains a live Forex Sigma Signals Expo build, 16 interactive HTML experiences, graphic-design collections, and archived project records. Start at the [projects page](/projects)."
+      },
+      {
+        "id": "interactive-experiences",
+        "aliases": [
+          "interactive experiences",
+          "fintech work",
+          "fintech projects",
+          "html demos",
+          "landing pages",
+          "spin games",
+          "rewards games",
+          "gamified experiences",
+          "previous portfolios",
+          "mini games"
+        ],
+        "response": "The interactive archive contains 16 experiences grouped into fintech/loan pages, prize-and-spin games, puzzle/reward games, and rewards/loyalty pages. Named examples include CredBuddha Mobile LP, Personal Loan Funnel, LowCredit Application LP, Piramal Loan Showcase, Spin & Win, Lucky Spin Wheel, Mystery Gift Box, Rummy Culture, Rummy Time, Multi-Tier Spin Wheel, Dual Wheel Experience, LowCredit Offer Page, LowCredit Rewards v2/v3, Loyalty Program Portal, and Share and Gain Landing. They are HTML5/CSS/JavaScript or Bootstrap/Tailwind demonstrations; they should not be confused with production app case studies."
+      },
+      {
+        "id": "almn",
+        "aliases": [
+          "almn",
+          "almn web design",
+          "premium design agency landing"
+        ],
+        "response": "ALMN is an archived premium design-agency landing-page concept focused on typography, glassmorphism, clean grids, and structured page flows. The record lists Sunil as Designer and Figma/Website/Design tools, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route and should not be presented as verified Sunil work without additional source confirmation."
+      },
+      {
+        "id": "mevasa",
+        "aliases": [
+          "mevasa",
+          "modern baby products",
+          "baby ecommerce",
+          "baby products website"
+        ],
+        "response": "Mevasa is an archived e-commerce concept for modern baby products, with playful motion, soft visuals, optimized CSS, and lazy loading. The record lists a Frontend Engineer role and [live URL](https://mevasa.in), but its SEO metadata identifies Jay Singh Chauhan. It is not a published project route and should not be attributed to Sunil without source confirmation."
+      },
+      {
+        "id": "greater-construction",
+        "aliases": [
+          "greater construction",
+          "construction website",
+          "architecture firm website"
+        ],
+        "response": "Greater Construction is an archived website concept for an architecture and construction firm, with responsive portfolios and optimized imagery. The record lists a Web Developer role and WordPress/Website technologies, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "think-file",
+        "aliases": [
+          "think file",
+          "document intelligence",
+          "rag application",
+          "ai document"
+        ],
+        "response": "Think File is an archived RAG document-intelligence concept where users can ask questions of parsed documents. The record lists AI Engineer & Designer responsibilities and a [live demo](https://think-file.vercel.app), but its SEO metadata identifies Jay Singh Chauhan. It is not a published project route and no implementation evidence is available to verify Sunil's contribution."
+      },
+      {
+        "id": "toastloshi",
+        "aliases": [
+          "toastloshi",
+          "artisan bakery",
+          "bakery website",
+          "luxury bakery"
+        ],
+        "response": "Toastloshi is an archived luxury bakery website concept using premium photography, warm tones, and animated product presentation. The record lists a Web Designer role, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "sales-mobility",
+        "aliases": [
+          "sales mobility",
+          "field sales app",
+          "inventory mobile app",
+          "offline first app",
+          "thermal printer app"
+        ],
+        "response": "Sales Mobility is an archived field-sales application record for order processing, inventory, and field operations. It lists a React Native Developer role and mentions offline-first behavior plus thermal printer integration. Its SEO metadata identifies Jay Singh Chauhan, and there is no published route or source repository, so it should not be presented as verified Sunil work."
+      },
+      {
+        "id": "hosting-solutions",
+        "aliases": [
+          "hosting solutions",
+          "server infrastructure",
+          "hosting landing page",
+          "sla statistics"
+        ],
+        "response": "Hosting Solutions is an archived hosting-provider website/app concept covering plan comparison, infrastructure diagrams, pricing calculators, and SLA information. The record lists a Full Stack Engineer role, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "talent-velocity",
+        "aliases": [
+          "talent velocity",
+          "hr solutions",
+          "recruitment platform",
+          "candidate matchmaking"
+        ],
+        "response": "Talent Velocity is an archived recruitment and HR platform concept for resume processing, candidate matchmaking, and recruiter/job-seeker notifications. The record lists a Developer role, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "floraflo",
+        "aliases": [
+          "floraflo",
+          "flower shop",
+          "flower marketplace",
+          "bouquet builder"
+        ],
+        "response": "Floraflo is an archived flower marketplace concept with a custom bouquet builder and optimized visual delivery. The record lists UI/UX Designer & Developer responsibilities, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "manager",
+        "aliases": [
+          "manager project collaboration",
+          "project management app",
+          "task tracking dashboard",
+          "sprint velocity",
+          "burn down chart"
+        ],
+        "response": "Manager is an archived project-collaboration app concept for task tracking, resource allocation, dashboards, sprint velocity, and burn-down charts. The record lists a Frontend Engineer role and mentions Next.js/WebSockets, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "tevino",
+        "aliases": [
+          "tevino men",
+          "luxury fashion website",
+          "menswear ecommerce",
+          "premium clothing"
+        ],
+        "response": "Tevino Men is an archived luxury menswear website concept with large typography, fluid hover interactions, and checkout-focused presentation. The record lists UI/UX Designer & Web Developer responsibilities, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "reflecto",
+        "aliases": [
+          "reflecto",
+          "lighting ray study",
+          "ray tracing figma",
+          "figma lighting"
+        ],
+        "response": "Reflecto is an archived Figma experiment exploring lighting, ray tracing, reflections, vector rendering, and shadow stacking without 3D software. The record lists a UI Designer role, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "focas",
+        "aliases": [
+          "focas",
+          "ai scheduling",
+          "scheduling assistant",
+          "google calendar",
+          "outlook api"
+        ],
+        "response": "Focas is an archived AI scheduling and habit-tracking concept involving Google Calendar and Outlook API availability updates and a conversational scheduling interface. The record lists a Frontend Engineer role, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "train-station",
+        "aliases": [
+          "train station",
+          "changi airport",
+          "train route animation",
+          "traveler dashboard"
+        ],
+        "response": "The Train Station web-design concept is an archived visual exploration inspired by Changi Airport, with vertical layouts, route animations, and high-contrast travel-dashboard styling. The record lists a UI Designer role, but its SEO metadata identifies Jay Singh Chauhan. It is not a published /projects route."
+      },
+      {
+        "id": "contact",
+        "aliases": [
+          "contact",
+          "email",
+          "phone",
+          "linkedin",
+          "behance",
+          "get in touch",
+          "reach sunil",
+          "contact details"
+        ],
+        "response": "You can email Sunil at vsunilkumarvzg@gmail.com, call or WhatsApp +91 8790549591, connect on [LinkedIn](https://www.linkedin.com/in/sunilkumarvzg), or view his [Behance profile](https://www.behance.net/8fc59bee). For a project brief, use the [project enquiry form](/start-project)."
+      },
+      {
+        "id": "resume",
+        "aliases": [
+          "resume",
+          "cv",
+          "download resume",
+          "pdf",
+          "credentials",
+          "education",
+          "certifications"
+        ],
+        "response": "Sunil's [resume](/resume) and [downloadable PDF](/Sunil_Kumar_Reddy.pdf) cover his profile, skills, employment history, selected projects, education, and certifications."
+      },
+      {
+        "id": "project-enquiry",
+        "aliases": [
+          "start a project",
+          "project enquiry",
+          "hire for project",
+          "collaboration",
+          "brief",
+          "quote",
+          "project discussion"
+        ],
+        "response": "Use the [project enquiry form](/start-project) to prepare a brief for UI/UX and product design, brand identity and guidelines, web/mobile development, campaign/social design, or presentation systems. The current form prepares a brief locally and hands it off by email; automated submission is disabled. You can also email vsunilkumarvzg@gmail.com directly."
+      },
+      {
+        "id": "easter-eggs",
+        "aliases": [
+          "easter eggs",
+          "hidden interactions",
+          "dog cursor",
+          "goat",
+          "pixel shader"
+        ],
+        "response": "Try the Bone icon in the header to summon the Dog Cursor, click the avatar fusion in the footer for the GOAT mix, explore the interactive mobile games and landing pages, or hover the PixelShader hero."
+      }
+    ],
     "faqResponses": {
       "easterEggs": "Try clicking the Bone icon in the header to summon the Dog Cursor, clicking the avatar fusion in the footer to trigger the GOAT mix chime, testing the interactive mobile games & landing pages, or hovering the PixelShader hero.",
       "techStack": "Sunil works across UI/UX & graphic design (Figma, FigJam, Adobe Creative Cloud, Framer, ProtoPie, Canva, Microsoft Office) and application development (React.js, Next.js, React Native, Expo, TypeScript, Tailwind CSS, ShadCN UI, GSAP, Framer Motion, Node.js, Supabase, Firebase, MongoDB, MySQL).",
@@ -37,10 +673,10 @@
       "graphicDesign": "The graphic design portfolio includes campaign visuals, social media systems, brand collateral, presentation design, and high-impact digital assets created with Adobe Creative Cloud, Figma, Canva, and Microsoft Office. Featured identity work includes Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, and Moon Safe Diagnostics.",
       "process": "Sunil's design process moves from discovery and content mapping to user flows, wireframes, visual direction, reusable component systems, and interactive prototypes. For brand work, it expands into strategy, logo exploration, typography and colour systems, guidelines, and practical collateral testing.",
       "projects": "Selected work includes Figma case studies such as CredBuddha, TurboPaisa, and Core Volt Matrix HRMS, plus brand identities for Bug Blooms, Volt Matrix, Urban Sprouts, Siddarth Forex, Lunex, and Moon Safe Diagnostics. Explore the full collection on /projects.",
-      "availability": "Currently Graphic Designer at TekWissen Software Pvt. Ltd. (Dec 2025 – Present), following 3+ years across UI/UX design and frontend engineering (including Intexm Media). Reach out at vsunilkumarvzg@gmail.com or visit /start-project.",
-      "contact": "You can email Sunil at vsunilkumarvzg@gmail.com, call +91 8790549591, view Behance (behance.net/8fc59bee) or LinkedIn (linkedin.com/in/sunilkumarvzg), or start a brief on /start-project.",
+      "availability": "Currently Graphic Designer at TekWissen Software Pvt. Ltd. (Dec 2025 – Present), following 3+ years across UI/UX design and frontend engineering (including Intexm Media). Reach out at vsunilkumarvzg@gmail.com or use the [project enquiry form](/start-project).",
+      "contact": "You can email Sunil at vsunilkumarvzg@gmail.com, call +91 8790549591, view his [Behance profile](https://www.behance.net/8fc59bee) or [LinkedIn](https://www.linkedin.com/in/sunilkumarvzg), or start a [project brief](/start-project).",
       "imageFallback": "Image attached locally! Note: automated AI image analysis is disabled in this frontend-only portfolio. You can still email your attachment directly to vsunilkumarvzg@gmail.com.",
-      "defaultFallback": "This interactive FAQ runs locally on verified portfolio data: explore branding & UI work on /projects, view credentials on /resume, send a brief on /start-project, or email vsunilkumarvzg@gmail.com."
+      "defaultFallback": "This interactive FAQ runs locally on verified portfolio data: explore [branding and UI work](/projects), view [credentials](/resume), send a [project brief](/start-project), or email vsunilkumarvzg@gmail.com."
     }
   },
   "columns": [

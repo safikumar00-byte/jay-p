@@ -2,7 +2,8 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { AnimatePresence, motion } from "framer-motion";
+import Link from "next/link";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import {
   FiAlertCircle,
   FiMic,
@@ -19,6 +20,102 @@ import { Button } from "./Button";
 const askMeContent = getFooterContent().askMe;
 const siteConfig = getSiteConfig();
 const PRESET_CHIPS = askMeContent.presetChips;
+
+interface ResponseSegment {
+  text: string;
+  href?: string;
+}
+
+function parseResponseSegments(response: string): ResponseSegment[] {
+  const segments: ResponseSegment[] = [];
+  const linkPattern = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = linkPattern.exec(response)) !== null) {
+    if (match.index > lastIndex) {
+      segments.push({ text: response.slice(lastIndex, match.index) });
+    }
+    const href = match[2];
+    const isSafeHref =
+      (href.startsWith("/") && !href.startsWith("//")) ||
+      /^https:\/\//i.test(href);
+    segments.push({ text: match[1], href: isSafeHref ? href : undefined });
+    lastIndex = match.index + match[0].length;
+  }
+
+  if (lastIndex < response.length) {
+    segments.push({ text: response.slice(lastIndex) });
+  }
+
+  return segments;
+}
+
+function TypewriterResponse({ response }: { response: string }) {
+  const segments = parseResponseSegments(response);
+  const totalLength = segments.reduce(
+    (length, segment) => length + segment.text.length,
+    0
+  );
+  const reduceMotion = useReducedMotion();
+  const [visibleLength, setVisibleLength] = useState(1);
+
+  useEffect(() => {
+    if (reduceMotion || visibleLength >= totalLength) return;
+
+    const timer = window.setTimeout(() => {
+      setVisibleLength((current) => Math.min(current + 2, totalLength));
+    }, 14);
+
+    return () => window.clearTimeout(timer);
+  }, [reduceMotion, totalLength, visibleLength]);
+
+  return (
+    <span className="inline">
+      {segments.map((segment, segmentIndex) => {
+        const segmentOffset = segments
+          .slice(0, segmentIndex)
+          .reduce((length, item) => length + item.text.length, 0);
+        const visibleLengthForSegment = Math.max(
+          0,
+          (reduceMotion ? totalLength : visibleLength) - segmentOffset
+        );
+        const visibleText = segment.text.slice(0, visibleLengthForSegment);
+
+        if (!visibleText) return null;
+
+        if (!segment.href) {
+          return <React.Fragment key={segmentIndex}>{visibleText}</React.Fragment>;
+        }
+
+        const isExternal = /^https?:\/\//i.test(segment.href);
+
+        return isExternal ? (
+          <a
+            key={segmentIndex}
+            href={segment.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:underline underline-offset-2"
+          >
+            {visibleText}
+          </a>
+        ) : (
+          <Link
+            key={segmentIndex}
+            href={segment.href}
+            className="text-primary hover:underline underline-offset-2"
+          >
+            {visibleText}
+          </Link>
+        );
+      })}
+      {!reduceMotion && visibleLength < totalLength && (
+        <span aria-hidden="true" className="ml-0.5 inline-block h-[1em] w-px animate-pulse bg-primary align-middle" />
+      )}
+    </span>
+  );
+}
 
 function TypewriterTopics({ topics }: { topics: string[] }) {
   const [topicIndex, setTopicIndex] = useState(0);
@@ -292,7 +389,7 @@ export function AskMe() {
       <h2 className="font-archivo font-medium text-base sm:text-lg md:text-xl text-title tracking-tight text-center max-w-xl sm:max-w-2xl mb-4 sm:mb-5 min-h-[32px] sm:min-h-[48px] flex items-center justify-center relative z-10">
         {statusNotice ? (
           <span className="inline-block text-center max-w-xl sm:max-w-2xl leading-snug font-archivo">
-            {statusNotice}
+            <TypewriterResponse key={statusNotice} response={statusNotice} />
           </span>
         ) : (
           <span className="inline-block text-center max-w-xl sm:max-w-2xl leading-snug font-archivo">

@@ -13,7 +13,7 @@ export function Footer() {
       <SectionTitle
         title={footer.sectionTitle}
         rightContentPosition="inline"
-        rightContent={<GoatFusionAvatar />}
+        // rightContent={<GoatFusionAvatar />}
       />
 
       <div id="ask-me" className="scroll-mt-24">

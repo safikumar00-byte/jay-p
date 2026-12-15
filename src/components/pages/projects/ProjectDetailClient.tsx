@@ -45,7 +45,6 @@ export function ProjectDetailClient({
           <section className="portfolio-section flex flex-col" aria-label={project.title}>
             <Breadcrumb
               items={[
-                { label: "Home", href: "/" },
                 { label: "Projects", href: "/projects" },
                 { label: project.title },
               ]}
