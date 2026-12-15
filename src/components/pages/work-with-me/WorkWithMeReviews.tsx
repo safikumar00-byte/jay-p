@@ -121,7 +121,6 @@ export function WorkWithMeReviews() {
                     src={review.avatar}
                     alt={review.name}
                     fill
-                    unoptimized
                     sizes="56px"
                     className="object-cover"
                   />

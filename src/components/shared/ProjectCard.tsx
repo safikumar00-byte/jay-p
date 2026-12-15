@@ -46,9 +46,10 @@ export function ProjectCard({
 
   const slug = project.slug;
   const imageSrc =
-    project.images && project.images.length > 0
+    project.thumbnail ||
+    (project.images && project.images.length > 0
       ? project.images[0]
-      : "/exp-1.webp";
+      : "/exp-1.webp");
 
   return (
     <div className="group flex flex-col gap-4">

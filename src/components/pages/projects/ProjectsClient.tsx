@@ -1,23 +1,12 @@
 "use client";
 
 import React from "react";
-import {
-  AppBar,
-  AvailabilityBar,
-  Breadcrumb,
-  Footer,
-  SectionTitle,
-} from "@/components/shared";
-import { getProjectsPageContent, type ProjectContent } from "@/lib/content";
-import { ProjectsGrid } from "./ProjectsGrid";
+import { AppBar, AvailabilityBar, Footer } from "@/components/shared";
+import { CuratedFigmaWorks } from "@/components/pages/home/CuratedFigmaWorks";
+import { FeaturedProjects } from "@/components/pages/home/FeaturedProjects";
+import { SelectedClientsBrands } from "@/components/pages/home/SelectedClientsBrands";
 
-const pageContent = getProjectsPageContent();
-
-export function ProjectsClient({
-  allProjects,
-}: {
-  allProjects: ProjectContent[];
-}) {
+export function ProjectsClient() {
   return (
     <div className="w-full min-h-screen bg-background">
       <AvailabilityBar />
@@ -25,21 +14,10 @@ export function ProjectsClient({
 
       <div className="mx-auto w-full max-w-[52rem]">
         <main className="main-grid flex flex-col gap-[50px] mt-2">
-          <section
-            id="projects"
-            className="portfolio-section"
-            aria-label="Selected Projects"
-          >
-            <Breadcrumb items={[{ label: pageContent.breadcrumbLabel }]} />
-            <SectionTitle
-              isH1
-              title={pageContent.title}
-              subtitle={pageContent.subtitle}
-              rightContent={`${allProjects.length} Projects`}
-            />
-            <ProjectsGrid allProjects={allProjects} />
-          </section>
-
+          <h1 className="sr-only">Projects</h1>
+          <CuratedFigmaWorks />
+          <FeaturedProjects showCta={false} />
+          <SelectedClientsBrands />
           <Footer />
         </main>
       </div>

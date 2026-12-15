@@ -73,10 +73,17 @@ export function CuratedFigmaWorks() {
               >
                 {work.deviceType === "phone" ? (
                   <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border px-4 sm:px-6 pt-4 pb-2 flex items-end justify-center gap-2.5 sm:gap-4">
+                    <Image
+                      src="/project-hover.webp"
+                      alt=""
+                      fill
+                      sizes="(max-width: 768px) 95vw, 540px"
+                      className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
+                    />
                     {work.previewScreens.slice(0, 4).map((screenSrc, idx) => (
                       <div
                         key={screenSrc}
-                        className={`relative w-[22%] max-w-[110px] aspect-[375/812] rounded-t-xl border-2 border-b-0 border-slate-800/90 bg-white shadow-md overflow-hidden transition-transform duration-300 ease-out group-hover:-translate-y-1 ${
+                        className={`relative z-10 w-[22%] max-w-[110px] aspect-[375/812] rounded-t-xl border-2 border-b-0 border-slate-800/90 bg-white shadow-md overflow-hidden transition-transform duration-300 ease-out group-hover:-translate-y-1 ${
                           idx % 2 === 1 ? "translate-y-2" : "translate-y-0"
                         }`}
                       >
@@ -84,7 +91,6 @@ export function CuratedFigmaWorks() {
                           src={screenSrc}
                           alt={`${work.title} preview screen ${idx + 1}`}
                           fill
-                          unoptimized
                           sizes="120px"
                           className="object-cover object-top"
                         />
@@ -94,12 +100,18 @@ export function CuratedFigmaWorks() {
                 ) : (
                   <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border">
                     <Image
+                      src="/project-hover.webp"
+                      alt=""
+                      fill
+                      sizes="(max-width: 768px) 95vw, 540px"
+                      className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
+                    />
+                    <Image
                       src={work.thumbnail}
                       alt={`${work.title} desktop UI preview`}
                       fill
-                      unoptimized
                       sizes="(max-width: 768px) 95vw, 540px"
-                      className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                      className="relative z-10 object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                     />
                   </div>
                 )}
@@ -179,21 +191,60 @@ export function CuratedFigmaWorks() {
                   aria-label={`Open ${app.title} in new tab`}
                   className="block no-underline"
                 >
-                  {app.thumbnail ? (
+                  {app.thumbnails?.length ? (
+                    <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border px-4 sm:px-6 pt-4 pb-2 flex items-end justify-center gap-2.5 sm:gap-4">
+                      <Image
+                        src="/project-hover.webp"
+                        alt=""
+                        fill
+                        sizes="(max-width: 768px) 95vw, 540px"
+                        className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
+                      />
+                      {app.thumbnails.slice(0, 4).map((thumbnail, idx) => (
+                        <div
+                          key={thumbnail}
+                          className={`relative z-10 w-[22%] max-w-[110px] aspect-[375/812] rounded-t-xl border-2 border-b-0 border-slate-800/90 bg-white shadow-md overflow-hidden transition-transform duration-300 ease-out group-hover:-translate-y-1 ${
+                            idx % 2 === 1 ? "translate-y-2" : "translate-y-0"
+                          }`}
+                        >
+                          <Image
+                            src={thumbnail}
+                            alt={`${app.title} preview screen ${idx + 1}`}
+                            fill
+                            sizes="120px"
+                            className="object-cover object-top"
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  ) : app.thumbnail ? (
                     <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border">
+                      <Image
+                        src="/project-hover.webp"
+                        alt=""
+                        fill
+                        sizes="(max-width: 768px) 95vw, 540px"
+                        className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
+                      />
                       <Image
                         src={app.thumbnail}
                         alt={`${app.title} preview`}
                         fill
-                        unoptimized
                         sizes="(max-width: 768px) 95vw, 540px"
-                        className="object-cover object-top"
+                        className="relative z-10 object-cover object-top"
                       />
                     </div>
                   ) : (
                     <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border px-4 sm:px-6 pt-4 pb-2 flex items-end justify-center">
+                      <Image
+                        src="/project-hover.webp"
+                        alt=""
+                        fill
+                        sizes="(max-width: 768px) 95vw, 540px"
+                        className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
+                      />
                       <PhoneMockupFrame
-                        className="w-[120px] sm:w-[140px] translate-y-2 transition-transform duration-300 ease-out group-hover:translate-y-1"
+                        className="relative z-10 w-[120px] sm:w-[140px] translate-y-2 transition-transform duration-300 ease-out group-hover:translate-y-1"
                         screenClassName="aspect-[375/812] flex flex-col items-center justify-center p-3 text-center bg-gradient-to-b from-background to-tinted"
                         showHomeIndicator={false}
                       >

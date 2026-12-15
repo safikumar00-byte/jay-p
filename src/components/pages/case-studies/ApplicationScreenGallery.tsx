@@ -138,7 +138,6 @@ export function ApplicationScreenGallery({
                         src={screen.src}
                         alt={screen.alt}
                         fill
-                        unoptimized
                         sizes={
                           screen.device === "phone"
                             ? "(max-width: 640px) 46vw, 185px"

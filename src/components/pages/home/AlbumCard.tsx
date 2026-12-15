@@ -46,7 +46,6 @@ export function AlbumCard({
             src="/record.webp"
             alt="Vinyl Record"
             fill
-            unoptimized
             draggable={false}
             className="object-contain pointer-events-none drop-shadow select-none"
           />
@@ -63,7 +62,6 @@ export function AlbumCard({
             src={imgSrc}
             alt={track.title}
             fill
-            unoptimized
             draggable={false}
             onError={() => setImgSrc(FALLBACK_COVER)}
             className="object-cover group-hover:scale-105 transition-transform duration-300 pointer-events-none select-none"

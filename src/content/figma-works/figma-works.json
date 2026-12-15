@@ -2619,7 +2619,13 @@
       "description": "Live mobile application accessible on Expo.",
       "liveUrl": "https://forex-sigma-signals.expo.app/",
       "actionLabel": "Open Mobile App",
-      "thumbnail": null
+      "thumbnail": null,
+      "thumbnails": [
+        "/mine/figma/forexSignals/home-screen.png",
+        "/mine/figma/forexSignals/settings.png",
+        "/mine/figma/forexSignals/skeleton.png",
+        "/mine/figma/forexSignals/trade-history.png"
+      ]
     }
   ]
 }

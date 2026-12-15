@@ -1,0 +1,53 @@
+{
+  "id": "project-20",
+  "slug": "moon-safe",
+  "title": "Moon Safe Diagnostics",
+  "description": "A complete diagnostic centre identity built around an orbital lens mark, a structured blue-and-navy palette, and coordinated clinical, signage, stationery, and campaign applications.",
+  "category": "Branding",
+  "tags": [
+    "Branding",
+    "Logo Design",
+    "Healthcare"
+  ],
+  "tag": "Brand Identity",
+  "featured": true,
+  "order": 6,
+  "thumbnail": "/mine/brand-gallery/moon-safe/moon-safe-mockup-laser-cut-paper-emboss-01.jpg",
+  "coverImage": "/mine/brand-gallery/moon-safe/moon-safe-mockup-laser-cut-paper-emboss-01.jpg",
+  "images": [],
+  "embedUrl": "https://www.behance.net/embed/project/204659263?ilo0=1",
+  "role": "Brand Designer",
+  "client": "Moon Safe Diagnostics",
+  "year": "",
+  "challenge_title": "Building a precise, trustworthy diagnostic brand system.",
+  "challenge": "Moon Safe Diagnostics required a distinctive identity that could remain clear across clinical stationery, facility signage, staff identification, medical equipment, and large-format brand applications.",
+  "technologies": [
+    "Brand Identity",
+    "Logo Design",
+    "Illustrator",
+    "Healthcare Branding"
+  ],
+  "links": {
+    "live": "https://www.behance.net/gallery/204659263/Moon-Light-Diagnostic-center-%28COPY%29",
+    "github": null
+  },
+  "link": "https://www.behance.net/gallery/204659263/Moon-Light-Diagnostic-center-%28COPY%29",
+  "sections": [
+    {
+      "id": "overview",
+      "type": "text",
+      "heading": "Moon Safe Diagnostics",
+      "content": "A complete diagnostic centre identity built around an orbital lens mark, a structured blue-and-navy palette, and coordinated clinical, signage, stationery, and campaign applications."
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "heading": "Building a precise, trustworthy diagnostic brand system.",
+      "content": "The brand system extends from the core orbital mark to wordmarks, colour rules, identity grids, facility signage, staff badges, medical PPE, stationery, and a complete identity suite."
+    }
+  ],
+  "seo": {
+    "title": "Moon Safe Diagnostics — Brand Identity | V Sunil Kumar Reddy",
+    "description": "Healthcare brand identity, orbital logo system, and clinical applications for Moon Safe Diagnostics."
+  }
+}

@@ -115,7 +115,6 @@ function ReviewReceiptCard({
                 src={review.avatar}
                 alt={review.name}
                 fill
-                unoptimized
                 sizes="40px"
                 className="object-contain p-1"
               />
@@ -298,7 +297,6 @@ export function ClientReviews({
                           src={avatar.src}
                           alt={avatar.alt}
                           fill
-                          unoptimized
                           sizes="36px"
                           className="object-cover"
                         />

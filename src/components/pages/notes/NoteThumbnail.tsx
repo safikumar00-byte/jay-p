@@ -23,7 +23,6 @@ export function NoteThumbnail({ src, alt, className = "" }: NoteThumbnailProps) 
         src={src}
         alt={alt}
         fill
-        unoptimized
         sizes="(max-width: 640px) 160px, 768px"
         className={`object-cover transition-all duration-500 z-0 ${
           isHovered ? "opacity-100 scale-105" : "opacity-25 scale-100"

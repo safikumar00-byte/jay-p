@@ -132,7 +132,6 @@ export function InteractiveScreensShowcase({
                       src={screen.src}
                       alt={screen.alt}
                       fill
-                      unoptimized
                       sizes="260px"
                       className="object-cover object-top"
                     />
@@ -169,7 +168,6 @@ export function InteractiveScreensShowcase({
                       src={screen.src}
                       alt={screen.alt}
                       fill
-                      unoptimized
                       sizes="(max-width: 768px) 95vw, 680px"
                       className="object-cover object-top"
                     />

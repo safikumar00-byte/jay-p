@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { useActiveVisitors } from "@/context/ActiveVisitorsContext";
 import { getCountryName } from "@/lib/countries";
 
@@ -21,7 +21,10 @@ const AVATAR_BG_COLORS = [
 export function ActiveVisitorAvatars() {
   const { visitors, visitorId } = useActiveVisitors();
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [boopedId, setBoopedId] = useState<string | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
+  const boopTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     if (!selectedId) return;
@@ -36,6 +39,20 @@ export function ActiveVisitorAvatars() {
     document.addEventListener("pointerdown", handlePointerDown);
     return () => document.removeEventListener("pointerdown", handlePointerDown);
   }, [selectedId]);
+
+  useEffect(() => {
+    return () => {
+      if (boopTimerRef.current) clearTimeout(boopTimerRef.current);
+    };
+  }, []);
+
+  const handleVisitorClick = (id: string) => {
+    setSelectedId((prev) => (prev === id ? null : id));
+    setBoopedId(id);
+
+    if (boopTimerRef.current) clearTimeout(boopTimerRef.current);
+    boopTimerRef.current = setTimeout(() => setBoopedId(null), 850);
+  };
 
   const visibleVisitors = visitors.slice(0, 5);
   const selectedVisitor =
@@ -54,18 +71,23 @@ export function ActiveVisitorAvatars() {
         {visibleVisitors.map((visitor, idx) => {
           const isMe = visitor.id === visitorId;
           const isOpen = selectedId === visitor.id;
+          const isBooped = boopedId === visitor.id;
           const bgColor = AVATAR_BG_COLORS[idx % AVATAR_BG_COLORS.length];
 
           return (
-            <button
+            <motion.button
               key={visitor.id}
               type="button"
               data-visitor-id={visitor.id}
-              onClick={() =>
-                setSelectedId((prev) =>
-                  prev === visitor.id ? null : visitor.id
-                )
+              onClick={() => handleVisitorClick(visitor.id)}
+              animate={
+                isBooped && !reduceMotion
+                  ? { y: [0, -5, 0], rotate: [0, -5, 5, 0] }
+                  : { y: 0, rotate: 0 }
               }
+              whileHover={reduceMotion ? undefined : { y: -2 }}
+              whileTap={reduceMotion ? undefined : { scale: 0.9 }}
+              transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
               className="relative shrink-0 outline-none select-none cursor-pointer"
               aria-label={
                 isMe
@@ -75,9 +97,15 @@ export function ActiveVisitorAvatars() {
               aria-expanded={isOpen}
               style={{ zIndex: 30 - idx }}
             >
-              <div
+              <motion.div
                 className="relative h-7 w-7 rounded-sm overflow-hidden border border-border shadow-2xs shrink-0 select-none"
                 style={{ backgroundColor: bgColor }}
+                animate={
+                  isBooped && !reduceMotion
+                    ? { scale: [1, 1.12, 1] }
+                    : { scale: 1 }
+                }
+                transition={{ duration: 0.32 }}
               >
                 <Image
                   alt={isMe ? "Your visitor avatar" : "Active visitor avatar"}
@@ -92,8 +120,23 @@ export function ActiveVisitorAvatars() {
                   className="absolute bottom-0.5 right-0.5 w-2 h-2 rounded-full border-[1.5px] border-white shadow-xs transition-colors duration-200 bg-emerald-500"
                   title="Active now"
                 />
-              </div>
-            </button>
+              </motion.div>
+
+              <AnimatePresence>
+                {isBooped && (
+                  <motion.span
+                    initial={{ opacity: 0, y: 4, scale: 0.7 }}
+                    animate={{ opacity: 1, y: -5, scale: 1 }}
+                    exit={{ opacity: 0, y: -10, scale: 0.8 }}
+                    transition={{ duration: 0.18 }}
+                    className="absolute left-1/2 -top-4 -translate-x-1/2 rounded-full border border-primary/20 bg-white px-1.5 py-0.5 font-archivo text-[8px] font-semibold text-primary shadow-sm pointer-events-none"
+                    aria-hidden="true"
+                  >
+                    hi!
+                  </motion.span>
+                )}
+              </AnimatePresence>
+            </motion.button>
           );
         })}
       </div>
@@ -134,7 +177,7 @@ export function ActiveVisitorAvatars() {
               </span>
             </div>
             <p className="pt-2 font-archivo text-[11px] text-body leading-snug">
-              Showing your local session. Multi-visitor live sync requires the original external service (unavailable in frontend-only mode).
+              You&apos;re not alone — even your browser brought a friend.
             </p>
           </motion.div>
         )}

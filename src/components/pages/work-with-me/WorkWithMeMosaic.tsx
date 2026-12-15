@@ -21,7 +21,6 @@ function MosaicTile({ project }: { project: MosaicItem }) {
         src={project.src}
         alt={project.title}
         fill
-        unoptimized
         loading="lazy"
         className="object-cover object-top opacity-35 saturate-[0.80] transition-[opacity,filter] duration-700 ease-out group-hover:opacity-100 group-hover:saturate-100"
       />

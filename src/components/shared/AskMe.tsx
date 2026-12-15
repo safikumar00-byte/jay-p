@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -19,6 +19,69 @@ import { Button } from "./Button";
 const askMeContent = getFooterContent().askMe;
 const siteConfig = getSiteConfig();
 const PRESET_CHIPS = askMeContent.presetChips;
+
+function TypewriterTopics({ topics }: { topics: string[] }) {
+  const [topicIndex, setTopicIndex] = useState(0);
+  const [visibleText, setVisibleText] = useState("");
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [reduceMotion, setReduceMotion] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const syncPreference = () => setReduceMotion(mediaQuery.matches);
+
+    syncPreference();
+    mediaQuery.addEventListener("change", syncPreference);
+    return () => mediaQuery.removeEventListener("change", syncPreference);
+  }, []);
+
+  useEffect(() => {
+    if (reduceMotion) return;
+
+    const topic = topics[topicIndex];
+    const delay = isDeleting
+      ? 26
+      : visibleText.length === topic.length
+        ? 1500
+        : 48;
+
+    const timer = window.setTimeout(() => {
+      if (!isDeleting && visibleText.length < topic.length) {
+        setVisibleText(topic.slice(0, visibleText.length + 1));
+        return;
+      }
+
+      if (!isDeleting) {
+        setIsDeleting(true);
+        return;
+      }
+
+      if (visibleText.length > 0) {
+        setVisibleText(topic.slice(0, visibleText.length - 1));
+        return;
+      }
+
+      setIsDeleting(false);
+      setTopicIndex((current) => (current + 1) % topics.length);
+    }, delay);
+
+    return () => window.clearTimeout(timer);
+  }, [isDeleting, reduceMotion, topicIndex, topics, visibleText]);
+
+  const displayedText = reduceMotion ? topics[topicIndex] : visibleText;
+
+  return (
+    <span className="inline-flex items-baseline text-primary">
+      <span aria-hidden="true">{displayedText}</span>
+      <span
+        aria-hidden="true"
+        className={`ml-1 h-[1em] w-px self-center bg-primary ${
+          reduceMotion ? "" : "animate-pulse"
+        }`}
+      />
+    </span>
+  );
+}
 
 interface AttachedImage {
   name: string;
@@ -214,8 +277,7 @@ export function AskMe() {
           src={askMeContent.backgroundImage}
           alt="ask-me-bg"
           fill
-          unoptimized
-          priority
+          sizes="100vw"
           className="object-cover object-top pointer-events-none select-none"
         />
         <div
@@ -228,9 +290,17 @@ export function AskMe() {
       </div>
 
       <h2 className="font-archivo font-medium text-base sm:text-lg md:text-xl text-title tracking-tight text-center max-w-xl sm:max-w-2xl mb-4 sm:mb-5 min-h-[32px] sm:min-h-[48px] flex items-center justify-center relative z-10">
-        <span className="inline-block text-center max-w-xl sm:max-w-2xl leading-snug font-archivo">
-          <span>{statusNotice || askMeContent.heading}</span>
-        </span>
+        {statusNotice ? (
+          <span className="inline-block text-center max-w-xl sm:max-w-2xl leading-snug font-archivo">
+            {statusNotice}
+          </span>
+        ) : (
+          <span className="inline-block text-center max-w-xl sm:max-w-2xl leading-snug font-archivo">
+            <span className="sr-only">{askMeContent.heading} </span>
+            <span aria-hidden="true">{askMeContent.heading} </span>
+            <TypewriterTopics topics={askMeContent.designTopics} />
+          </span>
+        )}
       </h2>
 
       <label htmlFor="ask-me-image-upload" className="sr-only">

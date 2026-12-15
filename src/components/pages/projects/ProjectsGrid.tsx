@@ -42,6 +42,7 @@ export function ProjectsGrid({ allProjects }: { allProjects: ProjectContent[] })
               year: project.year,
               description: project.description,
               images: project.images,
+              thumbnail: project.thumbnail ?? undefined,
               link: project.link ?? undefined,
             }}
             index={idx}

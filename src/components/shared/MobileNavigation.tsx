@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { FiX } from "react-icons/fi";
@@ -19,6 +19,7 @@ export interface MobileNavigationProps {
   navItems: NavRouteItem[];
   pathname: string;
   activeHash: string;
+  triggerRef: React.RefObject<HTMLButtonElement | null>;
   onSelectItem: (
     e: React.MouseEvent<HTMLAnchorElement>,
     item: NavRouteItem
@@ -31,12 +32,57 @@ export function MobileNavigation({
   navItems,
   pathname,
   activeHash,
+  triggerRef,
   onSelectItem,
 }: MobileNavigationProps) {
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const previouslyFocused = document.activeElement as HTMLElement | null;
+    const trigger = triggerRef.current;
+    closeButtonRef.current?.focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        onClose();
+        return;
+      }
+
+      if (event.key !== "Tab") return;
+      const focusable = dialogRef.current?.querySelectorAll<HTMLElement>(
+        'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      );
+      if (!focusable?.length) return;
+
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      const target = trigger || previouslyFocused;
+      target?.focus();
+    };
+  }, [isOpen, onClose, triggerRef]);
+
   return (
     <AnimatePresence>
       {isOpen && (
         <motion.div
+          id="mobile-navigation"
+          ref={dialogRef}
           role="dialog"
           aria-modal="true"
           aria-label="Mobile navigation menu"
@@ -45,9 +91,13 @@ export function MobileNavigation({
           exit={{ opacity: 0, y: -12, scale: 0.98 }}
           transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
           className="fixed inset-0 z-[100] bg-background text-title flex flex-col justify-start gap-4 p-5 sm:p-8 select-none overflow-y-auto"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget) onClose();
+          }}
         >
           <div className="flex items-center justify-between pb-4 border-b border-border">
             <button
+              ref={closeButtonRef}
               type="button"
               onClick={onClose}
               className="w-9 h-9 rounded-xl border border-border bg-white/80 shadow-xs flex items-center justify-center text-title hover:bg-white active:scale-95 transition-all cursor-pointer"

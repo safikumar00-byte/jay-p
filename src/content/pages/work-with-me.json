@@ -2,11 +2,11 @@
   "hero": {
     "bannerImage": "/work-with-me-hero.png",
     "bannerAlt": "Pixel Art Cloud Landscape Banner",
-    "line1": "Design & code that builds",
-    "selectableWord1": "clarity",
-    "middleWord": "and drives",
-    "selectableWord2": "impact",
-    "description": "From brand identity and interactive Figma prototypes to responsive React, Next.js, and React Native interfaces, I help teams turn product ideas into cohesive digital experiences.",
+    "line1": "I'm V Sunil Kumar Reddy",
+    "selectableWord1": "UI/UX",
+    "middleWord": "&",
+    "selectableWord2": "Graphic Designer",
+    "description": "Multidisciplinary designer and developer with 3+ years of experience across brand identity, UI/UX product systems, interactive campaigns, and React/Next.js & React Native development.",
     "primaryCta": {
       "label": "Start a project",
       "href": "/start-project",
@@ -15,7 +15,7 @@
     },
     "secondaryCta": {
       "label": "Explore my work",
-      "href": "#selected-projects"
+      "href": "#featured-projects"
     },
     "ratingPrefix": "3+ years across UI/UX, brand & dev ·",
     "clientAvatars": [
@@ -36,8 +36,8 @@
     "stats": [
       { "value": "3+", "label": "Years Experience" },
       { "value": "10+", "label": "Web & Mobile Projects" },
-      { "value": "40+", "label": "Visionicx Screens" },
-      { "value": "7", "label": "Selected Brand Works" }
+      { "value": "50+", "label": "API Connected" },
+      { "value": "500+", "label": "Graphic Designs" }
     ]
   },
   "selectedProjects": {

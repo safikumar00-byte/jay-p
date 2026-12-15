@@ -67,27 +67,39 @@
     "subtitle": "Selected brand work",
     "ctaLabel": "View all projects",
     "ctaHref": "/projects",
-    "count": 4
+    "count": 6
   },
   "businesses": {
-    "title": "Selected Brand Work",
-    "subtitle": "Curated Behance archive",
+    "title": "Selected Clients / Brands",
+    "subtitle": "Selected client and brand work",
     "logos": [
       {
-        "name": "Bug Blooms",
-        "src": "/mine/brand-gallery/bug-bloons/bug-bloons-logo-symbol-organic-monogram-light-01.jpg"
+        "name": "Dream Ruppe",
+        "src": "/mine/brand-logos/dreamruppe.png"
       },
       {
-        "name": "Volt Matrix",
-        "src": "/mine/brand-gallery/volt-matrix/volt-matrix-identity-cloud-design-system-01.jpg"
+        "name": "Instant Credit",
+        "src": "/mine/brand-logos/instantcredit.png"
       },
       {
-        "name": "Urban Sprouts",
-        "src": "/mine/brand-gallery/urban-sprouts/urban-sprouts-logo-horizontal-green-01.svg"
+        "name": "Key to Loans",
+        "src": "/mine/brand-logos/keytoloans.png"
       },
       {
-        "name": "Siddarth Forex",
-        "src": "/mine/brand-gallery/sfx-forex/sfx-forex-logo-primary-horizontal-01.jpg"
+        "name": "Lending Ind",
+        "src": "/mine/brand-logos/lendingind.png"
+      },
+      {
+        "name": "Rummy Spark",
+        "src": "/mine/brand-logos/rummyspark.png"
+      },
+      {
+        "name": "Low Credit",
+        "src": "/mine/brand-logos/lowcredit.png"
+      },
+      {
+        "name": "Tejkun",
+        "src": "/mine/brand-logos/tejkun.png"
       }
     ],
     "ratingCard": {
@@ -124,6 +136,9 @@
     "wallBadgeBottomTop": "Brand",
     "wallBadgeBottomBottom": "creatives",
     "captionHint": "Drag the wall to explore · Click any design to open its full brand collection",
+    "hiddenBrandKeys": [
+      "inights_carousel"
+    ],
     "photos": [
       {
         "src": "/mine/graphic_designs/tristoneCarouselBanners/webp/tristone_creations_1.webp",
@@ -672,38 +687,8 @@
   },
   "previousPortfolios": {
     "title": "Interactive Experiences",
-    "subtitle": "33 mobile landing, fintech & interactive game previews",
+    "subtitle": "16 mobile landing, fintech & interactive game previews",
     "versions": [
-      {
-        "id": "exp-piramal",
-        "version": "Piramal LP",
-        "title": "Personal Loan Landing",
-        "description": "Responsive personal loan acquisition landing page built with Bootstrap layout rules and sticky conversion CTA.",
-        "url": "/mine/html-categories/fintech/pirmalfinance/piramalfinance.html",
-        "displayUrl": "/mine/html-categories/fintech/pirmalfinance/piramalfinance.html",
-        "year": "Fintech",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Sticky CTA Funnel",
-          "contactClicked": "Bootstrap"
-        }
-      },
-      {
-        "id": "exp-gridmoney",
-        "version": "Grid Boxes",
-        "title": "Rotating Boxes",
-        "description": "Interactive orbital gift-box game that animates rotation into alignment, triggers reward popup, and runs a live countdown timer.",
-        "url": "/mine/html-categories/games/gridMoney/gridMoney.html",
-        "displayUrl": "/mine/html-categories/games/gridMoney/gridMoney.html",
-        "year": "Mini-Game",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Reward Popup",
-          "contactClicked": "Vanilla JS"
-        }
-      },
       {
         "id": "exp-spin-first",
         "version": "Spin v1",
@@ -711,6 +696,7 @@
         "description": "Interactive prize wheel flow with spin transition, wallet header, and HTML5 canvas confetti celebration overlay.",
         "url": "/mine/html-categories/games/spins-all/first/first.html",
         "displayUrl": "/mine/html-categories/games/spins-all/first/first.html",
+        "category": "Prize & Spin Games",
         "year": "Spin Wheel",
         "stats": {
           "totalVisitors": "Mobile",
@@ -726,6 +712,7 @@
         "description": "Continuous rotating prize wheel variation with animated spin trigger button, winner modal, and confetti burst.",
         "url": "/mine/html-categories/games/spins-all/sec/Spins.html",
         "displayUrl": "/mine/html-categories/games/spins-all/sec/Spins.html",
+        "category": "Prize & Spin Games",
         "year": "Spin Wheel",
         "stats": {
           "totalVisitors": "Mobile",
@@ -735,27 +722,13 @@
         }
       },
       {
-        "id": "exp-cbform1",
-        "version": "CredBuddha Form",
-        "title": "CredBuddha Loan Application",
-        "description": "Mobile loan application funnel with step prompts and benefit cards.",
-        "url": "/mine/html-categories/fintech/cbform1/CredbuddhaLandingPage.html",
-        "displayUrl": "/mine/html-categories/fintech/cbform1/CredbuddhaLandingPage.html",
-        "year": "Fintech",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Loan Funnel",
-          "contactClicked": "HTML5 & CSS"
-        }
-      },
-      {
         "id": "exp-cblanding2",
         "version": "CredBuddha App LP",
         "title": "CredBuddha Mobile LP",
         "description": "App-focused fintech landing page showcasing quick disbursal highlights.",
         "url": "/mine/html-categories/fintech/cblanidngpage2/index.html",
         "displayUrl": "/mine/html-categories/fintech/cblanidngpage2/index.html",
+        "category": "Fintech & Loan Pages",
         "year": "Fintech",
         "stats": {
           "totalVisitors": "Mobile",
@@ -771,6 +744,7 @@
         "description": "Compact mobile fintech form and instant eligibility layout.",
         "url": "/mine/html-categories/fintech/landing3/Document.html",
         "displayUrl": "/mine/html-categories/fintech/landing3/Document.html",
+        "category": "Fintech & Loan Pages",
         "year": "Fintech",
         "stats": {
           "totalVisitors": "Mobile",
@@ -786,6 +760,7 @@
         "description": "Low-credit borrower onboarding form with guided steps.",
         "url": "/mine/html-categories/fintech/lowcredit/FormLandingPage.html",
         "displayUrl": "/mine/html-categories/fintech/lowcredit/FormLandingPage.html",
+        "category": "Fintech & Loan Pages",
         "year": "Fintech",
         "stats": {
           "totalVisitors": "Mobile",
@@ -801,6 +776,7 @@
         "description": "Multi-card personal loan benefits and eligibility overview page.",
         "url": "/mine/html-categories/fintech/pirmalfinance5/PirmalFinance.html",
         "displayUrl": "/mine/html-categories/fintech/pirmalfinance5/PirmalFinance.html",
+        "category": "Fintech & Loan Pages",
         "year": "Fintech",
         "stats": {
           "totalVisitors": "Mobile",
@@ -810,117 +786,13 @@
         }
       },
       {
-        "id": "exp-five",
-        "version": "Mega Spin",
-        "title": "Spin & Win Mega Bonus",
-        "description": "Interactive wheel spin experience with bonus reward triggers.",
-        "url": "/mine/html-categories/games/five/five.html",
-        "displayUrl": "/mine/html-categories/games/five/five.html",
-        "year": "Mini-Game",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Bonus Wheel",
-          "contactClicked": "HTML5 & JS"
-        }
-      },
-      {
-        "id": "exp-grid",
-        "version": "Grid Box",
-        "title": "Reward Grid Box",
-        "description": "Interactive grid reward selection experience with instant reveal.",
-        "url": "/mine/html-categories/games/grid/GridBox.html",
-        "displayUrl": "/mine/html-categories/games/grid/GridBox.html",
-        "year": "Mini-Game",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Tile Picker",
-          "contactClicked": "HTML5 & CSS"
-        }
-      },
-      {
-        "id": "exp-grid-box",
-        "version": "Grid Box v2",
-        "title": "Animated Grid Box",
-        "description": "Animated prize box grid with hand pointer cue and celebration modal.",
-        "url": "/mine/html-categories/games/grid-box/Grid-Box.html",
-        "displayUrl": "/mine/html-categories/games/grid-box/Grid-Box.html",
-        "year": "Mini-Game",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Animated Reveal",
-          "contactClicked": "HTML5 & JS"
-        }
-      },
-      {
-        "id": "exp-holi",
-        "version": "Holi Wheel",
-        "title": "Holi Festive Spin Wheel",
-        "description": "Festive-themed interactive prize spin wheel experience.",
-        "url": "/mine/html-categories/games/holi/holi.html",
-        "displayUrl": "/mine/html-categories/games/holi/holi.html",
-        "year": "Spin Wheel",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Festive Theme",
-          "contactClicked": "HTML5 & JS"
-        }
-      },
-      {
-        "id": "exp-luckyspin",
-        "version": "Lucky Spin",
-        "title": "Lucky Spin Wheel Pro",
-        "description": "Interactive canvas-backed lucky wheel with instant reward popup.",
-        "url": "/mine/html-categories/games/lucky-spin/LuckySpinWheel.html",
-        "displayUrl": "/mine/html-categories/games/lucky-spin/LuckySpinWheel.html",
-        "year": "Spin Wheel",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Canvas Wheel",
-          "contactClicked": "HTML5 & JS"
-        }
-      },
-      {
-        "id": "exp-memory",
-        "version": "Memory Game",
-        "title": "Card Memory Challenge",
-        "description": "Interactive flip-card matching game built for mobile web.",
-        "url": "/mine/html-categories/games/memory-game/MemoryGame.html",
-        "displayUrl": "/mine/html-categories/games/memory-game/MemoryGame.html",
-        "year": "Mini-Game",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Card Match",
-          "contactClicked": "Vanilla JS"
-        }
-      },
-      {
-        "id": "exp-memory-shuffle",
-        "version": "Memory Shuffle",
-        "title": "Shuffle Memory Game",
-        "description": "Memory card matching game with animated shuffle interactions.",
-        "url": "/mine/html-categories/games/memory-game-shuffle/MemoryGameShuffle.html",
-        "displayUrl": "/mine/html-categories/games/memory-game-shuffle/MemoryGameShuffle.html",
-        "year": "Mini-Game",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Shuffle Logic",
-          "contactClicked": "Vanilla JS"
-        }
-      },
-      {
         "id": "exp-mystery-box",
         "version": "Mystery Box",
         "title": "Mystery Gift Box",
         "description": "Tap-to-unbox interactive gift reveal with prize summary.",
         "url": "/mine/html-categories/games/mystery_box/index.html",
         "displayUrl": "/mine/html-categories/games/mystery_box/index.html",
+        "category": "Puzzle & Reward Games",
         "year": "Mini-Game",
         "stats": {
           "totalVisitors": "Mobile",
@@ -930,27 +802,13 @@
         }
       },
       {
-        "id": "exp-scratch",
-        "version": "Scratch Card",
-        "title": "Scratch & Win Card",
-        "description": "Interactive scratch-to-reveal reward card mini-game.",
-        "url": "/mine/html-categories/games/royalityprogram/ScratchCard.html",
-        "displayUrl": "/mine/html-categories/games/royalityprogram/ScratchCard.html",
-        "year": "Mini-Game",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Scratch Reveal",
-          "contactClicked": "Canvas & JS"
-        }
-      },
-      {
         "id": "exp-rummyculture",
         "version": "Rummy Culture",
         "title": "Rummy Culture Interactive",
         "description": "Mobile promotional game experience for Rummy Culture.",
         "url": "/mine/html-categories/games/rummyculture/RummyCulture.html",
         "displayUrl": "/mine/html-categories/games/rummyculture/RummyCulture.html",
+        "category": "Puzzle & Reward Games",
         "year": "Mini-Game",
         "stats": {
           "totalVisitors": "Mobile",
@@ -966,56 +824,12 @@
         "description": "Mobile interactive promo game designed for Rummy Time.",
         "url": "/mine/html-categories/games/rummytime/RummyTime.html",
         "displayUrl": "/mine/html-categories/games/rummytime/RummyTime.html",
+        "category": "Puzzle & Reward Games",
         "year": "Mini-Game",
         "stats": {
           "totalVisitors": "Mobile",
           "avgSessionTime": "Interactive",
           "mostVisitedPage": "Game Promo",
-          "contactClicked": "HTML5 & JS"
-        }
-      },
-      {
-        "id": "exp-spinwheel",
-        "version": "Bonus Wheel",
-        "title": "Bonus Prize Spin Wheel",
-        "description": "Interactive bonus prize wheel with pointer arrow and claim flow.",
-        "url": "/mine/html-categories/games/spin-wheel/Spin_Wheel.html",
-        "displayUrl": "/mine/html-categories/games/spin-wheel/Spin_Wheel.html",
-        "year": "Spin Wheel",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Claim Flow",
-          "contactClicked": "HTML5 & JS"
-        }
-      },
-      {
-        "id": "exp-spin5",
-        "version": "Spin 5",
-        "title": "Royalty Win Spin",
-        "description": "Interactive wheel spin experience with live marker and reward card.",
-        "url": "/mine/html-categories/games/spin5/Spin5.html",
-        "displayUrl": "/mine/html-categories/games/spin5/Spin5.html",
-        "year": "Spin Wheel",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Royalty Theme",
-          "contactClicked": "HTML5 & JS"
-        }
-      },
-      {
-        "id": "exp-spin6",
-        "version": "Spin 6",
-        "title": "Leaderboard Spin",
-        "description": "Gamified prize wheel with leaderboard and claim steps.",
-        "url": "/mine/html-categories/games/spin6/Spin6.html",
-        "displayUrl": "/mine/html-categories/games/spin6/Spin6.html",
-        "year": "Spin Wheel",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Leaderboard",
           "contactClicked": "HTML5 & JS"
         }
       },
@@ -1026,6 +840,7 @@
         "description": "Interactive radial spin wheel with animated rings and claim CTA.",
         "url": "/mine/html-categories/games/spins-all/eight/spins.html",
         "displayUrl": "/mine/html-categories/games/spins-all/eight/spins.html",
+        "category": "Prize & Spin Games",
         "year": "Spin Wheel",
         "stats": {
           "totalVisitors": "Mobile",
@@ -1041,6 +856,7 @@
         "description": "Layered inner/outer wheel spin game with reward banners.",
         "url": "/mine/html-categories/games/spins-all/six/six.html",
         "displayUrl": "/mine/html-categories/games/spins-all/six/six.html",
+        "category": "Prize & Spin Games",
         "year": "Spin Wheel",
         "stats": {
           "totalVisitors": "Mobile",
@@ -1050,47 +866,18 @@
         }
       },
       {
-        "id": "exp-spinwheel3",
-        "version": "Spin Wheel 3",
-        "title": "Earnings Balance Spin",
-        "description": "Spin wheel game with running earnings counter pill.",
-        "url": "/mine/html-categories/games/SpinWheel3/SpinWheel3.html",
-        "displayUrl": "/mine/html-categories/games/SpinWheel3/SpinWheel3.html",
-        "year": "Spin Wheel",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Balance HUD",
-          "contactClicked": "HTML5 & JS"
-        }
-      },
-      {
         "id": "exp-lowcredit-offer",
         "version": "LC Offer LP",
         "title": "LowCredit Offer Page",
         "description": "Rewards-led credit offer page with benefit highlights.",
         "url": "/mine/html-categories/rewards/lowcreditoffer/Landingpage.html",
         "displayUrl": "/mine/html-categories/rewards/lowcreditoffer/Landingpage.html",
+        "category": "Rewards & Loyalty",
         "year": "Rewards",
         "stats": {
           "totalVisitors": "Mobile",
           "avgSessionTime": "Interactive",
           "mostVisitedPage": "Offer Cards",
-          "contactClicked": "Bootstrap"
-        }
-      },
-      {
-        "id": "exp-lowcredit-offers",
-        "version": "LC Offers",
-        "title": "LowCredit Partner Offers",
-        "description": "Partner card comparison view for approved credit offers.",
-        "url": "/mine/html-categories/rewards/LowCreditOffers/LowCreditOffers.html",
-        "displayUrl": "/mine/html-categories/rewards/LowCreditOffers/LowCreditOffers.html",
-        "year": "Rewards",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Offer Grid",
           "contactClicked": "Bootstrap"
         }
       },
@@ -1101,6 +888,7 @@
         "description": "Gamified rewards showcase with quick action form.",
         "url": "/mine/html-categories/rewards/lowcreditrewards2/index.html",
         "displayUrl": "/mine/html-categories/rewards/lowcreditrewards2/index.html",
+        "category": "Rewards & Loyalty",
         "year": "Rewards",
         "stats": {
           "totalVisitors": "Mobile",
@@ -1116,6 +904,7 @@
         "description": "Visual variant of the LowCredit rewards landing flow.",
         "url": "/mine/html-categories/rewards/lowcreditrewards3/index.html",
         "displayUrl": "/mine/html-categories/rewards/lowcreditrewards3/index.html",
+        "category": "Rewards & Loyalty",
         "year": "Rewards",
         "stats": {
           "totalVisitors": "Mobile",
@@ -1125,27 +914,13 @@
         }
       },
       {
-        "id": "exp-loyalty-games",
-        "version": "Loyalty Games",
-        "title": "Rewards Games Hub",
-        "description": "Interactive arcade menu connecting spin, slot, and scratch games.",
-        "url": "/mine/html-categories/rewards/royalityprogram/games.html",
-        "displayUrl": "/mine/html-categories/rewards/royalityprogram/games.html",
-        "year": "Rewards",
-        "stats": {
-          "totalVisitors": "Mobile",
-          "avgSessionTime": "Interactive",
-          "mostVisitedPage": "Games Menu",
-          "contactClicked": "Bootstrap & JS"
-        }
-      },
-      {
         "id": "exp-loyalty-home",
         "version": "Loyalty Home",
         "title": "Loyalty Program Portal",
         "description": "Rewards program home screen with points summary and activities.",
         "url": "/mine/html-categories/rewards/royalityprogram/index.html",
         "displayUrl": "/mine/html-categories/rewards/royalityprogram/index.html",
+        "category": "Rewards & Loyalty",
         "year": "Rewards",
         "stats": {
           "totalVisitors": "Mobile",
@@ -1161,6 +936,7 @@
         "description": "Referral rewards page highlighting share incentives and partner badges.",
         "url": "/mine/html-categories/rewards/snglanding/index.html",
         "displayUrl": "/mine/html-categories/rewards/snglanding/index.html",
+        "category": "Rewards & Loyalty",
         "year": "Rewards",
         "stats": {
           "totalVisitors": "Mobile",

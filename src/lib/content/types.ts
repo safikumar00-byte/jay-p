@@ -82,6 +82,7 @@ export interface FooterContent {
   };
   askMe: {
     heading: string;
+    designTopics: string[];
     backgroundImage: string;
     inputPlaceholder: string;
     emailPlaceholder: string;
@@ -94,6 +95,10 @@ export interface FooterContent {
     faqResponses: {
       easterEggs: string;
       techStack: string;
+      figma: string;
+      branding: string;
+      graphicDesign: string;
+      process: string;
       projects: string;
       availability: string;
       contact: string;
@@ -255,6 +260,7 @@ export interface ProjectContent {
   thumbnail: string | null;
   coverImage: string | null;
   images: string[];
+  embedUrl?: string | null;
   role: string;
   client: string;
   year: string;
@@ -432,6 +438,7 @@ export interface ExternalMobileAppWork {
   liveUrl: string;
   actionLabel: string;
   thumbnail: string | null;
+  thumbnails?: string[];
 }
 
 export interface FigmaWorksSectionContent {
@@ -449,6 +456,7 @@ export interface PortfolioVersionItem {
   description: string;
   url: string;
   displayUrl: string;
+  category: string;
   year: string;
   stats: {
     totalVisitors: string;
@@ -525,6 +533,7 @@ export interface HomePageContent {
     captionHint: string;
     photos: SnapshotPhotoItem[];
     brandCollections: Record<string, SnapshotBrandCollection>;
+    hiddenBrandKeys?: string[];
   };
   previousPortfolios: {
     title: string;

@@ -159,7 +159,6 @@ function StaticLanyardsFallback({
                 src={frontSrc}
                 alt={`${pass.firstName || "Visitor"} ${pass.lastName || ""}`}
                 fill
-                unoptimized
                 loading="eager"
                 className="object-contain pointer-events-none select-none drop-shadow-md"
               />

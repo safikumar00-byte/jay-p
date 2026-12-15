@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
@@ -52,6 +52,8 @@ export function ProjectIntakeForm() {
   const [errorMsg, setErrorMsg] = useState("");
   const [isSending, setIsSending] = useState(false);
   const [showCountryPicker, setShowCountryPicker] = useState(false);
+  const [submissionNotice, setSubmissionNotice] = useState("");
+  const submissionLockRef = useRef(false);
 
   useEffect(() => {
     const id = setTimeout(() => {
@@ -136,27 +138,35 @@ export function ProjectIntakeForm() {
     setStep(3);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (isSending || step !== 3) return;
+    if (isSending || submissionLockRef.current || step !== 3) return;
+    submissionLockRef.current = true;
     setErrorMsg("");
     setIsSending(true);
+    await Promise.resolve();
 
     const payloadAnswers: IntakeAnswers = {
       ...answers,
       details: detailsText.trim() || "No extra brief provided",
     };
 
+    let savedLocally = true;
     try {
       sessionStorage.setItem(
         "portfolio_last_enquiry",
         JSON.stringify(payloadAnswers)
       );
     } catch {
-      // Ignore storage errors
+      savedLocally = false;
     }
 
     setAnswers(payloadAnswers);
+    setSubmissionNotice(
+      savedLocally
+        ? "Your brief was prepared locally. It has not been sent to a server."
+        : "Your brief is ready, but this browser could not save a local copy."
+    );
     setIsSending(false);
     setStep(4);
   };
@@ -189,7 +199,6 @@ export function ProjectIntakeForm() {
           alt={label}
           width={20}
           height={14}
-          unoptimized
           className="w-5 h-3.5 object-cover rounded-[2px] shadow-2xs shrink-0"
         />
       );
@@ -313,6 +322,7 @@ export function ProjectIntakeForm() {
                     className="mb-5 space-y-2.5"
                   >
                     <input
+                      id="custom-project-type"
                       type="text"
                       placeholder={intakeContent.step1.customInputPlaceholder}
                       value={customType}
@@ -324,6 +334,7 @@ export function ProjectIntakeForm() {
                         }
                       }}
                       autoFocus
+                      aria-label="Custom project type"
                       className="w-full px-4 py-3 text-sm font-archivo bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--primary)] text-title transition-all"
                     />
                     <div className="flex justify-end">
@@ -336,7 +347,7 @@ export function ProjectIntakeForm() {
                   </motion.div>
                 )}
 
-                {errorMsg && <p className="text-xs font-archivo text-red-500 mt-2 mb-3">{errorMsg}</p>}
+                {errorMsg && <p role="alert" className="text-xs font-archivo text-red-500 mt-2 mb-3">{errorMsg}</p>}
               </motion.div>
             )}
 
@@ -359,10 +370,11 @@ export function ProjectIntakeForm() {
 
                 <div className="space-y-4 mb-6">
                   <div>
-                    <label className="block text-xs font-mona font-medium text-foreground-70 mb-1.5">
+                    <label htmlFor="project-contact-email" className="block text-xs font-mona font-medium text-foreground-70 mb-1.5">
                       {intakeContent.step2.emailLabel} <span className="text-red-500">*</span>
                     </label>
                     <input
+                      id="project-contact-email"
                       type="email"
                       required
                       placeholder={intakeContent.step2.emailPlaceholder}
@@ -375,12 +387,14 @@ export function ProjectIntakeForm() {
                         }
                       }}
                       autoFocus
+                      aria-invalid={Boolean(errorMsg)}
+                      aria-describedby={errorMsg ? "project-contact-error" : undefined}
                       className="w-full px-4 py-3 text-sm font-archivo bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--primary)] text-title transition-all"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-mona font-medium text-foreground-70 mb-1.5">
+                    <label htmlFor="project-phone" className="block text-xs font-mona font-medium text-foreground-70 mb-1.5">
                       {intakeContent.step2.phoneLabel}{" "}
                       <span className="text-foreground-40 font-normal">
                         {intakeContent.step2.phoneOptionalLabel}
@@ -434,6 +448,7 @@ export function ProjectIntakeForm() {
                       )}
 
                       <input
+                        id="project-phone"
                         type="tel"
                         placeholder={intakeContent.step2.phonePlaceholder}
                         value={phoneNumber}
@@ -450,7 +465,7 @@ export function ProjectIntakeForm() {
                   </div>
                 </div>
 
-                {errorMsg && <p className="text-xs font-archivo text-red-500 mb-4">{errorMsg}</p>}
+                {errorMsg && <p id="project-contact-error" role="alert" className="text-xs font-archivo text-red-500 mb-4">{errorMsg}</p>}
               </motion.div>
             )}
 
@@ -547,7 +562,11 @@ export function ProjectIntakeForm() {
                 </div>
 
                 <div className="mb-6">
+                  <label htmlFor="project-brief" className="sr-only">
+                    Project brief
+                  </label>
                   <textarea
+                    id="project-brief"
                     rows={5}
                     placeholder={intakeContent.step4.textareaPlaceholder}
                     value={detailsText}
@@ -557,7 +576,7 @@ export function ProjectIntakeForm() {
                   />
                 </div>
 
-                {errorMsg && <p className="text-xs font-archivo text-red-500 mb-4">{errorMsg}</p>}
+                {errorMsg && <p role="alert" className="text-xs font-archivo text-red-500 mb-4">{errorMsg}</p>}
               </motion.div>
             )}
 
@@ -580,6 +599,9 @@ export function ProjectIntakeForm() {
                   <strong className="text-title">{answers.type || "your project"}</strong>{" "}
                   from <strong className="text-title">{answers.contact}</strong> is ready.{" "}
                   {intakeContent.confirmation.notice}
+                </p>
+                <p role="status" className="text-xs font-archivo text-foreground-50 max-w-md">
+                  {submissionNotice}
                 </p>
 
                 <div className="flex flex-wrap items-center justify-center gap-3 pt-4">
