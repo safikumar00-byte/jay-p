@@ -34,6 +34,28 @@ interface CloudflareResponse {
   errors?: Array<{ message?: string }>;
 }
 
+interface ProviderDiagnostics {
+  providerStatus: number | null;
+  providerStatusText: string | null;
+  providerSuccess: boolean | null;
+  providerErrors: string[];
+  answerExtracted: boolean;
+  timedOut: boolean;
+  jsonParseFailed: boolean;
+  failureKind:
+  | "authentication"
+  | "permission"
+  | "invalid_model_or_input"
+  | "quota"
+  | "timeout"
+  | "network"
+  | "invalid_provider_json"
+  | "empty_response"
+  | "provider"
+  | null;
+  model: string;
+}
+
 const rateLimitBuckets = new Map<
   string,
   { count: number; resetAt: number }
@@ -139,12 +161,74 @@ function createResponse(
   return NextResponse.json(body, { status, headers });
 }
 
-function getCloudflareErrorKind(status: number, body: CloudflareResponse) {
-  if (status === 401 || status === 403) return "authentication";
-  if (status === 429 || body.errors?.some((error) => /quota|limit/i.test(error.message ?? ""))) {
+function sanitizeProviderMessage(
+  message: string,
+  accountId: string,
+  apiToken: string
+): string {
+  let sanitized = message
+    .replace(/Bearer\s+[^\s,;]+/gi, "Bearer [REDACTED]")
+    .replace(/(authorization\s*[:=]\s*)[^\s,;]+/gi, "$1[REDACTED]");
+
+  if (accountId) {
+    sanitized = sanitized.replaceAll(accountId, "[REDACTED_ACCOUNT_ID]");
+  }
+  if (apiToken) {
+    sanitized = sanitized.replaceAll(apiToken, "[REDACTED_TOKEN]");
+  }
+
+  return sanitized.slice(0, 500);
+}
+
+function classifyProviderFailure(
+  status: number | null,
+  messages: string[],
+  jsonParseFailed: boolean,
+  answerExtracted: boolean
+): ProviderDiagnostics["failureKind"] {
+  const combinedMessages = messages.join(" ").toLowerCase();
+
+  if (status === 401 || /unauthorized|authentication|invalid token/i.test(combinedMessages)) {
+    return "authentication";
+  }
+  if (status === 403 || /forbidden|permission|not authorized/i.test(combinedMessages)) {
+    return "permission";
+  }
+  if (
+    status === 429 ||
+    /quota|rate.?limit|neurons|billing limit/i.test(combinedMessages)
+  ) {
     return "quota";
   }
+  if (
+    status === 400 ||
+    status === 404 ||
+    status === 422 ||
+    /invalid model|model.*not found|invalid input|invalid request/i.test(combinedMessages)
+  ) {
+    return "invalid_model_or_input";
+  }
+  if (jsonParseFailed) return "invalid_provider_json";
+  if (!answerExtracted) return "empty_response";
   return "provider";
+}
+
+function addDevelopmentDiagnostics(
+  body: Record<string, unknown>,
+  diagnostics: ProviderDiagnostics
+): Record<string, unknown> {
+  if (process.env.NODE_ENV !== "development") return body;
+
+  return { ...body, ...diagnostics, providerError: diagnostics.providerErrors.join("; ") || null };
+}
+
+function logDevelopmentDiagnostics(diagnostics: ProviderDiagnostics): void {
+  if (process.env.NODE_ENV !== "development") return;
+
+  console.warn("[api/ask] Cloudflare Workers AI diagnostic", {
+    ...diagnostics,
+    providerError: diagnostics.providerErrors.join("; ") || null,
+  });
 }
 
 export async function POST(request: NextRequest) {
@@ -250,6 +334,17 @@ export async function POST(request: NextRequest) {
 
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+  const diagnostics: ProviderDiagnostics = {
+    providerStatus: null,
+    providerStatusText: null,
+    providerSuccess: null,
+    providerErrors: [],
+    answerExtracted: false,
+    timedOut: false,
+    jsonParseFailed: false,
+    failureKind: null,
+    model,
+  };
 
   try {
     const providerResponse = await fetch(
@@ -266,27 +361,83 @@ export async function POST(request: NextRequest) {
             ...history,
             { role: "user", content: question },
           ],
-          max_tokens: 320,
+          max_tokens: 512,
           temperature: 0.2,
           top_p: 0.9,
+          chat_template_kwargs: {
+            enable_thinking: false,
+          },
         }),
+
         signal: controller.signal,
       }
     );
+    diagnostics.providerStatus = providerResponse.status;
+    diagnostics.providerStatusText = providerResponse.statusText.slice(0, 100);
 
-    const body = (await providerResponse.json()) as CloudflareResponse;
+    let body: CloudflareResponse;
+
+    try {
+      const rawBody = await providerResponse.text();
+
+      // if (process.env.NODE_ENV === "development") {
+      //   console.log(
+      //     "[Cloudflare RAW response]",
+      //     rawBody.slice(0, 4000)
+      //   );
+      // }
+
+      body = JSON.parse(rawBody) as CloudflareResponse;
+    } catch {
+      diagnostics.jsonParseFailed = true;
+      diagnostics.failureKind = "invalid_provider_json";
+      logDevelopmentDiagnostics(diagnostics);
+      return createResponse(
+        addDevelopmentDiagnostics(
+          {
+            response: fallbackResponse,
+            source: "fallback",
+            fallbackReason: "provider",
+          },
+          diagnostics
+        ),
+        200,
+        rateLimit
+      );
+    }
+
+    diagnostics.providerSuccess =
+      typeof body.success === "boolean" ? body.success : null;
+    diagnostics.providerErrors = (body.errors ?? [])
+      .map((error) =>
+        typeof error.message === "string"
+          ? sanitizeProviderMessage(error.message, accountId, apiToken)
+          : ""
+      )
+      .filter(Boolean);
+
     const answer =
       body.result?.response?.trim() ||
       body.result?.choices?.[0]?.message?.content?.trim();
+    diagnostics.answerExtracted = Boolean(answer);
 
     if (!providerResponse.ok || body.success === false || !answer) {
-      const kind = getCloudflareErrorKind(providerResponse.status, body);
+      diagnostics.failureKind = classifyProviderFailure(
+        providerResponse.status,
+        diagnostics.providerErrors,
+        diagnostics.jsonParseFailed,
+        diagnostics.answerExtracted
+      );
+      logDevelopmentDiagnostics(diagnostics);
       return createResponse(
-        {
-          response: fallbackResponse,
-          source: "fallback",
-          fallbackReason: kind,
-        },
+        addDevelopmentDiagnostics(
+          {
+            response: fallbackResponse,
+            source: "fallback",
+            fallbackReason: "provider",
+          },
+          diagnostics
+        ),
         200,
         rateLimit
       );
@@ -298,16 +449,29 @@ export async function POST(request: NextRequest) {
       rateLimit
     );
   } catch (error) {
-    const fallbackReason =
-      error instanceof Error && error.name === "AbortError"
-        ? "timeout"
-        : "provider";
+    diagnostics.timedOut =
+      error instanceof Error && error.name === "AbortError";
+    diagnostics.failureKind = diagnostics.timedOut ? "timeout" : "network";
+    diagnostics.providerErrors =
+      error instanceof Error
+        ? [
+          sanitizeProviderMessage(
+            error.message,
+            accountId,
+            apiToken
+          ),
+        ]
+        : ["Unknown network error"];
+    logDevelopmentDiagnostics(diagnostics);
     return createResponse(
-      {
-        response: fallbackResponse,
-        source: "fallback",
-        fallbackReason,
-      },
+      addDevelopmentDiagnostics(
+        {
+          response: fallbackResponse,
+          source: "fallback",
+          fallbackReason: diagnostics.timedOut ? "timeout" : "provider",
+        },
+        diagnostics
+      ),
       200,
       rateLimit
     );
