@@ -2,7 +2,11 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { DogStateProvider } from "@/context/DogStateContext";
 import { ActiveVisitorsProvider } from "@/context/ActiveVisitorsContext";
-import { GlobalInteractions } from "@/components/shared";
+import {
+  AskChatProvider,
+  FloatingAskChat,
+  GlobalInteractions,
+} from "@/components/shared";
 import { getSeoMetadata } from "@/lib/content";
 import { Analytics } from "@vercel/analytics/next";
 
@@ -35,8 +39,11 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <ActiveVisitorsProvider>
           <DogStateProvider>
-            {children}
-            <GlobalInteractions />
+            <AskChatProvider>
+              {children}
+              <GlobalInteractions />
+              <FloatingAskChat />
+            </AskChatProvider>
           </DogStateProvider>
         </ActiveVisitorsProvider>
         <Analytics />

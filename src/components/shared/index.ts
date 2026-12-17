@@ -9,6 +9,8 @@ export { ProjectCard } from "./ProjectCard";
 export { SocialLinks } from "./SocialLinks";
 export { GoatFusionAvatar } from "./GoatFusionAvatar";
 export { AskMe } from "./AskMe";
+export { AskChatProvider } from "@/context/AskChatContext";
+export { FloatingAskChat } from "./FloatingAskChat";
 export { Footer } from "./Footer";
 export { PixelShader } from "./PixelShader";
 export { DogCursor } from "./DogCursor";

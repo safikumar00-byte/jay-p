@@ -654,6 +654,76 @@
         "response": "Use the [project enquiry form](/start-project) to prepare a brief for UI/UX and product design, brand identity and guidelines, web/mobile development, campaign/social design, or presentation systems. The current form prepares a brief locally and hands it off by email; automated submission is disabled. You can also email vsunilkumarvzg@gmail.com directly."
       },
       {
+        "id": "assistant-model",
+        "aliases": [
+          "which ai model",
+          "what ai model",
+          "which model are you using",
+          "what is the ai model",
+          "glm",
+          "glm 4.7"
+        ],
+        "response": "The portfolio assistant uses the Cloudflare Workers AI model @cf/zai-org/glm-4.7-flash by default. The model may be overridden through the CLOUDFLARE_AI_MODEL server environment variable, but no credentials or account details are exposed by this portfolio."
+      },
+      {
+        "id": "assistant-provider",
+        "aliases": [
+          "which ai provider",
+          "cloudflare ai",
+          "who powers this assistant",
+          "what provider",
+          "frontend connected backend"
+        ],
+        "response": "The frontend sends questions to the portfolio's Next.js POST /api/ask route. That server route retrieves verified portfolio context and calls the Cloudflare Workers AI REST API. The provider response is then displayed in the Ask Me interface."
+      },
+      {
+        "id": "assistant-rag",
+        "aliases": [
+          "are you using rag",
+          "is this rag",
+          "embeddings",
+          "vector search",
+          "portfolio retrieval",
+          "how does retrieval work"
+        ],
+        "response": "This assistant uses a RAG-like lexical retrieval step, not embeddings or vector search. src/lib/portfolioKnowledge.ts builds documents from verified portfolio content, scores matching words and phrases, and returns up to five documents to /api/ask as context for the AI response."
+      },
+      {
+        "id": "assistant-history",
+        "aliases": [
+          "conversation history",
+          "memory",
+          "do you remember",
+          "chat history",
+          "history work",
+          "permanent knowledge"
+        ],
+        "response": "Conversation history is kept in client memory for the current page session and only the latest six exchanges are sent with a new question. The model does not receive permanent portfolio knowledge or training from these conversations, and the conversation resets when its provider state remounts or the page reloads."
+      },
+      {
+        "id": "assistant-fine-tuning",
+        "aliases": [
+          "fine tuned",
+          "fine-tuned",
+          "custom trained",
+          "training",
+          "permanent model knowledge"
+        ],
+        "response": "There is no evidence of fine-tuning or permanent model customization in this portfolio implementation. Answers are generated from the request prompt and the verified portfolio context returned by the existing lexical retrieval system."
+      },
+      {
+        "id": "assistant-fallback",
+        "aliases": [
+          "provider fails",
+          "failure",
+          "fallback",
+          "what happens when ai is unavailable",
+          "if cloudflare fails",
+          "offline"
+        ],
+        "response": "If Cloudflare configuration, provider response, timeout, or frontend request handling fails, the assistant uses verified local FAQ answers instead of inventing a result. Provider requests have a 12-second timeout, and local fallback answers may include a notice that the AI service is temporarily unavailable."
+      },
+      {
         "id": "easter-eggs",
         "aliases": [
           "easter eggs",
