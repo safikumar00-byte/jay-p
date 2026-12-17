@@ -15,6 +15,7 @@ import {
 } from "react-icons/fi";
 import { getFooterContent, getSiteConfig } from "@/lib/content";
 import { buildPortfolioFaqReply } from "@/lib/faqReplies";
+import { useAskChat } from "@/context/AskChatContext";
 import { Button } from "./Button";
 
 const askMeContent = getFooterContent().askMe;
@@ -26,7 +27,7 @@ interface ResponseSegment {
   href?: string;
 }
 
-function parseResponseSegments(response: string): ResponseSegment[] {
+export function parseResponseSegments(response: string): ResponseSegment[] {
   const segments: ResponseSegment[] = [];
   const linkPattern = /\[([^\]]+)\]\(([^)\s]+)\)/g;
   let lastIndex = 0;
@@ -51,7 +52,7 @@ function parseResponseSegments(response: string): ResponseSegment[] {
   return segments;
 }
 
-function TypewriterResponse({ response }: { response: string }) {
+export function TypewriterResponse({ response }: { response: string }) {
   const segments = parseResponseSegments(response);
   const totalLength = segments.reduce(
     (length, segment) => length + segment.text.length,
@@ -210,11 +211,6 @@ interface SpeechRecognitionLike {
   stop: () => void;
 }
 
-interface ConversationItem {
-  role: "user" | "assistant";
-  content: string;
-}
-
 /**
  * AskMe UI Component.
  * Reproduces the original prompt layout, image attachment validator (<= 5 MB),
@@ -222,32 +218,32 @@ interface ConversationItem {
  * with server-side Cloudflare Workers AI and static FAQ fallback.
  */
 export function AskMe() {
+  const {
+    statusNotice,
+    isAsking,
+    errorMsg: chatErrorMsg,
+    submitQuestion,
+    resetConversation,
+    setStatusNotice,
+  } = useAskChat();
   const [query, setQuery] = useState("");
   const [attachedImage, setAttachedImage] = useState<AttachedImage | null>(
     null
   );
   const [isListening, setIsListening] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const [statusNotice, setStatusNotice] = useState<string | null>(null);
   const [isEmailMode, setIsEmailMode] = useState(false);
-  const [isAsking, setIsAsking] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
   const recognitionRef = useRef<SpeechRecognitionLike | null>(null);
   const prefixBeforeVoiceRef = useRef("");
-  const activeRequestRef = useRef<AbortController | null>(null);
-  const conversationRef = useRef<ConversationItem[]>([]);
 
   const handleReset = () => {
     setQuery("");
     setAttachedImage(null);
     setErrorMsg(null);
-    setStatusNotice(null);
     setIsEmailMode(false);
-    setIsAsking(false);
-    activeRequestRef.current?.abort();
-    activeRequestRef.current = null;
-    conversationRef.current = [];
+    resetConversation();
   };
 
   const handleSubmitQuery = async (submittedText: string) => {
@@ -274,56 +270,8 @@ export function AskMe() {
       return;
     }
 
-    activeRequestRef.current?.abort();
-    const controller = new AbortController();
-    activeRequestRef.current = controller;
-    setIsAsking(true);
-    setStatusNotice("Thinking...");
     setQuery("");
-
-    try {
-      const response = await fetch("/api/ask", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          question: clean,
-          history: conversationRef.current,
-        }),
-        signal: controller.signal,
-      });
-      const data = (await response.json()) as {
-        response?: unknown;
-        error?: unknown;
-      };
-
-      if (!response.ok || typeof data.response !== "string") {
-        throw new Error(
-          typeof data.error === "string"
-            ? data.error
-            : "The AI assistant is temporarily unavailable."
-        );
-      }
-
-      setStatusNotice(data.response);
-      const nextConversation: ConversationItem[] = [
-        ...conversationRef.current,
-        { role: "user", content: clean },
-        { role: "assistant", content: data.response },
-      ];
-      conversationRef.current = nextConversation.slice(-6);
-    } catch (error) {
-      if (error instanceof DOMException && error.name === "AbortError") return;
-
-      setStatusNotice(buildPortfolioFaqReply(clean));
-      setErrorMsg(
-        "AI service is temporarily unavailable. Showing the verified portfolio answer."
-      );
-    } finally {
-      if (activeRequestRef.current === controller) {
-        activeRequestRef.current = null;
-        setIsAsking(false);
-      }
-    }
+    await submitQuestion(clean);
   };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -429,6 +377,7 @@ export function AskMe() {
   };
 
   const hasContent = query.trim().length > 0 || attachedImage !== null;
+  const displayError = errorMsg || chatErrorMsg;
 
   return (
     <div className="w-full flex flex-col items-center justify-center py-10 sm:py-14 px-4 sm:px-6 relative font-archivo overflow-hidden">
@@ -486,7 +435,7 @@ export function AskMe() {
           handleSubmitQuery(query);
         }}
         className={`w-full max-w-2xl bg-tinted border rounded-xl p-2 sm:px-4 sm:py-2.5 flex items-center justify-between gap-2 transition-all relative z-10 ${
-          errorMsg
+          displayError
             ? "border-red-400/80 ring-1 ring-red-400/20"
             : "border-slate-200/80 focus-within:ring-1 focus-within:ring-title-by"
         }`}
@@ -604,7 +553,7 @@ export function AskMe() {
       </form>
 
       <AnimatePresence>
-        {errorMsg && (
+        {displayError && (
           <motion.div
             initial={{ opacity: 0, y: -4, height: 0 }}
             animate={{ opacity: 1, y: 0, height: "auto" }}
@@ -613,7 +562,7 @@ export function AskMe() {
             className="overflow-hidden w-full max-w-2xl flex items-center justify-center gap-1.5 mt-2 text-xs text-red-500 font-archivo font-medium"
           >
             <FiAlertCircle className="w-3.5 h-3.5 shrink-0 text-red-500" />
-            <span>{errorMsg}</span>
+            <span>{displayError}</span>
           </motion.div>
         )}
       </AnimatePresence>
@@ -646,6 +595,7 @@ export function AskMe() {
                 <button
                   key={chip}
                   type="button"
+                  disabled={isAsking}
                   onClick={() => {
                     setQuery(chip);
                     handleSubmitQuery(chip);
