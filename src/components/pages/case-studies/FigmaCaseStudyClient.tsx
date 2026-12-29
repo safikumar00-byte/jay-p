@@ -2,7 +2,7 @@
 
 import React, { useRef, useState } from "react";
 import Link from "next/link";
-import { FiArrowLeft, FiArrowRight, FiArrowUpRight, FiExternalLink } from "react-icons/fi";
+import { FiArrowLeft, FiArrowRight, FiArrowUpRight, FiExternalLink, FiLock } from "react-icons/fi";
 import { SiFigma } from "react-icons/si";
 import type { FigmaWorkContent } from "@/lib/content";
 import {
@@ -11,6 +11,7 @@ import {
   Breadcrumb,
   Footer,
   MediaLightboxModal,
+  PreviewLockModal,
   SectionTitle,
   type LightboxMediaItem,
 } from "@/components/shared";
@@ -39,7 +40,13 @@ export function FigmaCaseStudyClient({
 }: FigmaCaseStudyClientProps) {
   const [selectedCategoryId, setSelectedCategoryId] = useState<string>("all");
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
+  const [isPreviewLockOpen, setIsPreviewLockOpen] = useState(false);
   const lastTriggerRef = useRef<HTMLElement | null>(null);
+  const isLockedProduct = [
+    "credbuddha",
+    "turbopaisa",
+    "school-management-system",
+  ].includes(work.slug);
 
   const handleOpenImage = (
     items: LightboxMediaItem[],
@@ -103,7 +110,16 @@ export function FigmaCaseStudyClient({
               title={work.title}
               subtitle={work.subtitle}
               rightContent={
-                topRightHref && topRightLabel ? (
+                isLockedProduct ? (
+                  <button
+                    type="button"
+                    onClick={() => setIsPreviewLockOpen(true)}
+                    className="group inline-flex cursor-pointer items-center gap-1 font-mona text-xs font-medium text-primary transition-all hover:underline"
+                  >
+                    <FiLock className="h-3.5 w-3.5" />
+                    Preview
+                  </button>
+                ) : topRightHref && topRightLabel ? (
                   <a
                     href={topRightHref}
                     target="_blank"
@@ -148,7 +164,7 @@ export function FigmaCaseStudyClient({
                 {work.overview}
               </p>
 
-              {(liveAppUrl || prototypeUrl) && (
+              {!isLockedProduct && (liveAppUrl || prototypeUrl) && (
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   {liveAppUrl && (
                     <a
@@ -247,7 +263,29 @@ export function FigmaCaseStudyClient({
               )}
             </div>
 
-            {figmaEmbedUrl && (
+            {isLockedProduct ? (
+              <div className="flex flex-col items-center gap-3 border-b border-border bg-tinted/30 px-4 py-10 text-center">
+                <div className="flex h-11 w-11 items-center justify-center rounded-full border border-border bg-background text-primary">
+                  <FiLock className="h-5 w-5" />
+                </div>
+                <div>
+                  <h2 className="font-mona text-base font-semibold text-title">
+                    Product preview is locked
+                  </h2>
+                  <p className="mt-1 font-archivo text-xs text-body">
+                    Contact me to request access to this product.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setIsPreviewLockOpen(true)}
+                  className="inline-flex cursor-pointer items-center gap-2 rounded-sm bg-gradient-to-b from-primary to-primary-end px-5 py-2.5 font-mona text-xs font-medium text-white shadow-xs transition-all hover:brightness-105"
+                >
+                  <FiLock className="h-3.5 w-3.5" />
+                  Preview
+                </button>
+              </div>
+            ) : figmaEmbedUrl ? (
               <div
                 id="explore-design-embed"
                 className="px-4 py-6 border-b border-border bg-tinted/15 flex flex-col gap-3"
@@ -272,9 +310,9 @@ export function FigmaCaseStudyClient({
                   />
                 </div>
               </div>
-            )}
+            ) : null}
 
-            {work.interactiveScreens.length > 0 && (
+            {!isLockedProduct && work.interactiveScreens.length > 0 && (
               <InteractiveScreensShowcase
                 projectTitle={work.title}
                 deviceType={work.deviceType}
@@ -284,7 +322,7 @@ export function FigmaCaseStudyClient({
               />
             )}
 
-            {work.userFlows.length > 0 && (
+            {!isLockedProduct && work.userFlows.length > 0 && (
               <UserFlowDiagram
                 steps={work.userFlows}
                 activeCategoryId={selectedCategoryId}
@@ -292,19 +330,21 @@ export function FigmaCaseStudyClient({
               />
             )}
 
-            {work.stateFlows.length > 0 && (
+            {!isLockedProduct && work.stateFlows.length > 0 && (
               <StateFlowGallery
                 groups={work.stateFlows}
                 onOpenImage={handleOpenImage}
               />
             )}
 
-            <ApplicationScreenGallery
-              categories={work.screenCategories}
-              selectedCategoryId={selectedCategoryId}
-              onSelectCategory={setSelectedCategoryId}
-              onOpenImage={handleOpenImage}
-            />
+            {!isLockedProduct && (
+              <ApplicationScreenGallery
+                categories={work.screenCategories}
+                selectedCategoryId={selectedCategoryId}
+                onSelectCategory={setSelectedCategoryId}
+                onOpenImage={handleOpenImage}
+              />
+            )}
 
             <div className="border-t border-border pt-6 px-4 pb-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
               <Link
@@ -350,6 +390,12 @@ export function FigmaCaseStudyClient({
         onSelectIndex={(idx) =>
           setLightbox((prev) => (prev ? { ...prev, index: idx } : null))
         }
+      />
+      <PreviewLockModal
+        isOpen={isPreviewLockOpen}
+        projectTitle={work.title}
+        projectSlug={work.slug}
+        onClose={() => setIsPreviewLockOpen(false)}
       />
     </div>
   );

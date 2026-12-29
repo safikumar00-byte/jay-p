@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -13,11 +13,16 @@ import {
   FiMonitor,
 } from "react-icons/fi";
 import { SiFigma, SiReact, SiTailwindcss } from "react-icons/si";
-import { SectionTitle } from "@/components/shared";
+import { PreviewLockModal, SectionTitle } from "@/components/shared";
 import { PhoneMockupFrame } from "@/components/shared/PhoneMockupFrame";
 import { getFigmaWorksContent } from "@/lib/content";
 
 const figmaContent = getFigmaWorksContent();
+const LOCKED_PRODUCT_SLUGS = new Set([
+  "credbuddha",
+  "turbopaisa",
+  "school-management-system",
+]);
 
 const TOOL_ICON_MAP: Record<string, React.ReactNode> = {
   Figma: <SiFigma className="w-3.5 h-3.5 text-[#F24E1E]" />,
@@ -31,6 +36,11 @@ const TOOL_ICON_MAP: Record<string, React.ReactNode> = {
 };
 
 export function CuratedFigmaWorks() {
+  const [lockedProject, setLockedProject] = useState<{
+    title: string;
+    slug: string;
+  } | null>(null);
+
   return (
     <section id="curated-works">
       <SectionTitle
@@ -69,6 +79,11 @@ export function CuratedFigmaWorks() {
               <Link
                 href={`/projects/${work.slug}`}
                 data-eye-cursor="true"
+                onClick={(event) => {
+                  if (!LOCKED_PRODUCT_SLUGS.has(work.slug)) return;
+                  event.preventDefault();
+                  setLockedProject({ title: work.title, slug: work.slug });
+                }}
                 className="group border border-border rounded-xs bg-background overflow-hidden flex flex-col shadow-2xs hover:border-primary/40 transition-colors"
               >
                 {work.deviceType === "phone" ? (
@@ -154,7 +169,9 @@ export function CuratedFigmaWorks() {
                   </div>
 
                   <span className="inline-flex items-center gap-1 font-mona text-xs font-medium text-primary group-hover:translate-x-0.5 transition-transform">
-                    {figmaContent.exploreLabel}
+                    {LOCKED_PRODUCT_SLUGS.has(work.slug)
+                      ? "Preview"
+                      : figmaContent.exploreLabel}
                     <FiArrowRight className="w-3.5 h-3.5" />
                   </span>
                 </div>
@@ -162,6 +179,13 @@ export function CuratedFigmaWorks() {
             </div>
           </div>
         ))}
+
+        <PreviewLockModal
+          isOpen={Boolean(lockedProject)}
+          projectTitle={lockedProject?.title || ""}
+          projectSlug={lockedProject?.slug || ""}
+          onClose={() => setLockedProject(null)}
+        />
 
         {figmaContent.externalApps?.map((app) => (
           <div

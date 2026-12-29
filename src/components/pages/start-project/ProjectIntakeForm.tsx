@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
@@ -12,8 +12,9 @@ import {
   FiPlus,
   FiSend,
 } from "react-icons/fi";
-import { Button } from "@/components/shared";
+import { Button, Web3FormsCaptcha } from "@/components/shared";
 import { getSiteConfig, getStartProjectContent } from "@/lib/content";
+import { submitWeb3Forms } from "@/lib/web3forms";
 
 interface IntakeAnswers {
   type?: string;
@@ -22,9 +23,6 @@ interface IntakeAnswers {
   timeline?: string;
   company_role?: string;
   details?: string;
-  user_device?: string;
-  user_location?: string;
-  user_platform?: string;
 }
 
 const intakeContent = getStartProjectContent();
@@ -52,41 +50,10 @@ export function ProjectIntakeForm() {
   const [errorMsg, setErrorMsg] = useState("");
   const [isSending, setIsSending] = useState(false);
   const [showCountryPicker, setShowCountryPicker] = useState(false);
-  const [submissionNotice, setSubmissionNotice] = useState("");
+  const [captchaToken, setCaptchaToken] = useState("");
+  const [captchaResetKey, setCaptchaResetKey] = useState(0);
+  const [honeypot, setHoneypot] = useState("");
   const submissionLockRef = useRef(false);
-
-  useEffect(() => {
-    const id = setTimeout(() => {
-      let device = "Desktop Web Browser";
-      if (/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) {
-        device = "Mobile Browser / Device";
-      } else if (/Macintosh/i.test(navigator.userAgent)) {
-        device = "Mac Desktop";
-      } else if (/Windows/i.test(navigator.userAgent)) {
-        device = "Windows Desktop";
-      }
-
-      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-      if (tz.includes("Kolkata") || tz.includes("Calcutta")) {
-        setSelectedCountry("IN");
-        setCountryCode("+91");
-      } else if (tz.includes("America")) {
-        setSelectedCountry("US");
-        setCountryCode("+1");
-      } else if (tz.includes("London")) {
-        setSelectedCountry("GB");
-        setCountryCode("+44");
-      }
-
-      setAnswers((prev) => ({
-        ...prev,
-        user_device: device,
-        user_platform: navigator.platform || "Web",
-        user_location: tz || "Timezone not disclosed",
-      }));
-    }, 0);
-    return () => clearTimeout(id);
-  }, []);
 
   const filteredCountries = COUNTRY_CODES.filter(
     (c) =>
@@ -117,7 +84,10 @@ export function ProjectIntakeForm() {
       setErrorMsg(intakeContent.validationMessages.emailRequired);
       return;
     }
-    if (!EMAIL_REGEX.test(contactEmail.trim())) {
+    if (
+      !EMAIL_REGEX.test(contactEmail.trim()) ||
+      contactEmail.trim().length > 254
+    ) {
       setErrorMsg(intakeContent.validationMessages.emailInvalid);
       return;
     }
@@ -141,34 +111,62 @@ export function ProjectIntakeForm() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (isSending || submissionLockRef.current || step !== 3) return;
-    submissionLockRef.current = true;
     setErrorMsg("");
-    setIsSending(true);
-    await Promise.resolve();
 
     const payloadAnswers: IntakeAnswers = {
       ...answers,
       details: detailsText.trim() || "No extra brief provided",
     };
 
-    let savedLocally = true;
-    try {
-      sessionStorage.setItem(
-        "portfolio_last_enquiry",
-        JSON.stringify(payloadAnswers)
-      );
-    } catch {
-      savedLocally = false;
+    if (honeypot.trim()) {
+      setErrorMsg("Unable to submit this request.");
+      return;
+    }
+    if (!captchaToken) {
+      setErrorMsg("Please complete the spam-protection check.");
+      return;
     }
 
-    setAnswers(payloadAnswers);
-    setSubmissionNotice(
-      savedLocally
-        ? "Your brief was prepared locally. It has not been sent to a server."
-        : "Your brief is ready, but this browser could not save a local copy."
-    );
-    setIsSending(false);
-    setStep(4);
+    submissionLockRef.current = true;
+    setIsSending(true);
+    try {
+      await submitWeb3Forms({
+        email: answers.contact || contactEmail.trim(),
+        subject: `New project brief: ${answers.type || "Custom project"}`,
+        message: [
+          `Project type: ${answers.type || "Custom project"}`,
+          `Contact email: ${answers.contact || contactEmail.trim()}`,
+          `Phone / WhatsApp: ${answers.phone || "Not provided"}`,
+          `Expected timeline: ${answers.timeline || "Not specified"}`,
+          `Role / context: ${answers.company_role || "Not specified"}`,
+          "",
+          "Project brief:",
+          payloadAnswers.details || "No extra brief provided",
+        ].join("\n"),
+        captchaToken,
+        fields: {
+          request_type: "Project brief",
+          project_type: answers.type || "Custom project",
+          phone: answers.phone || "Not provided",
+          timeline: answers.timeline || "Not specified",
+          company_role: answers.company_role || "Not specified",
+          project_brief: payloadAnswers.details || "No extra brief provided",
+        },
+      });
+      setAnswers(payloadAnswers);
+      setStep(4);
+    } catch (error) {
+      setErrorMsg(
+        error instanceof Error
+          ? error.message
+          : "The brief could not be sent. Please try again."
+      );
+    } finally {
+      submissionLockRef.current = false;
+      setIsSending(false);
+      setCaptchaToken("");
+      setCaptchaResetKey((current) => current + 1);
+    }
   };
 
   const buildMailtoHref = () => {
@@ -243,6 +241,21 @@ export function ProjectIntakeForm() {
 
       <div className="bg-background rounded-2xl border border-border/80 shadow-[0_4px_24px_rgba(0,0,0,0.04)] p-6 sm:p-10 relative">
         <form onSubmit={handleSubmit}>
+          <div
+            aria-hidden="true"
+            className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden"
+          >
+            <label htmlFor="project-website">Leave this field empty</label>
+            <input
+              id="project-website"
+              name="website"
+              type="text"
+              tabIndex={-1}
+              autoComplete="off"
+              value={honeypot}
+              onChange={(event) => setHoneypot(event.target.value)}
+            />
+          </div>
           <AnimatePresence mode="wait">
             {step === 0 && (
               <motion.div
@@ -324,6 +337,7 @@ export function ProjectIntakeForm() {
                     <input
                       id="custom-project-type"
                       type="text"
+                      maxLength={100}
                       placeholder={intakeContent.step1.customInputPlaceholder}
                       value={customType}
                       onChange={(e) => setCustomType(e.target.value)}
@@ -450,6 +464,7 @@ export function ProjectIntakeForm() {
                       <input
                         id="project-phone"
                         type="tel"
+                        maxLength={50}
                         placeholder={intakeContent.step2.phonePlaceholder}
                         value={phoneNumber}
                         onChange={(e) => setPhoneNumber(e.target.value)}
@@ -568,11 +583,19 @@ export function ProjectIntakeForm() {
                   <textarea
                     id="project-brief"
                     rows={5}
+                    maxLength={3_000}
                     placeholder={intakeContent.step4.textareaPlaceholder}
                     value={detailsText}
                     onChange={(e) => setDetailsText(e.target.value)}
                     autoFocus
                     className="w-full px-4 py-3 text-sm font-archivo bg-background border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--primary)] text-title transition-all resize-y"
+                  />
+                </div>
+
+                <div className="mb-5">
+                  <Web3FormsCaptcha
+                    key={captchaResetKey}
+                    onTokenChange={setCaptchaToken}
                   />
                 </div>
 
@@ -597,11 +620,11 @@ export function ProjectIntakeForm() {
                 <p className="text-xs sm:text-sm text-foreground-60 font-archivo max-w-md leading-relaxed">
                   Your brief for{" "}
                   <strong className="text-title">{answers.type || "your project"}</strong>{" "}
-                  from <strong className="text-title">{answers.contact}</strong> is ready.{" "}
-                  {intakeContent.confirmation.notice}
+                  from <strong className="text-title">{answers.contact}</strong> was sent.
+                  {" "}{intakeContent.confirmation.notice}
                 </p>
                 <p role="status" className="text-xs font-archivo text-foreground-50 max-w-md">
-                  {submissionNotice}
+                  Your request has been submitted successfully.
                 </p>
 
                 <div className="flex flex-wrap items-center justify-center gap-3 pt-4">

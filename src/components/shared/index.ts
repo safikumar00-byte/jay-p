@@ -18,4 +18,6 @@ export { DogCursorWrapper } from "./DogCursorWrapper";
 export { GutterCursorFollower } from "./GutterCursorFollower";
 export { GlobalInteractions } from "./GlobalInteractions";
 export { MediaLightboxModal, type LightboxMediaItem } from "./MediaLightboxModal";
+export { PreviewLockModal } from "./PreviewLockModal";
+export { Web3FormsCaptcha } from "./Web3FormsCaptcha";
 export { EyeCursor } from "./EyeCursor";

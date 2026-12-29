@@ -72,14 +72,14 @@
     "heading": "Tell me about the project",
     "subheading": "Share your goals, references, budget range, or key features in mind.",
     "textareaPlaceholder": "What are we designing or building together? Include links, inspiration, or target dates if helpful...",
-    "submitLabel": "Prepare Project Brief",
-    "submittingLabel": "Preparing..."
+    "submitLabel": "Send Project Brief",
+    "submittingLabel": "Sending..."
   },
   "confirmation": {
-    "heading": "Project Brief Prepared!",
-    "notice": "Oops — the bridge is under construction! But don't worry, you can still send your brief straight through the mail by clicking the link below.",
-    "emailButtonLabel": "Send my brief via email",
-    "callButtonLabel": "Open Email Client",
+    "heading": "Project Brief Sent!",
+    "notice": "Sunil receives your brief by email and will review it.",
+    "emailButtonLabel": "Follow up by email",
+    "callButtonLabel": "Book a call",
     "homeButtonLabel": "Back to Portfolio"
   },
   "validationMessages": {
@@ -88,6 +88,6 @@
     "emailInvalid": "Please enter a valid email address (e.g. name@company.com)"
   },
   "backLabel": "Back",
-  "privacyNote": "Your details remain private on your device until you choose to send them by email.",
+  "privacyNote": "Your details are processed and stored by Web3Forms, then emailed to Sunil when you submit.",
   "returnHomeLabel": "Return to Home"
 }
