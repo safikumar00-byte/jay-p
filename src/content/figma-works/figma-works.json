@@ -24,7 +24,7 @@
         "prototypeLabel": "View Interactive Prototype",
         "figmaEmbed": "https://embed.figma.com/design/L03mwtiwKeLRPx8Ti7SF02/Credbuddha-v-2--Copy-?node-id=19-1855&embed-host=share"
       },
-      "thumbnail": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
+      "thumbnail": "/mine/figma-thumbnails/credbuddha.webp",
       "previewScreens": [
         "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
         "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
@@ -573,7 +573,7 @@
         "prototypeLabel": "View Interactive Prototype",
         "figmaEmbed": "https://embed.figma.com/design/HvtFw171Xxz7oVaqDQHIGC/TurboPaisa-Mobile-App--Copy-?node-id=6184-22012&embed-host=share"
       },
-      "thumbnail": "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+      "thumbnail": "/mine/figma-thumbnails/turbopaisa.webp",
       "previewScreens": [
         "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
         "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
@@ -1195,7 +1195,7 @@
         "prototypeLabel": "Explore Prototype",
         "figmaEmbed": "https://embed.figma.com/design/QHz9fHEgbZqwUJKJR6N8ab/CVM-HRM?node-id=0-1&embed-host=share"
       },
-      "thumbnail": "/mine/figma/cvm-hrms/cvm-thumbnail.jpg",
+      "thumbnail": "/mine/figma-thumbnails/cvm-hrms.webp",
       "previewScreens": [
         "/mine/figma/cvm-hrms/cvm-thumbnail.jpg",
         "/mine/figma/cvm-hrms/screens/dashboard/cvm-hrms-dashboard-overview-default-01.jpg",
@@ -1961,7 +1961,7 @@
         "prototype": null,
         "figmaEmbed": null
       },
-      "thumbnail": "/mine/school-management-system/screen_01_dashboard.png",
+      "thumbnail": "/mine/figma-thumbnails/school-management.webp",
       "previewScreens": [
         "/mine/school-management-system/00_login_screen_role_selector.png",
         "/mine/school-management-system/screen_01_dashboard.png",
@@ -2619,7 +2619,7 @@
       "description": "Live mobile application accessible on Expo.",
       "liveUrl": "https://forex-sigma-signals.expo.app/",
       "actionLabel": "Open Mobile App",
-      "thumbnail": null,
+      "thumbnail": "/mine/figma-thumbnails/trade-signals-application.webp",
       "thumbnails": [
         "/mine/figma/forexSignals/home-screen.png",
         "/mine/figma/forexSignals/settings.png",

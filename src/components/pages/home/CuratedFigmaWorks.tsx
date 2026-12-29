@@ -86,50 +86,22 @@ export function CuratedFigmaWorks() {
                 }}
                 className="group border border-border rounded-xs bg-background overflow-hidden flex flex-col shadow-2xs hover:border-primary/40 transition-colors"
               >
-                {work.deviceType === "phone" ? (
-                  <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border px-4 sm:px-6 pt-4 pb-2 flex items-end justify-center gap-2.5 sm:gap-4">
-                    <Image
-                      src="/project-hover.webp"
-                      alt=""
-                      fill
-                      sizes="(max-width: 768px) 95vw, 540px"
-                      className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
-                    />
-                    {work.previewScreens.slice(0, 4).map((screenSrc, idx) => (
-                      <div
-                        key={screenSrc}
-                        className={`relative z-10 w-[22%] max-w-[110px] aspect-[375/812] rounded-t-xl border-2 border-b-0 border-slate-800/90 bg-white shadow-md overflow-hidden transition-transform duration-300 ease-out group-hover:-translate-y-1 ${
-                          idx % 2 === 1 ? "translate-y-2" : "translate-y-0"
-                        }`}
-                      >
-                        <Image
-                          src={screenSrc}
-                          alt={`${work.title} preview screen ${idx + 1}`}
-                          fill
-                          sizes="120px"
-                          className="object-cover object-top"
-                        />
-                      </div>
-                    ))}
-                  </div>
-                ) : (
-                  <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border">
-                    <Image
-                      src="/project-hover.webp"
-                      alt=""
-                      fill
-                      sizes="(max-width: 768px) 95vw, 540px"
-                      className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
-                    />
-                    <Image
-                      src={work.thumbnail}
-                      alt={`${work.title} desktop UI preview`}
-                      fill
-                      sizes="(max-width: 768px) 95vw, 540px"
-                      className="relative z-10 object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.02]"
-                    />
-                  </div>
-                )}
+                <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border">
+                  <Image
+                    src="/project-hover.webp"
+                    alt=""
+                    fill
+                    sizes="(max-width: 768px) 95vw, 540px"
+                    className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
+                  />
+                  <Image
+                    src={work.thumbnail}
+                    alt={`${work.title} ${work.deviceType === "phone" ? "mobile" : "desktop"} UI mockup`}
+                    fill
+                    sizes="(max-width: 768px) 95vw, 540px"
+                    className="relative z-10 object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                  />
+                </div>
 
                 <div className="p-4 sm:p-5 flex flex-col gap-2">
                   <h3 className="font-mona text-lg sm:text-xl font-medium text-title flex items-baseline gap-2 flex-wrap">
@@ -215,7 +187,24 @@ export function CuratedFigmaWorks() {
                   aria-label={`Open ${app.title} in new tab`}
                   className="block no-underline"
                 >
-                  {app.thumbnails?.length ? (
+                  {app.thumbnail ? (
+                    <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border">
+                      <Image
+                        src="/project-hover.webp"
+                        alt=""
+                        fill
+                        sizes="(max-width: 768px) 95vw, 540px"
+                        className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
+                      />
+                      <Image
+                        src={app.thumbnail}
+                        alt={`${app.title} preview`}
+                        fill
+                        sizes="(max-width: 768px) 95vw, 540px"
+                        className="relative z-10 object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                      />
+                    </div>
+                  ) : app.thumbnails?.length ? (
                     <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border px-4 sm:px-6 pt-4 pb-2 flex items-end justify-center gap-2.5 sm:gap-4">
                       <Image
                         src="/project-hover.webp"
@@ -240,23 +229,6 @@ export function CuratedFigmaWorks() {
                           />
                         </div>
                       ))}
-                    </div>
-                  ) : app.thumbnail ? (
-                    <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border">
-                      <Image
-                        src="/project-hover.webp"
-                        alt=""
-                        fill
-                        sizes="(max-width: 768px) 95vw, 540px"
-                        className="object-cover opacity-0 transition-opacity duration-500 ease-in-out pointer-events-none z-0 group-hover:opacity-100"
-                      />
-                      <Image
-                        src={app.thumbnail}
-                        alt={`${app.title} preview`}
-                        fill
-                        sizes="(max-width: 768px) 95vw, 540px"
-                        className="relative z-10 object-cover object-top"
-                      />
                     </div>
                   ) : (
                     <div className="relative w-full aspect-[16/9] overflow-hidden bg-tinted border-b border-border px-4 sm:px-6 pt-4 pb-2 flex items-end justify-center">
