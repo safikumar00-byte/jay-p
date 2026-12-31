@@ -24,6 +24,8 @@ interface FigmaCaseStudyClientProps {
   work: FigmaWorkContent;
   prevWork: FigmaWorkContent;
   nextWork: FigmaWorkContent;
+  isLockedByServer?: boolean;
+  isProjectUnlocked?: boolean;
 }
 
 interface LightboxState {
@@ -37,16 +39,21 @@ export function FigmaCaseStudyClient({
   work,
   prevWork,
   nextWork,
+  isLockedByServer = false,
+  isProjectUnlocked = true,
 }: FigmaCaseStudyClientProps) {
   const [selectedCategoryId, setSelectedCategoryId] = useState<string>("all");
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
-  const [isPreviewLockOpen, setIsPreviewLockOpen] = useState(false);
+  const [isPreviewLockOpen, setIsPreviewLockOpen] = useState(
+    isLockedByServer && !isProjectUnlocked
+  );
   const lastTriggerRef = useRef<HTMLElement | null>(null);
-  const isLockedProduct = [
-    "credbuddha",
-    "turbopaisa",
-    "school-management-system",
-  ].includes(work.slug);
+  const isLockedProduct =
+    isLockedByServer || [
+      "credbuddha",
+      "turbopaisa",
+      "school-management-system",
+    ].includes(work.slug);
 
   const handleOpenImage = (
     items: LightboxMediaItem[],
@@ -396,6 +403,7 @@ export function FigmaCaseStudyClient({
         projectTitle={work.title}
         projectSlug={work.slug}
         onClose={() => setIsPreviewLockOpen(false)}
+        onUnlocked={() => window.location.reload()}
       />
     </div>
   );

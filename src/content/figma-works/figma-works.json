@@ -10,12 +10,12 @@
       "subtitle": "Mobile Lending & Fintech App",
       "badgeLabel": "Mobile Case Study",
       "periodLabel": "Intexm Media",
-      "screenCountLabel": "17 Mobile Screens · 8 Flows",
+      "screenCountLabel": "17 Mobile Screens Â· 8 Flows",
       "shortDescription": "End-to-end mobile lending experience covering OTP onboarding, loan discovery feeds, multi-step KYC application workflows, review tracking, and approval/decline outcomes.",
-      "overview": "Designed at Intexm Media Private Limited, CredBuddha streamlines personal loan discovery and application into clear, high-trust mobile steps — from phone OTP authentication and profile creation through offer comparison, KYC verification, and transparent status outcomes.",
+      "overview": "Designed at Intexm Media Private Limited, CredBuddha streamlines personal loan discovery and application into clear, high-trust mobile steps â€” from phone OTP authentication and profile creation through offer comparison, KYC verification, and transparent status outcomes.",
       "role": "UI/UX Designer",
-      "timeline": "June 2023 – April 2025 (Intexm Media)",
-      "platformLabel": "Mobile App (375×812 Portrait)",
+      "timeline": "June 2023 â€“ April 2025 (Intexm Media)",
+      "platformLabel": "Mobile App (375Ã—812 Portrait)",
       "deviceType": "phone",
       "sourceLinks": {
         "figma": null,
@@ -26,10 +26,10 @@
       },
       "thumbnail": "/mine/figma-thumbnails/credbuddha.webp",
       "previewScreens": [
-        "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
-        "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
-        "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
-        "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg"
+        "/api/private-project-media/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
+        "/api/private-project-media/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
+        "/api/private-project-media/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
+        "/api/private-project-media/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg"
       ],
       "tools": [
         "Figma",
@@ -123,28 +123,28 @@
             {
               "label": "Welcome",
               "caption": "Onboarding Intro",
-              "src": "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
               "alt": "CredBuddha Welcome screen",
               "device": "phone"
             },
             {
               "label": "Phone Login",
               "caption": "Number Entry",
-              "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
               "alt": "CredBuddha Phone Login screen",
               "device": "phone"
             },
             {
               "label": "OTP Check",
               "caption": "Code Verification",
-              "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
               "alt": "CredBuddha OTP Verification screen",
               "device": "phone"
             },
             {
               "label": "Confirmed",
               "caption": "Registration Complete",
-              "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
               "alt": "CredBuddha Registration Success screen",
               "device": "phone"
             }
@@ -158,21 +158,21 @@
             {
               "label": "In Review",
               "caption": "Application Pending",
-              "src": "/mine/figma/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
               "alt": "CredBuddha Application Pending screen",
               "device": "phone"
             },
             {
               "label": "Approved",
               "caption": "Loan Approved",
-              "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
               "alt": "CredBuddha Loan Approved screen",
               "device": "phone"
             },
             {
               "label": "Declined",
               "caption": "Loan Declined",
-              "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
               "alt": "CredBuddha Loan Declined screen",
               "device": "phone"
             }
@@ -189,7 +189,7 @@
               "id": "onboarding-1",
               "title": "Onboarding Welcome Default",
               "description": "Onboarding screen: Onboarding Welcome Default",
-              "src": "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
               "alt": "Onboarding Welcome Default (phone)",
               "device": "phone",
               "category": "onboarding"
@@ -205,7 +205,7 @@
               "id": "authentication-1",
               "title": "Auth OTP Verification Default",
               "description": "Authentication screen: Auth OTP Verification Default",
-              "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
               "alt": "Auth OTP Verification Default (phone)",
               "device": "phone",
               "category": "authentication"
@@ -214,7 +214,7 @@
               "id": "authentication-2",
               "title": "Auth Phone Login Default",
               "description": "Authentication screen: Auth Phone Login Default",
-              "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
               "alt": "Auth Phone Login Default (phone)",
               "device": "phone",
               "category": "authentication"
@@ -230,7 +230,7 @@
               "id": "registration-1",
               "title": "Registration Profile Create Default",
               "description": "Registration screen: Registration Profile Create Default",
-              "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-profile-create-default-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/registration/credbuddha-registration-profile-create-default-01.jpg",
               "alt": "Registration Profile Create Default (phone)",
               "device": "phone",
               "category": "registration"
@@ -239,7 +239,7 @@
               "id": "registration-2",
               "title": "Registration Success Confirmed",
               "description": "Registration screen: Registration Success Confirmed",
-              "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
               "alt": "Registration Success Confirmed (phone)",
               "device": "phone",
               "category": "registration"
@@ -255,7 +255,7 @@
               "id": "loan-discovery-1",
               "title": "Loan Discovery Creditcard Promo Default",
               "description": "Loan Discovery screen: Loan Discovery Creditcard Promo Default",
-              "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-creditcard-promo-default-03.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-creditcard-promo-default-03.jpg",
               "alt": "Loan Discovery Creditcard Promo Default (phone)",
               "device": "phone",
               "category": "loan-discovery"
@@ -264,7 +264,7 @@
               "id": "loan-discovery-2",
               "title": "Loan Discovery Dashboard Feed Default",
               "description": "Loan Discovery screen: Loan Discovery Dashboard Feed Default",
-              "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
               "alt": "Loan Discovery Dashboard Feed Default (phone)",
               "device": "phone",
               "category": "loan-discovery"
@@ -273,7 +273,7 @@
               "id": "loan-discovery-3",
               "title": "Loan Discovery Offers Default",
               "description": "Loan Discovery screen: Loan Discovery Offers Default",
-              "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-offers-default-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-offers-default-02.jpg",
               "alt": "Loan Discovery Offers Default (phone)",
               "device": "phone",
               "category": "loan-discovery"
@@ -289,7 +289,7 @@
               "id": "loan-application-1",
               "title": "Loan Application KYC Verification Step",
               "description": "Loan Application screen: Loan Application KYC Verification Step",
-              "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
               "alt": "Loan Application KYC Verification Step (phone)",
               "device": "phone",
               "category": "loan-application"
@@ -298,7 +298,7 @@
               "id": "loan-application-2",
               "title": "Loan Application Personal Details Step",
               "description": "Loan Application screen: Loan Application Personal Details Step",
-              "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-personal-details-step-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-application/credbuddha-loan-application-personal-details-step-02.jpg",
               "alt": "Loan Application Personal Details Step (phone)",
               "device": "phone",
               "category": "loan-application"
@@ -307,7 +307,7 @@
               "id": "loan-application-3",
               "title": "Loan Application Terms Selection Default",
               "description": "Loan Application screen: Loan Application Terms Selection Default",
-              "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-terms-selection-default-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-application/credbuddha-loan-application-terms-selection-default-01.jpg",
               "alt": "Loan Application Terms Selection Default (phone)",
               "device": "phone",
               "category": "loan-application"
@@ -323,7 +323,7 @@
               "id": "application-status-1",
               "title": "Application Review Pending",
               "description": "Application Status screen: Application Review Pending",
-              "src": "/mine/figma/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
               "alt": "Application Review Pending (phone)",
               "device": "phone",
               "category": "application-status"
@@ -339,7 +339,7 @@
               "id": "loan-outcomes-1",
               "title": "Loan Outcome Approved",
               "description": "Loan Outcomes screen: Loan Outcome Approved",
-              "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
               "alt": "Loan Outcome Approved (phone)",
               "device": "phone",
               "category": "loan-outcomes"
@@ -348,7 +348,7 @@
               "id": "loan-outcomes-2",
               "title": "Loan Outcome Declined",
               "description": "Loan Outcomes screen: Loan Outcome Declined",
-              "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
               "alt": "Loan Outcome Declined (phone)",
               "device": "phone",
               "category": "loan-outcomes"
@@ -364,7 +364,7 @@
               "id": "account-management-1",
               "title": "Account Management Edit Profile Form",
               "description": "Account Management screen: Account Management Edit Profile Form",
-              "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-edit-profile-form-02.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/account-management/credbuddha-account-management-edit-profile-form-02.jpg",
               "alt": "Account Management Edit Profile Form (phone)",
               "device": "phone",
               "category": "account-management"
@@ -373,7 +373,7 @@
               "id": "account-management-2",
               "title": "Account Management Profile Overview Default",
               "description": "Account Management screen: Account Management Profile Overview Default",
-              "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-profile-overview-default-01.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/account-management/credbuddha-account-management-profile-overview-default-01.jpg",
               "alt": "Account Management Profile Overview Default (phone)",
               "device": "phone",
               "category": "account-management"
@@ -382,7 +382,7 @@
               "id": "account-management-3",
               "title": "Account Management Referral Bonus Hub",
               "description": "Account Management screen: Account Management Referral Bonus Hub",
-              "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-referral-bonus-hub-03.jpg",
+              "src": "/api/private-project-media/credbuddha/screens/account-management/credbuddha-account-management-referral-bonus-hub-03.jpg",
               "alt": "Account Management Referral Bonus Hub (phone)",
               "device": "phone",
               "category": "account-management"
@@ -395,7 +395,7 @@
           "id": "onboarding-1",
           "title": "Onboarding Welcome Default",
           "description": "Onboarding screen: Onboarding Welcome Default",
-          "src": "/mine/figma/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/onboarding/credbuddha-onboarding-welcome-default-01.jpg",
           "alt": "Onboarding Welcome Default (phone)",
           "device": "phone",
           "category": "onboarding"
@@ -404,7 +404,7 @@
           "id": "authentication-1",
           "title": "Auth OTP Verification Default",
           "description": "Authentication screen: Auth OTP Verification Default",
-          "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/authentication/credbuddha-auth-otp-verification-default-02.jpg",
           "alt": "Auth OTP Verification Default (phone)",
           "device": "phone",
           "category": "authentication"
@@ -413,7 +413,7 @@
           "id": "authentication-2",
           "title": "Auth Phone Login Default",
           "description": "Authentication screen: Auth Phone Login Default",
-          "src": "/mine/figma/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/authentication/credbuddha-auth-phone-login-default-01.jpg",
           "alt": "Auth Phone Login Default (phone)",
           "device": "phone",
           "category": "authentication"
@@ -422,7 +422,7 @@
           "id": "registration-1",
           "title": "Registration Profile Create Default",
           "description": "Registration screen: Registration Profile Create Default",
-          "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-profile-create-default-01.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/registration/credbuddha-registration-profile-create-default-01.jpg",
           "alt": "Registration Profile Create Default (phone)",
           "device": "phone",
           "category": "registration"
@@ -431,7 +431,7 @@
           "id": "registration-2",
           "title": "Registration Success Confirmed",
           "description": "Registration screen: Registration Success Confirmed",
-          "src": "/mine/figma/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/registration/credbuddha-registration-success-confirmed-02.jpg",
           "alt": "Registration Success Confirmed (phone)",
           "device": "phone",
           "category": "registration"
@@ -440,7 +440,7 @@
           "id": "loan-discovery-1",
           "title": "Loan Discovery Creditcard Promo Default",
           "description": "Loan Discovery screen: Loan Discovery Creditcard Promo Default",
-          "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-creditcard-promo-default-03.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-creditcard-promo-default-03.jpg",
           "alt": "Loan Discovery Creditcard Promo Default (phone)",
           "device": "phone",
           "category": "loan-discovery"
@@ -449,7 +449,7 @@
           "id": "loan-discovery-2",
           "title": "Loan Discovery Dashboard Feed Default",
           "description": "Loan Discovery screen: Loan Discovery Dashboard Feed Default",
-          "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-dashboard-feed-default-01.jpg",
           "alt": "Loan Discovery Dashboard Feed Default (phone)",
           "device": "phone",
           "category": "loan-discovery"
@@ -458,7 +458,7 @@
           "id": "loan-discovery-3",
           "title": "Loan Discovery Offers Default",
           "description": "Loan Discovery screen: Loan Discovery Offers Default",
-          "src": "/mine/figma/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-offers-default-02.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/loan-discovery/credbuddha-loan-discovery-offers-default-02.jpg",
           "alt": "Loan Discovery Offers Default (phone)",
           "device": "phone",
           "category": "loan-discovery"
@@ -467,7 +467,7 @@
           "id": "loan-application-1",
           "title": "Loan Application KYC Verification Step",
           "description": "Loan Application screen: Loan Application KYC Verification Step",
-          "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/loan-application/credbuddha-loan-application-kyc-verification-step-03.jpg",
           "alt": "Loan Application KYC Verification Step (phone)",
           "device": "phone",
           "category": "loan-application"
@@ -476,7 +476,7 @@
           "id": "loan-application-2",
           "title": "Loan Application Personal Details Step",
           "description": "Loan Application screen: Loan Application Personal Details Step",
-          "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-personal-details-step-02.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/loan-application/credbuddha-loan-application-personal-details-step-02.jpg",
           "alt": "Loan Application Personal Details Step (phone)",
           "device": "phone",
           "category": "loan-application"
@@ -485,7 +485,7 @@
           "id": "loan-application-3",
           "title": "Loan Application Terms Selection Default",
           "description": "Loan Application screen: Loan Application Terms Selection Default",
-          "src": "/mine/figma/credbuddha/screens/loan-application/credbuddha-loan-application-terms-selection-default-01.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/loan-application/credbuddha-loan-application-terms-selection-default-01.jpg",
           "alt": "Loan Application Terms Selection Default (phone)",
           "device": "phone",
           "category": "loan-application"
@@ -494,7 +494,7 @@
           "id": "application-status-1",
           "title": "Application Review Pending",
           "description": "Application Status screen: Application Review Pending",
-          "src": "/mine/figma/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/application-status/credbuddha-application-review-pending-01.jpg",
           "alt": "Application Review Pending (phone)",
           "device": "phone",
           "category": "application-status"
@@ -503,7 +503,7 @@
           "id": "loan-outcomes-1",
           "title": "Loan Outcome Approved",
           "description": "Loan Outcomes screen: Loan Outcome Approved",
-          "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-approved-01.jpg",
           "alt": "Loan Outcome Approved (phone)",
           "device": "phone",
           "category": "loan-outcomes"
@@ -512,7 +512,7 @@
           "id": "loan-outcomes-2",
           "title": "Loan Outcome Declined",
           "description": "Loan Outcomes screen: Loan Outcome Declined",
-          "src": "/mine/figma/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/loan-outcomes/credbuddha-loan-outcome-declined-02.jpg",
           "alt": "Loan Outcome Declined (phone)",
           "device": "phone",
           "category": "loan-outcomes"
@@ -521,7 +521,7 @@
           "id": "account-management-1",
           "title": "Account Management Edit Profile Form",
           "description": "Account Management screen: Account Management Edit Profile Form",
-          "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-edit-profile-form-02.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/account-management/credbuddha-account-management-edit-profile-form-02.jpg",
           "alt": "Account Management Edit Profile Form (phone)",
           "device": "phone",
           "category": "account-management"
@@ -530,7 +530,7 @@
           "id": "account-management-2",
           "title": "Account Management Profile Overview Default",
           "description": "Account Management screen: Account Management Profile Overview Default",
-          "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-profile-overview-default-01.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/account-management/credbuddha-account-management-profile-overview-default-01.jpg",
           "alt": "Account Management Profile Overview Default (phone)",
           "device": "phone",
           "category": "account-management"
@@ -539,7 +539,7 @@
           "id": "account-management-3",
           "title": "Account Management Referral Bonus Hub",
           "description": "Account Management screen: Account Management Referral Bonus Hub",
-          "src": "/mine/figma/credbuddha/screens/account-management/credbuddha-account-management-referral-bonus-hub-03.jpg",
+          "src": "/api/private-project-media/credbuddha/screens/account-management/credbuddha-account-management-referral-bonus-hub-03.jpg",
           "alt": "Account Management Referral Bonus Hub (phone)",
           "device": "phone",
           "category": "account-management"
@@ -559,11 +559,11 @@
       "subtitle": "Gamified Fintech & Rewards App",
       "badgeLabel": "Mobile Case Study",
       "periodLabel": "Intexm Media",
-      "screenCountLabel": "18 Mobile Screens · 12 Flows",
+      "screenCountLabel": "18 Mobile Screens Â· 12 Flows",
       "shortDescription": "Gamified fintech and rewards mobile UI designed with multilingual onboarding, daily challenge loops, scratch cards, prize spin wheels, referral journeys, and payout wallet flows.",
-      "overview": "Designed at Intexm Media Private Limited, TurboPaisa combines engagement mechanics — weekly challenges, scratch cards, and spin-the-wheel rewards — with straightforward wallet balances, transaction history, and guided payout workflows.",
+      "overview": "Designed at Intexm Media Private Limited, TurboPaisa combines engagement mechanics â€” weekly challenges, scratch cards, and spin-the-wheel rewards â€” with straightforward wallet balances, transaction history, and guided payout workflows.",
       "role": "UI/UX Designer",
-      "timeline": "June 2023 – April 2025 (Intexm Media)",
+      "timeline": "June 2023 â€“ April 2025 (Intexm Media)",
       "platformLabel": "Mobile App (iOS/Android Portrait)",
       "deviceType": "phone",
       "sourceLinks": {
@@ -575,10 +575,10 @@
       },
       "thumbnail": "/mine/figma-thumbnails/turbopaisa.webp",
       "previewScreens": [
-        "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
-        "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
-        "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
-        "/mine/figma/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg"
+        "/api/private-project-media/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
+        "/api/private-project-media/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+        "/api/private-project-media/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
+        "/api/private-project-media/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg"
       ],
       "tools": [
         "Figma",
@@ -704,21 +704,21 @@
             {
               "label": "Home Hub",
               "caption": "Rewards Dashboard",
-              "src": "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
               "alt": "TurboPaisa Home Rewards Dashboard",
               "device": "phone"
             },
             {
               "label": "Spin Ready",
               "caption": "Wheel Default State",
-              "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
               "alt": "TurboPaisa Spin Wheel Default",
               "device": "phone"
             },
             {
               "label": "Winner",
               "caption": "Result Celebration",
-              "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
               "alt": "TurboPaisa Spin Result Celebration",
               "device": "phone"
             }
@@ -732,21 +732,21 @@
             {
               "label": "Wallet",
               "caption": "Balance Overview",
-              "src": "/mine/figma/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
               "alt": "TurboPaisa Wallet Balance",
               "device": "phone"
             },
             {
               "label": "Payout",
               "caption": "Withdrawal Details",
-              "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
               "alt": "TurboPaisa Withdrawal Details",
               "device": "phone"
             },
             {
               "label": "Pending",
               "caption": "Processing Status",
-              "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
               "alt": "TurboPaisa Withdrawal Processing Pending",
               "device": "phone"
             }
@@ -763,7 +763,7 @@
               "id": "onboarding-1",
               "title": "Onboarding Language Picker Selection",
               "description": "Onboarding screen: Onboarding Language Picker Selection",
-              "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-language-picker-selection-03.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/onboarding/turbopaisa-onboarding-language-picker-selection-03.jpg",
               "alt": "Onboarding Language Picker Selection (phone)",
               "device": "phone",
               "category": "onboarding"
@@ -772,7 +772,7 @@
               "id": "onboarding-2",
               "title": "Onboarding Promo Carousel Hero",
               "description": "Onboarding screen: Onboarding Promo Carousel Hero",
-              "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
               "alt": "Onboarding Promo Carousel Hero (phone)",
               "device": "phone",
               "category": "onboarding"
@@ -781,7 +781,7 @@
               "id": "onboarding-3",
               "title": "Onboarding Splash Default",
               "description": "Onboarding screen: Onboarding Splash Default",
-              "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-splash-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/onboarding/turbopaisa-onboarding-splash-default-01.jpg",
               "alt": "Onboarding Splash Default (phone)",
               "device": "phone",
               "category": "onboarding"
@@ -797,7 +797,7 @@
               "id": "authentication-1",
               "title": "Auth Login Default",
               "description": "Authentication screen: Auth Login Default",
-              "src": "/mine/figma/turbopaisa/screens/authentication/turbopaisa-auth-login-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/authentication/turbopaisa-auth-login-default-01.jpg",
               "alt": "Auth Login Default (phone)",
               "device": "phone",
               "category": "authentication"
@@ -806,7 +806,7 @@
               "id": "authentication-2",
               "title": "Auth Signup Referral Form",
               "description": "Authentication screen: Auth Signup Referral Form",
-              "src": "/mine/figma/turbopaisa/screens/authentication/turbopaisa-auth-signup-referral-form-02.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/authentication/turbopaisa-auth-signup-referral-form-02.jpg",
               "alt": "Auth Signup Referral Form (phone)",
               "device": "phone",
               "category": "authentication"
@@ -822,7 +822,7 @@
               "id": "home-dashboard-1",
               "title": "Home Rewards Dashboard Default",
               "description": "Rewards Home screen: Home Rewards Dashboard Default",
-              "src": "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
               "alt": "Home Rewards Dashboard Default (phone)",
               "device": "phone",
               "category": "home-dashboard"
@@ -838,7 +838,7 @@
               "id": "challenges-1",
               "title": "Challenges Weekly Milestones Progress",
               "description": "Challenges screen: Challenges Weekly Milestones Progress",
-              "src": "/mine/figma/turbopaisa/screens/challenges/turbopaisa-challenges-weekly-milestones-progress-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/challenges/turbopaisa-challenges-weekly-milestones-progress-01.jpg",
               "alt": "Challenges Weekly Milestones Progress (phone)",
               "device": "phone",
               "category": "challenges"
@@ -854,7 +854,7 @@
               "id": "scratch-cards-1",
               "title": "Tasks Scratch Card Ready",
               "description": "Scratch Cards screen: Tasks Scratch Card Ready",
-              "src": "/mine/figma/turbopaisa/screens/scratch-cards/turbopaisa-tasks-scratch-card-ready-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/scratch-cards/turbopaisa-tasks-scratch-card-ready-01.jpg",
               "alt": "Tasks Scratch Card Ready (phone)",
               "device": "phone",
               "category": "scratch-cards"
@@ -870,7 +870,7 @@
               "id": "spin-wheel-1",
               "title": "Games Spin Result Celebration",
               "description": "Spin Wheel screen: Games Spin Result Celebration",
-              "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
               "alt": "Games Spin Result Celebration (phone)",
               "device": "phone",
               "category": "spin-wheel"
@@ -879,7 +879,7 @@
               "id": "spin-wheel-2",
               "title": "Games Spin Wheel Default",
               "description": "Spin Wheel screen: Games Spin Wheel Default",
-              "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
               "alt": "Games Spin Wheel Default (phone)",
               "device": "phone",
               "category": "spin-wheel"
@@ -895,7 +895,7 @@
               "id": "referrals-1",
               "title": "Referrals Invite Hub Default",
               "description": "Referrals screen: Referrals Invite Hub Default",
-              "src": "/mine/figma/turbopaisa/screens/referrals/turbopaisa-referrals-invite-hub-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/referrals/turbopaisa-referrals-invite-hub-default-01.jpg",
               "alt": "Referrals Invite Hub Default (phone)",
               "device": "phone",
               "category": "referrals"
@@ -904,7 +904,7 @@
               "id": "referrals-2",
               "title": "Referrals Whatsapp Share Tutorial",
               "description": "Referrals screen: Referrals Whatsapp Share Tutorial",
-              "src": "/mine/figma/turbopaisa/screens/referrals/turbopaisa-referrals-whatsapp-share-tutorial-02.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/referrals/turbopaisa-referrals-whatsapp-share-tutorial-02.jpg",
               "alt": "Referrals Whatsapp Share Tutorial (phone)",
               "device": "phone",
               "category": "referrals"
@@ -920,7 +920,7 @@
               "id": "wallet-1",
               "title": "Wallet Balance Default",
               "description": "Wallet screen: Wallet Balance Default",
-              "src": "/mine/figma/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
               "alt": "Wallet Balance Default (phone)",
               "device": "phone",
               "category": "wallet"
@@ -936,7 +936,7 @@
               "id": "transactions-1",
               "title": "Wallet Transaction History Ledger",
               "description": "Transactions screen: Wallet Transaction History Ledger",
-              "src": "/mine/figma/turbopaisa/screens/transactions/turbopaisa-wallet-transaction-history-ledger-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/transactions/turbopaisa-wallet-transaction-history-ledger-01.jpg",
               "alt": "Wallet Transaction History Ledger (phone)",
               "device": "phone",
               "category": "transactions"
@@ -952,7 +952,7 @@
               "id": "withdrawals-1",
               "title": "Wallet Withdrawal Details Payout",
               "description": "Withdrawals screen: Wallet Withdrawal Details Payout",
-              "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
               "alt": "Wallet Withdrawal Details Payout (phone)",
               "device": "phone",
               "category": "withdrawals"
@@ -961,7 +961,7 @@
               "id": "withdrawals-2",
               "title": "Wallet Withdrawal Processing Pending",
               "description": "Withdrawals screen: Wallet Withdrawal Processing Pending",
-              "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
               "alt": "Wallet Withdrawal Processing Pending (phone)",
               "device": "phone",
               "category": "withdrawals"
@@ -977,7 +977,7 @@
               "id": "account-1",
               "title": "Account Profile Settings Overview",
               "description": "Account screen: Account Profile Settings Overview",
-              "src": "/mine/figma/turbopaisa/screens/account/turbopaisa-account-profile-settings-overview-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/account/turbopaisa-account-profile-settings-overview-01.jpg",
               "alt": "Account Profile Settings Overview (phone)",
               "device": "phone",
               "category": "account"
@@ -993,7 +993,7 @@
               "id": "system-1",
               "title": "System App Update Dialog Prompt",
               "description": "System States screen: System App Update Dialog Prompt",
-              "src": "/mine/figma/turbopaisa/screens/system/turbopaisa-system-app-update-dialog-prompt-01.jpg",
+              "src": "/api/private-project-media/turbopaisa/screens/system/turbopaisa-system-app-update-dialog-prompt-01.jpg",
               "alt": "System App Update Dialog Prompt (phone)",
               "device": "phone",
               "category": "system"
@@ -1006,7 +1006,7 @@
           "id": "onboarding-1",
           "title": "Onboarding Language Picker Selection",
           "description": "Onboarding screen: Onboarding Language Picker Selection",
-          "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-language-picker-selection-03.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/onboarding/turbopaisa-onboarding-language-picker-selection-03.jpg",
           "alt": "Onboarding Language Picker Selection (phone)",
           "device": "phone",
           "category": "onboarding"
@@ -1015,7 +1015,7 @@
           "id": "onboarding-2",
           "title": "Onboarding Promo Carousel Hero",
           "description": "Onboarding screen: Onboarding Promo Carousel Hero",
-          "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/onboarding/turbopaisa-onboarding-promo-carousel-hero-02.jpg",
           "alt": "Onboarding Promo Carousel Hero (phone)",
           "device": "phone",
           "category": "onboarding"
@@ -1024,7 +1024,7 @@
           "id": "onboarding-3",
           "title": "Onboarding Splash Default",
           "description": "Onboarding screen: Onboarding Splash Default",
-          "src": "/mine/figma/turbopaisa/screens/onboarding/turbopaisa-onboarding-splash-default-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/onboarding/turbopaisa-onboarding-splash-default-01.jpg",
           "alt": "Onboarding Splash Default (phone)",
           "device": "phone",
           "category": "onboarding"
@@ -1033,7 +1033,7 @@
           "id": "authentication-1",
           "title": "Auth Login Default",
           "description": "Authentication screen: Auth Login Default",
-          "src": "/mine/figma/turbopaisa/screens/authentication/turbopaisa-auth-login-default-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/authentication/turbopaisa-auth-login-default-01.jpg",
           "alt": "Auth Login Default (phone)",
           "device": "phone",
           "category": "authentication"
@@ -1042,7 +1042,7 @@
           "id": "authentication-2",
           "title": "Auth Signup Referral Form",
           "description": "Authentication screen: Auth Signup Referral Form",
-          "src": "/mine/figma/turbopaisa/screens/authentication/turbopaisa-auth-signup-referral-form-02.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/authentication/turbopaisa-auth-signup-referral-form-02.jpg",
           "alt": "Auth Signup Referral Form (phone)",
           "device": "phone",
           "category": "authentication"
@@ -1051,7 +1051,7 @@
           "id": "home-dashboard-1",
           "title": "Home Rewards Dashboard Default",
           "description": "Rewards Home screen: Home Rewards Dashboard Default",
-          "src": "/mine/figma/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/home-dashboard/turbopaisa-home-rewards-dashboard-default-01.jpg",
           "alt": "Home Rewards Dashboard Default (phone)",
           "device": "phone",
           "category": "home-dashboard"
@@ -1060,7 +1060,7 @@
           "id": "challenges-1",
           "title": "Challenges Weekly Milestones Progress",
           "description": "Challenges screen: Challenges Weekly Milestones Progress",
-          "src": "/mine/figma/turbopaisa/screens/challenges/turbopaisa-challenges-weekly-milestones-progress-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/challenges/turbopaisa-challenges-weekly-milestones-progress-01.jpg",
           "alt": "Challenges Weekly Milestones Progress (phone)",
           "device": "phone",
           "category": "challenges"
@@ -1069,7 +1069,7 @@
           "id": "scratch-cards-1",
           "title": "Tasks Scratch Card Ready",
           "description": "Scratch Cards screen: Tasks Scratch Card Ready",
-          "src": "/mine/figma/turbopaisa/screens/scratch-cards/turbopaisa-tasks-scratch-card-ready-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/scratch-cards/turbopaisa-tasks-scratch-card-ready-01.jpg",
           "alt": "Tasks Scratch Card Ready (phone)",
           "device": "phone",
           "category": "scratch-cards"
@@ -1078,7 +1078,7 @@
           "id": "spin-wheel-1",
           "title": "Games Spin Result Celebration",
           "description": "Spin Wheel screen: Games Spin Result Celebration",
-          "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-result-celebration-02.jpg",
           "alt": "Games Spin Result Celebration (phone)",
           "device": "phone",
           "category": "spin-wheel"
@@ -1087,7 +1087,7 @@
           "id": "spin-wheel-2",
           "title": "Games Spin Wheel Default",
           "description": "Spin Wheel screen: Games Spin Wheel Default",
-          "src": "/mine/figma/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/spin-wheel/turbopaisa-games-spin-wheel-default-01.jpg",
           "alt": "Games Spin Wheel Default (phone)",
           "device": "phone",
           "category": "spin-wheel"
@@ -1096,7 +1096,7 @@
           "id": "referrals-1",
           "title": "Referrals Invite Hub Default",
           "description": "Referrals screen: Referrals Invite Hub Default",
-          "src": "/mine/figma/turbopaisa/screens/referrals/turbopaisa-referrals-invite-hub-default-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/referrals/turbopaisa-referrals-invite-hub-default-01.jpg",
           "alt": "Referrals Invite Hub Default (phone)",
           "device": "phone",
           "category": "referrals"
@@ -1105,7 +1105,7 @@
           "id": "referrals-2",
           "title": "Referrals Whatsapp Share Tutorial",
           "description": "Referrals screen: Referrals Whatsapp Share Tutorial",
-          "src": "/mine/figma/turbopaisa/screens/referrals/turbopaisa-referrals-whatsapp-share-tutorial-02.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/referrals/turbopaisa-referrals-whatsapp-share-tutorial-02.jpg",
           "alt": "Referrals Whatsapp Share Tutorial (phone)",
           "device": "phone",
           "category": "referrals"
@@ -1114,7 +1114,7 @@
           "id": "wallet-1",
           "title": "Wallet Balance Default",
           "description": "Wallet screen: Wallet Balance Default",
-          "src": "/mine/figma/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/wallet/turbopaisa-wallet-balance-default-01.jpg",
           "alt": "Wallet Balance Default (phone)",
           "device": "phone",
           "category": "wallet"
@@ -1123,7 +1123,7 @@
           "id": "transactions-1",
           "title": "Wallet Transaction History Ledger",
           "description": "Transactions screen: Wallet Transaction History Ledger",
-          "src": "/mine/figma/turbopaisa/screens/transactions/turbopaisa-wallet-transaction-history-ledger-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/transactions/turbopaisa-wallet-transaction-history-ledger-01.jpg",
           "alt": "Wallet Transaction History Ledger (phone)",
           "device": "phone",
           "category": "transactions"
@@ -1132,7 +1132,7 @@
           "id": "withdrawals-1",
           "title": "Wallet Withdrawal Details Payout",
           "description": "Withdrawals screen: Wallet Withdrawal Details Payout",
-          "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-details-payout-01.jpg",
           "alt": "Wallet Withdrawal Details Payout (phone)",
           "device": "phone",
           "category": "withdrawals"
@@ -1141,7 +1141,7 @@
           "id": "withdrawals-2",
           "title": "Wallet Withdrawal Processing Pending",
           "description": "Withdrawals screen: Wallet Withdrawal Processing Pending",
-          "src": "/mine/figma/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/withdrawals/turbopaisa-wallet-withdrawal-processing-pending-02.jpg",
           "alt": "Wallet Withdrawal Processing Pending (phone)",
           "device": "phone",
           "category": "withdrawals"
@@ -1150,7 +1150,7 @@
           "id": "account-1",
           "title": "Account Profile Settings Overview",
           "description": "Account screen: Account Profile Settings Overview",
-          "src": "/mine/figma/turbopaisa/screens/account/turbopaisa-account-profile-settings-overview-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/account/turbopaisa-account-profile-settings-overview-01.jpg",
           "alt": "Account Profile Settings Overview (phone)",
           "device": "phone",
           "category": "account"
@@ -1159,7 +1159,7 @@
           "id": "system-1",
           "title": "System App Update Dialog Prompt",
           "description": "System States screen: System App Update Dialog Prompt",
-          "src": "/mine/figma/turbopaisa/screens/system/turbopaisa-system-app-update-dialog-prompt-01.jpg",
+          "src": "/api/private-project-media/turbopaisa/screens/system/turbopaisa-system-app-update-dialog-prompt-01.jpg",
           "alt": "System App Update Dialog Prompt (phone)",
           "device": "phone",
           "category": "system"
@@ -1178,12 +1178,12 @@
       "title": "Core Volt Matrix (CVM HRMS)",
       "subtitle": "Enterprise HRMS Web Platform",
       "badgeLabel": "Enterprise UI/UX",
-      "periodLabel": "May – Oct 2025",
-      "screenCountLabel": "28 Desktop Assets · 10 Modules",
+      "periodLabel": "May â€“ Oct 2025",
+      "screenCountLabel": "28 Desktop Assets Â· 10 Modules",
       "shortDescription": "Enterprise HRMS workflows, interactive Figma prototypes, and React.js + Tailwind CSS interfaces spanning onboarding cohorts, timesheets, leave approvals, attendance, and asset registries.",
-      "overview": "Designed and built between May and October 2025, Core Volt Matrix (CVM HRMS) unifies HR operations into a clean desktop platform — covering company broadcasts, cohort onboarding trackers, attendance calendars, timesheet inspection modals, leave approval queues, and IT asset management.",
+      "overview": "Designed and built between May and October 2025, Core Volt Matrix (CVM HRMS) unifies HR operations into a clean desktop platform â€” covering company broadcasts, cohort onboarding trackers, attendance calendars, timesheet inspection modals, leave approval queues, and IT asset management.",
       "role": "UI/UX Designer & Frontend Developer",
-      "timeline": "May – October 2025",
+      "timeline": "May â€“ October 2025",
       "platformLabel": "Desktop Web Application (1440px)",
       "deviceType": "desktop",
       "sourceLinks": {
@@ -1947,7 +1947,7 @@
       "subtitle": "Mobile Application Interface Screens",
       "badgeLabel": "UI Case Study",
       "periodLabel": "",
-      "screenCountLabel": "64 Screens · 7 Modules",
+      "screenCountLabel": "64 Screens Â· 7 Modules",
       "shortDescription": "Built the interface screens for a School Management System designed to connect with the client's existing database.",
       "overview": "I built the interface screens for a School Management System designed to connect with the client's existing database. The screens organize role-based access, academic scheduling, attendance tracking, examinations, fee ledgers, payroll, inventory, tasks, and campus operations across unified mobile workflows.",
       "role": "",
@@ -1984,7 +1984,7 @@
               "title": "Sign-In & Role Selector",
               "description": "Onboarding, Auth & Navigation: Sign-In & Role Selector",
               "src": "/mine/school-management-system/00_login_screen_role_selector.png",
-              "alt": "School Management System — Sign-In & Role Selector",
+              "alt": "School Management System â€” Sign-In & Role Selector",
               "device": "phone",
               "category": "onboarding-auth-nav"
             },
@@ -1993,7 +1993,7 @@
               "title": "Route Explorer Modal",
               "description": "Onboarding, Auth & Navigation: Route Explorer Modal",
               "src": "/mine/school-management-system/00_login_route_explorer_modal.png",
-              "alt": "School Management System — Route Explorer Modal",
+              "alt": "School Management System â€” Route Explorer Modal",
               "device": "phone",
               "category": "onboarding-auth-nav"
             },
@@ -2002,7 +2002,7 @@
               "title": "Admin Navigation Drawer",
               "description": "Onboarding, Auth & Navigation: Admin Navigation Drawer",
               "src": "/mine/school-management-system/sidebar_admin.png",
-              "alt": "School Management System — Admin Navigation Drawer",
+              "alt": "School Management System â€” Admin Navigation Drawer",
               "device": "phone",
               "category": "onboarding-auth-nav"
             },
@@ -2011,7 +2011,7 @@
               "title": "Teacher Navigation Drawer",
               "description": "Onboarding, Auth & Navigation: Teacher Navigation Drawer",
               "src": "/mine/school-management-system/sidebar_teacher.png",
-              "alt": "School Management System — Teacher Navigation Drawer",
+              "alt": "School Management System â€” Teacher Navigation Drawer",
               "device": "phone",
               "category": "onboarding-auth-nav"
             },
@@ -2020,7 +2020,7 @@
               "title": "Accountant Navigation Drawer",
               "description": "Onboarding, Auth & Navigation: Accountant Navigation Drawer",
               "src": "/mine/school-management-system/sidebar_accountant.png",
-              "alt": "School Management System — Accountant Navigation Drawer",
+              "alt": "School Management System â€” Accountant Navigation Drawer",
               "device": "phone",
               "category": "onboarding-auth-nav"
             },
@@ -2029,7 +2029,7 @@
               "title": "Branch Admin Navigation Drawer",
               "description": "Onboarding, Auth & Navigation: Branch Admin Navigation Drawer",
               "src": "/mine/school-management-system/sidebar_branch_admin.png",
-              "alt": "School Management System — Branch Admin Navigation Drawer",
+              "alt": "School Management System â€” Branch Admin Navigation Drawer",
               "device": "phone",
               "category": "onboarding-auth-nav"
             },
@@ -2038,7 +2038,7 @@
               "title": "Org Admin Navigation Drawer",
               "description": "Onboarding, Auth & Navigation: Org Admin Navigation Drawer",
               "src": "/mine/school-management-system/sidebar_org_b_admin.png",
-              "alt": "School Management System — Org Admin Navigation Drawer",
+              "alt": "School Management System â€” Org Admin Navigation Drawer",
               "device": "phone",
               "category": "onboarding-auth-nav"
             },
@@ -2047,7 +2047,7 @@
               "title": "Welcome Splash Onboarding",
               "description": "Onboarding, Auth & Navigation: Welcome Splash Onboarding",
               "src": "/mine/school-management-system/current_dashboard_state.png",
-              "alt": "School Management System — Welcome Splash Onboarding",
+              "alt": "School Management System â€” Welcome Splash Onboarding",
               "device": "desktop",
               "category": "onboarding-auth-nav"
             }
@@ -2063,7 +2063,7 @@
               "title": "Main Dashboard Overview",
               "description": "Role-Specific Dashboards & Feeds: Main Dashboard Overview",
               "src": "/mine/school-management-system/screen_01_dashboard.png",
-              "alt": "School Management System — Main Dashboard Overview",
+              "alt": "School Management System â€” Main Dashboard Overview",
               "device": "phone",
               "category": "role-dashboards"
             },
@@ -2072,7 +2072,7 @@
               "title": "Admin Dashboard View",
               "description": "Role-Specific Dashboards & Feeds: Admin Dashboard View",
               "src": "/mine/school-management-system/00_role_landing_admin.png",
-              "alt": "School Management System — Admin Dashboard View",
+              "alt": "School Management System â€” Admin Dashboard View",
               "device": "phone",
               "category": "role-dashboards"
             },
@@ -2081,7 +2081,7 @@
               "title": "Branch Admin Dashboard View",
               "description": "Role-Specific Dashboards & Feeds: Branch Admin Dashboard View",
               "src": "/mine/school-management-system/00_role_landing_branch_admin.png",
-              "alt": "School Management System — Branch Admin Dashboard View",
+              "alt": "School Management System â€” Branch Admin Dashboard View",
               "device": "phone",
               "category": "role-dashboards"
             },
@@ -2090,7 +2090,7 @@
               "title": "Org Admin Dashboard View",
               "description": "Role-Specific Dashboards & Feeds: Org Admin Dashboard View",
               "src": "/mine/school-management-system/00_role_landing_org_b_admin.png",
-              "alt": "School Management System — Org Admin Dashboard View",
+              "alt": "School Management System â€” Org Admin Dashboard View",
               "device": "phone",
               "category": "role-dashboards"
             },
@@ -2099,7 +2099,7 @@
               "title": "Teacher Timetable Landing View",
               "description": "Role-Specific Dashboards & Feeds: Teacher Timetable Landing View",
               "src": "/mine/school-management-system/00_role_landing_teacher.png",
-              "alt": "School Management System — Teacher Timetable Landing View",
+              "alt": "School Management System â€” Teacher Timetable Landing View",
               "device": "phone",
               "category": "role-dashboards"
             },
@@ -2108,7 +2108,7 @@
               "title": "Accountant Dashboard View",
               "description": "Role-Specific Dashboards & Feeds: Accountant Dashboard View",
               "src": "/mine/school-management-system/00_role_landing_accountant.png",
-              "alt": "School Management System — Accountant Dashboard View",
+              "alt": "School Management System â€” Accountant Dashboard View",
               "device": "phone",
               "category": "role-dashboards"
             },
@@ -2117,7 +2117,7 @@
               "title": "Student Dashboard View",
               "description": "Role-Specific Dashboards & Feeds: Student Dashboard View",
               "src": "/mine/school-management-system/dashboard_student.png",
-              "alt": "School Management System — Student Dashboard View",
+              "alt": "School Management System â€” Student Dashboard View",
               "device": "phone",
               "category": "role-dashboards"
             },
@@ -2126,7 +2126,7 @@
               "title": "Notifications Feed",
               "description": "Role-Specific Dashboards & Feeds: Notifications Feed",
               "src": "/mine/school-management-system/screen_08_notifications_feed.png",
-              "alt": "School Management System — Notifications Feed",
+              "alt": "School Management System â€” Notifications Feed",
               "device": "phone",
               "category": "role-dashboards"
             },
@@ -2135,7 +2135,7 @@
               "title": "Settings & Theme Preferences",
               "description": "Role-Specific Dashboards & Feeds: Settings & Theme Preferences",
               "src": "/mine/school-management-system/screen_09_settings___theme.png",
-              "alt": "School Management System — Settings & Theme Preferences",
+              "alt": "School Management System â€” Settings & Theme Preferences",
               "device": "phone",
               "category": "role-dashboards"
             }
@@ -2151,7 +2151,7 @@
               "title": "Classes & Sections",
               "description": "Academics, Classes & Timetables: Classes & Sections",
               "src": "/mine/school-management-system/screen_02_classes___sections.png",
-              "alt": "School Management System — Classes & Sections",
+              "alt": "School Management System â€” Classes & Sections",
               "device": "phone",
               "category": "academics-timetables"
             },
@@ -2160,7 +2160,7 @@
               "title": "Academic Departments",
               "description": "Academics, Classes & Timetables: Academic Departments",
               "src": "/mine/school-management-system/screen_03_departments.png",
-              "alt": "School Management System — Academic Departments",
+              "alt": "School Management System â€” Academic Departments",
               "device": "phone",
               "category": "academics-timetables"
             },
@@ -2169,7 +2169,7 @@
               "title": "Staff Timetable",
               "description": "Academics, Classes & Timetables: Staff Timetable",
               "src": "/mine/school-management-system/screen_15_staff_timetable.png",
-              "alt": "School Management System — Staff Timetable",
+              "alt": "School Management System â€” Staff Timetable",
               "device": "phone",
               "category": "academics-timetables"
             },
@@ -2178,7 +2178,7 @@
               "title": "Class Timetable",
               "description": "Academics, Classes & Timetables: Class Timetable",
               "src": "/mine/school-management-system/screen_16_class_timetable.png",
-              "alt": "School Management System — Class Timetable",
+              "alt": "School Management System â€” Class Timetable",
               "device": "phone",
               "category": "academics-timetables"
             },
@@ -2187,7 +2187,7 @@
               "title": "Classroom Management",
               "description": "Academics, Classes & Timetables: Classroom Management",
               "src": "/mine/school-management-system/screen_17_classroom.png",
-              "alt": "School Management System — Classroom Management",
+              "alt": "School Management System â€” Classroom Management",
               "device": "phone",
               "category": "academics-timetables"
             },
@@ -2196,7 +2196,7 @@
               "title": "Online Classes",
               "description": "Academics, Classes & Timetables: Online Classes",
               "src": "/mine/school-management-system/screen_18_online_classes.png",
-              "alt": "School Management System — Online Classes",
+              "alt": "School Management System â€” Online Classes",
               "device": "phone",
               "category": "academics-timetables"
             }
@@ -2212,7 +2212,7 @@
               "title": "Events Calendar",
               "description": "Attendance, Leave & Calendar: Events Calendar",
               "src": "/mine/school-management-system/screen_04_events_calendar.png",
-              "alt": "School Management System — Events Calendar",
+              "alt": "School Management System â€” Events Calendar",
               "device": "phone",
               "category": "attendance-leave-calendar"
             },
@@ -2221,7 +2221,7 @@
               "title": "Attendance Analytics Dashboard",
               "description": "Attendance, Leave & Calendar: Attendance Analytics Dashboard",
               "src": "/mine/school-management-system/screen_12_attendance_dashboard.png",
-              "alt": "School Management System — Attendance Analytics Dashboard",
+              "alt": "School Management System â€” Attendance Analytics Dashboard",
               "device": "phone",
               "category": "attendance-leave-calendar"
             },
@@ -2230,7 +2230,7 @@
               "title": "Student Attendance Marking",
               "description": "Attendance, Leave & Calendar: Student Attendance Marking",
               "src": "/mine/school-management-system/screen_13_student_attendance_marking.png",
-              "alt": "School Management System — Student Attendance Marking",
+              "alt": "School Management System â€” Student Attendance Marking",
               "device": "phone",
               "category": "attendance-leave-calendar"
             },
@@ -2239,7 +2239,7 @@
               "title": "Leave Requests & Approvals",
               "description": "Attendance, Leave & Calendar: Leave Requests & Approvals",
               "src": "/mine/school-management-system/screen_36_leave_requests___approvals.png",
-              "alt": "School Management System — Leave Requests & Approvals",
+              "alt": "School Management System â€” Leave Requests & Approvals",
               "device": "phone",
               "category": "attendance-leave-calendar"
             },
@@ -2248,7 +2248,7 @@
               "title": "Annual Leave Quota",
               "description": "Attendance, Leave & Calendar: Annual Leave Quota",
               "src": "/mine/school-management-system/screen_37_annual_leave_quota.png",
-              "alt": "School Management System — Annual Leave Quota",
+              "alt": "School Management System â€” Annual Leave Quota",
               "device": "phone",
               "category": "attendance-leave-calendar"
             },
@@ -2257,7 +2257,7 @@
               "title": "Academic Holiday Calendar",
               "description": "Attendance, Leave & Calendar: Academic Holiday Calendar",
               "src": "/mine/school-management-system/screen_38_academic_holiday_calendar.png",
-              "alt": "School Management System — Academic Holiday Calendar",
+              "alt": "School Management System â€” Academic Holiday Calendar",
               "device": "phone",
               "category": "attendance-leave-calendar"
             }
@@ -2273,7 +2273,7 @@
               "title": "Analytics Dashboard",
               "description": "Exams, Marks & Analytics: Analytics Dashboard",
               "src": "/mine/school-management-system/screen_11_analytics_dashboard.png",
-              "alt": "School Management System — Analytics Dashboard",
+              "alt": "School Management System â€” Analytics Dashboard",
               "device": "phone",
               "category": "exams-marks-analytics"
             },
@@ -2282,7 +2282,7 @@
               "title": "Student Marks List",
               "description": "Exams, Marks & Analytics: Student Marks List",
               "src": "/mine/school-management-system/screen_19_student_marks.png",
-              "alt": "School Management System — Student Marks List",
+              "alt": "School Management System â€” Student Marks List",
               "device": "phone",
               "category": "exams-marks-analytics"
             },
@@ -2291,7 +2291,7 @@
               "title": "Student Academic Performance",
               "description": "Exams, Marks & Analytics: Student Academic Performance",
               "src": "/mine/school-management-system/screen_20_student_academic_performance.png",
-              "alt": "School Management System — Student Academic Performance",
+              "alt": "School Management System â€” Student Academic Performance",
               "device": "phone",
               "category": "exams-marks-analytics"
             },
@@ -2300,7 +2300,7 @@
               "title": "Teacher Performance Analytics",
               "description": "Exams, Marks & Analytics: Teacher Performance Analytics",
               "src": "/mine/school-management-system/screen_21_teacher_performance_analytics.png",
-              "alt": "School Management System — Teacher Performance Analytics",
+              "alt": "School Management System â€” Teacher Performance Analytics",
               "device": "phone",
               "category": "exams-marks-analytics"
             },
@@ -2309,7 +2309,7 @@
               "title": "Exam Scheduling",
               "description": "Exams, Marks & Analytics: Exam Scheduling",
               "src": "/mine/school-management-system/screen_22_exam_scheduling.png",
-              "alt": "School Management System — Exam Scheduling",
+              "alt": "School Management System â€” Exam Scheduling",
               "device": "phone",
               "category": "exams-marks-analytics"
             },
@@ -2318,7 +2318,7 @@
               "title": "Question Bank Creator",
               "description": "Exams, Marks & Analytics: Question Bank Creator",
               "src": "/mine/school-management-system/screen_23_question_bank_creator.png",
-              "alt": "School Management System — Question Bank Creator",
+              "alt": "School Management System â€” Question Bank Creator",
               "device": "phone",
               "category": "exams-marks-analytics"
             },
@@ -2327,7 +2327,7 @@
               "title": "Student Exam Timetable",
               "description": "Exams, Marks & Analytics: Student Exam Timetable",
               "src": "/mine/school-management-system/screen_24_student_exam_timetable.png",
-              "alt": "School Management System — Student Exam Timetable",
+              "alt": "School Management System â€” Student Exam Timetable",
               "device": "phone",
               "category": "exams-marks-analytics"
             },
@@ -2336,7 +2336,7 @@
               "title": "Student Marks Analytics",
               "description": "Exams, Marks & Analytics: Student Marks Analytics",
               "src": "/mine/school-management-system/screen_25_student_marks_analytics.png",
-              "alt": "School Management System — Student Marks Analytics",
+              "alt": "School Management System â€” Student Marks Analytics",
               "device": "phone",
               "category": "exams-marks-analytics"
             },
@@ -2345,7 +2345,7 @@
               "title": "Student Marks Table",
               "description": "Exams, Marks & Analytics: Student Marks Table",
               "src": "/mine/school-management-system/screen_26_student_marks_gradebook.png",
-              "alt": "School Management System — Student Marks Table",
+              "alt": "School Management System â€” Student Marks Table",
               "device": "phone",
               "category": "exams-marks-analytics"
             }
@@ -2361,7 +2361,7 @@
               "title": "Expenses Analytics Dashboard",
               "description": "Finance, Fees, Wallet & Payroll: Expenses Analytics Dashboard",
               "src": "/mine/school-management-system/screen_27_expenses_analytics_dashboard.png",
-              "alt": "School Management System — Expenses Analytics Dashboard",
+              "alt": "School Management System â€” Expenses Analytics Dashboard",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2370,7 +2370,7 @@
               "title": "Income Analytics Dashboard",
               "description": "Finance, Fees, Wallet & Payroll: Income Analytics Dashboard",
               "src": "/mine/school-management-system/screen_28_income_analytics_dashboard.png",
-              "alt": "School Management System — Income Analytics Dashboard",
+              "alt": "School Management System â€” Income Analytics Dashboard",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2379,7 +2379,7 @@
               "title": "Student Fee Analytics",
               "description": "Finance, Fees, Wallet & Payroll: Student Fee Analytics",
               "src": "/mine/school-management-system/screen_29_student_fee_analytics.png",
-              "alt": "School Management System — Student Fee Analytics",
+              "alt": "School Management System â€” Student Fee Analytics",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2388,7 +2388,7 @@
               "title": "Student Fee Ledger",
               "description": "Finance, Fees, Wallet & Payroll: Student Fee Ledger",
               "src": "/mine/school-management-system/screen_30_student_fee_ledger___dues.png",
-              "alt": "School Management System — Student Fee Ledger",
+              "alt": "School Management System â€” Student Fee Ledger",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2397,7 +2397,7 @@
               "title": "Student Fee Details",
               "description": "Finance, Fees, Wallet & Payroll: Student Fee Details",
               "src": "/mine/school-management-system/screen_31_student_fee_details.png",
-              "alt": "School Management System — Student Fee Details",
+              "alt": "School Management System â€” Student Fee Details",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2406,7 +2406,7 @@
               "title": "Fee Structure Plan",
               "description": "Finance, Fees, Wallet & Payroll: Fee Structure Plan",
               "src": "/mine/school-management-system/screen_32_student_fee_structure_plan.png",
-              "alt": "School Management System — Fee Structure Plan",
+              "alt": "School Management System â€” Fee Structure Plan",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2415,7 +2415,7 @@
               "title": "Student Wallet & Transactions",
               "description": "Finance, Fees, Wallet & Payroll: Student Wallet & Transactions",
               "src": "/mine/school-management-system/screen_10_student_wallet.png",
-              "alt": "School Management System — Student Wallet & Transactions",
+              "alt": "School Management System â€” Student Wallet & Transactions",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2424,7 +2424,7 @@
               "title": "Staff Salary Templates",
               "description": "Finance, Fees, Wallet & Payroll: Staff Salary Templates",
               "src": "/mine/school-management-system/screen_33_staff_salary_templates.png",
-              "alt": "School Management System — Staff Salary Templates",
+              "alt": "School Management System â€” Staff Salary Templates",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2433,7 +2433,7 @@
               "title": "School Expenditure Log",
               "description": "Finance, Fees, Wallet & Payroll: School Expenditure Log",
               "src": "/mine/school-management-system/screen_34_school_expenditure_log.png",
-              "alt": "School Management System — School Expenditure Log",
+              "alt": "School Management System â€” School Expenditure Log",
               "device": "phone",
               "category": "finance-fees-payroll"
             },
@@ -2442,7 +2442,7 @@
               "title": "Staff Payroll Ledger",
               "description": "Finance, Fees, Wallet & Payroll: Staff Payroll Ledger",
               "src": "/mine/school-management-system/screen_35_staff_payroll_ledger.png",
-              "alt": "School Management System — Staff Payroll Ledger",
+              "alt": "School Management System â€” Staff Payroll Ledger",
               "device": "phone",
               "category": "finance-fees-payroll"
             }
@@ -2458,7 +2458,7 @@
               "title": "Inventory Analytics Dashboard",
               "description": "Tasks, Inventory & Campus Operations: Inventory Analytics Dashboard",
               "src": "/mine/school-management-system/screen_39_inventory_analytics_dashboard.png",
-              "alt": "School Management System — Inventory Analytics Dashboard",
+              "alt": "School Management System â€” Inventory Analytics Dashboard",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2467,7 +2467,7 @@
               "title": "Inventory Item Catalog",
               "description": "Tasks, Inventory & Campus Operations: Inventory Item Catalog",
               "src": "/mine/school-management-system/screen_40_inventory_item_catalog.png",
-              "alt": "School Management System — Inventory Item Catalog",
+              "alt": "School Management System â€” Inventory Item Catalog",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2476,7 +2476,7 @@
               "title": "Task Board & Management",
               "description": "Tasks, Inventory & Campus Operations: Task Board & Management",
               "src": "/mine/school-management-system/screen_41_task_board___management.png",
-              "alt": "School Management System — Task Board & Management",
+              "alt": "School Management System â€” Task Board & Management",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2485,7 +2485,7 @@
               "title": "Add / Edit Task Form",
               "description": "Tasks, Inventory & Campus Operations: Add / Edit Task Form",
               "src": "/mine/school-management-system/screen_42_add_edit_task_form.png",
-              "alt": "School Management System — Add / Edit Task Form",
+              "alt": "School Management System â€” Add / Edit Task Form",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2494,7 +2494,7 @@
               "title": "Task Submissions Review",
               "description": "Tasks, Inventory & Campus Operations: Task Submissions Review",
               "src": "/mine/school-management-system/screen_43_task_submissions_review.png",
-              "alt": "School Management System — Task Submissions Review",
+              "alt": "School Management System â€” Task Submissions Review",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2503,7 +2503,7 @@
               "title": "My Personal Tasks",
               "description": "Tasks, Inventory & Campus Operations: My Personal Tasks",
               "src": "/mine/school-management-system/screen_44_my_personal_tasks.png",
-              "alt": "School Management System — My Personal Tasks",
+              "alt": "School Management System â€” My Personal Tasks",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2512,7 +2512,7 @@
               "title": "Rewards & Leaderboard",
               "description": "Tasks, Inventory & Campus Operations: Rewards & Leaderboard",
               "src": "/mine/school-management-system/screen_45_my_rewards___leaderboard.png",
-              "alt": "School Management System — Rewards & Leaderboard",
+              "alt": "School Management System â€” Rewards & Leaderboard",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2521,7 +2521,7 @@
               "title": "Employee KPI Performance",
               "description": "Tasks, Inventory & Campus Operations: Employee KPI Performance",
               "src": "/mine/school-management-system/screen_47_employee_kpi_performance.png",
-              "alt": "School Management System — Employee KPI Performance",
+              "alt": "School Management System â€” Employee KPI Performance",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2530,7 +2530,7 @@
               "title": "Task Completion Performance",
               "description": "Tasks, Inventory & Campus Operations: Task Completion Performance",
               "src": "/mine/school-management-system/screen_48_task_completion_performance.png",
-              "alt": "School Management System — Task Completion Performance",
+              "alt": "School Management System â€” Task Completion Performance",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2539,7 +2539,7 @@
               "title": "User Directory & Roles",
               "description": "Tasks, Inventory & Campus Operations: User Directory & Roles",
               "src": "/mine/school-management-system/screen_49_user_directory___roles.png",
-              "alt": "School Management System — User Directory & Roles",
+              "alt": "School Management System â€” User Directory & Roles",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2548,7 +2548,7 @@
               "title": "Messaging & Chat",
               "description": "Tasks, Inventory & Campus Operations: Messaging & Chat",
               "src": "/mine/school-management-system/screen_50_messaging___chat.png",
-              "alt": "School Management System — Messaging & Chat",
+              "alt": "School Management System â€” Messaging & Chat",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2557,7 +2557,7 @@
               "title": "Food Court & Canteen",
               "description": "Tasks, Inventory & Campus Operations: Food Court & Canteen",
               "src": "/mine/school-management-system/screen_07_food_court___canteen.png",
-              "alt": "School Management System — Food Court & Canteen",
+              "alt": "School Management System â€” Food Court & Canteen",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2566,7 +2566,7 @@
               "title": "Hostel Rooms Allocation",
               "description": "Tasks, Inventory & Campus Operations: Hostel Rooms Allocation",
               "src": "/mine/school-management-system/screen_51_hostel_rooms_allocation.png",
-              "alt": "School Management System — Hostel Rooms Allocation",
+              "alt": "School Management System â€” Hostel Rooms Allocation",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2575,7 +2575,7 @@
               "title": "Transport Management & Fleet",
               "description": "Tasks, Inventory & Campus Operations: Transport Management & Fleet",
               "src": "/mine/school-management-system/screen_52_transport_fleet___routes.png",
-              "alt": "School Management System — Transport Management & Fleet",
+              "alt": "School Management System â€” Transport Management & Fleet",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2584,7 +2584,7 @@
               "title": "Sports & Tournaments",
               "description": "Tasks, Inventory & Campus Operations: Sports & Tournaments",
               "src": "/mine/school-management-system/screen_53_sports_tournaments___teams.png",
-              "alt": "School Management System — Sports & Tournaments",
+              "alt": "School Management System â€” Sports & Tournaments",
               "device": "phone",
               "category": "tasks-inventory-campus"
             },
@@ -2593,7 +2593,7 @@
               "title": "Helpdesk & Support Tickets",
               "description": "Tasks, Inventory & Campus Operations: Helpdesk & Support Tickets",
               "src": "/mine/school-management-system/screen_54_helpdesk___support.png",
-              "alt": "School Management System — Helpdesk & Support Tickets",
+              "alt": "School Management System â€” Helpdesk & Support Tickets",
               "device": "phone",
               "category": "tasks-inventory-campus"
             }
